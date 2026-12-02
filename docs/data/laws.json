@@ -1,289 +1,1341 @@
 [
   {
-    "law_id": "323AC0000000103",
-    "law_no": "昭和二十三年法律第百三号",
-    "law_name": "公認会計士法",
+    "law_id": "325AC0000000204",
+    "law_no": "昭和二十五年法律第二百四号",
+    "law_name": "保護司法",
     "law_type": "法律",
-    "url": "https://laws.e-gov.go.jp/law/323AC0000000103",
+    "url": "https://laws.e-gov.go.jp/law/325AC0000000204",
     "updates": [
       {
-        "law_data_id": 611913,
-        "sub_revision": "2",
-        "published_date": "1948-07-06",
-        "effective_date": "2026-11-30",
+        "law_data_id": 628862,
+        "sub_revision": "1",
+        "published_date": "1950-05-25",
+        "effective_date": "2026-12-01",
         "effective_comment": "",
-        "amend_name": "情報通信技術の進展等の環境変化に対応するための社債、株式等の振替に関する法律等の一部を改正する法律",
-        "amend_no": "令和五年法律第八十号",
-        "amendment_id": "505AC0000000080",
-        "amend_published_date": "2023-11-29",
-        "compare_url": "https://laws.e-gov.go.jp/law/323AC0000000103/20261130_505AC0000000080?occasion_date=20261130&tab=compare",
+        "amend_name": "更生保護制度の充実を図るための保護司法等の一部を改正する法律",
+        "amend_no": "令和七年法律第八十二号",
+        "amendment_id": "507AC0000000082",
+        "amend_published_date": "2025-12-10",
+        "compare_url": "https://laws.e-gov.go.jp/law/325AC0000000204/20261201_507AC0000000082?occasion_date=20261201&tab=compare",
         "pending": false
       }
     ]
   },
   {
-    "law_id": "323AC0000000025",
-    "law_no": "昭和二十三年法律第二十五号",
-    "law_name": "金融商品取引法",
+    "law_id": "416AC0000000122",
+    "law_no": "平成十六年法律第百二十二号",
+    "law_name": "公益通報者保護法",
     "law_type": "法律",
-    "url": "https://laws.e-gov.go.jp/law/323AC0000000025",
+    "url": "https://laws.e-gov.go.jp/law/416AC0000000122",
     "updates": [
       {
-        "law_data_id": 611897,
-        "sub_revision": "6",
-        "published_date": "1948-04-13",
-        "effective_date": "2026-11-30",
+        "law_data_id": 624135,
+        "sub_revision": "2",
+        "published_date": "2004-06-18",
+        "effective_date": "2026-12-01",
         "effective_comment": "",
-        "amend_name": "金融商品取引法等の一部を改正する法律",
-        "amend_no": "令和五年法律第七十九号",
-        "amendment_id": "505AC0000000079",
-        "amend_published_date": "2023-11-29",
-        "compare_url": "https://laws.e-gov.go.jp/law/323AC0000000025/20261130_505AC0000000079?occasion_date=20261130&tab=compare",
+        "amend_name": "公益通報者保護法の一部を改正する法律",
+        "amend_no": "令和七年法律第六十二号",
+        "amendment_id": "507AC0000000062",
+        "amend_published_date": "2025-06-11",
+        "compare_url": "https://laws.e-gov.go.jp/law/416AC0000000122/20261201_507AC0000000062?occasion_date=20261201&tab=compare",
         "pending": false
       }
     ]
   },
   {
-    "law_id": "327AC0000000266",
-    "law_no": "昭和二十七年法律第二百六十六号",
-    "law_name": "防衛省の職員の給与等に関する法律",
+    "law_id": "329AC0000000115",
+    "law_no": "昭和二十九年法律第百十五号",
+    "law_name": "厚生年金保険法",
     "law_type": "法律",
-    "url": "https://laws.e-gov.go.jp/law/327AC0000000266",
+    "url": "https://laws.e-gov.go.jp/law/329AC0000000115",
     "updates": [
       {
-        "law_data_id": 636605,
-        "sub_revision": "2",
-        "published_date": "1952-07-31",
-        "effective_date": "2028-04-01",
-        "effective_comment": "",
-        "amend_name": "防衛省設置法等の一部を改正する法律",
-        "amend_no": "令和八年法律第五十三号",
-        "amendment_id": "508AC0000000053",
-        "amend_published_date": "2026-07-03",
-        "compare_url": "https://laws.e-gov.go.jp/law/327AC0000000266/20280401_508AC0000000053?occasion_date=20280401&tab=compare",
-        "pending": true
-      },
-      {
-        "law_data_id": 650674,
+        "law_data_id": 629477,
         "sub_revision": "1",
-        "published_date": "1952-07-31",
+        "published_date": "1954-05-19",
+        "effective_date": "2026-12-01",
+        "effective_comment": "",
+        "amend_name": "社会経済の変化を踏まえた年金制度の機能強化のための国民年金法等の一部を改正する等の法律",
+        "amend_no": "令和七年法律第七十四号",
+        "amendment_id": "507AC0000000074",
+        "amend_published_date": "2025-06-20",
+        "compare_url": "https://laws.e-gov.go.jp/law/329AC0000000115/20261201_507AC0000000074?occasion_date=20261201&tab=compare",
+        "pending": false
+      }
+    ]
+  },
+  {
+    "law_id": "411AC0000000192",
+    "law_no": "平成十一年法律第百九十二号",
+    "law_name": "国立研究開発法人農業・食品産業技術総合研究機構法",
+    "law_type": "法律",
+    "url": "https://laws.e-gov.go.jp/law/411AC0000000192",
+    "updates": [
+      {
+        "law_data_id": 637588,
+        "sub_revision": "1",
+        "published_date": "1999-12-22",
+        "effective_date": "2026-12-01",
+        "effective_comment": "",
+        "amend_name": "種苗法の一部を改正する法律",
+        "amend_no": "令和八年法律第七十二号",
+        "amendment_id": "508AC0000000072",
+        "amend_published_date": "2026-07-24",
+        "compare_url": "https://laws.e-gov.go.jp/law/411AC0000000192/20261201_508AC0000000072?occasion_date=20261201&tab=compare",
+        "pending": false
+      }
+    ]
+  },
+  {
+    "law_id": "342AC0000000121",
+    "law_no": "昭和四十二年法律第百二十一号",
+    "law_name": "地方公務員災害補償法",
+    "law_type": "法律",
+    "url": "https://laws.e-gov.go.jp/law/342AC0000000121",
+    "updates": [
+      {
+        "law_data_id": 650647,
+        "sub_revision": "1",
+        "published_date": "1967-08-01",
         "effective_date": "2027-04-01",
         "effective_comment": "",
-        "amend_name": "防衛省の職員の給与等に関する法律の一部を改正する法律",
-        "amend_no": "令和八年法律第八十九号",
-        "amendment_id": "508AC0000000089",
-        "amend_published_date": "2026-11-20",
-        "compare_url": "https://laws.e-gov.go.jp/law/327AC0000000266/20270401_508AC0000000089?occasion_date=20270401&tab=compare",
+        "amend_name": "一般職の職員の給与に関する法律等の一部を改正する法律",
+        "amend_no": "令和八年法律第七十九号",
+        "amendment_id": "508AC0000000079",
+        "amend_published_date": "2026-11-18",
+        "compare_url": "https://laws.e-gov.go.jp/law/342AC0000000121/20270401_508AC0000000079?occasion_date=20270401&tab=compare",
         "pending": true
-      },
+      }
+    ]
+  },
+  {
+    "law_id": "340AC0000000033",
+    "law_no": "昭和四十年法律第三十三号",
+    "law_name": "所得税法",
+    "law_type": "法律",
+    "url": "https://laws.e-gov.go.jp/law/340AC0000000033",
+    "updates": [
       {
-        "law_data_id": 624501,
-        "sub_revision": "4",
-        "published_date": "1952-07-31",
-        "effective_date": "2027-04-01",
-        "effective_comment": "",
-        "amend_name": "医療法等の一部を改正する法律",
-        "amend_no": "令和七年法律第八十七号",
-        "amendment_id": "507AC0000000087",
-        "amend_published_date": "2025-12-12",
-        "compare_url": "https://laws.e-gov.go.jp/law/327AC0000000266/20270401_507AC0000000087?occasion_date=20270401&tab=compare",
-        "pending": true
-      },
-      {
-        "law_data_id": 636603,
-        "sub_revision": "2",
-        "published_date": "1952-07-31",
-        "effective_date": "2027-03-31",
-        "effective_comment": "令和九年三月三十一日までの間において政令で定める日",
-        "amend_name": "防衛省設置法等の一部を改正する法律",
-        "amend_no": "令和八年法律第五十三号",
-        "amendment_id": "508AC0000000053",
-        "amend_published_date": "2026-07-03",
-        "compare_url": "https://laws.e-gov.go.jp/law/327AC0000000266/20270331_508AC0000000053?occasion_date=20270331&tab=compare",
-        "pending": true
-      },
-      {
-        "law_data_id": 650673,
+        "law_data_id": 631123,
         "sub_revision": "1",
-        "published_date": "1952-07-31",
+        "published_date": "1965-03-31",
+        "effective_date": "2026-12-01",
+        "effective_comment": "",
+        "amend_name": "所得税法等の一部を改正する法律",
+        "amend_no": "令和八年法律第十二号",
+        "amendment_id": "508AC0000000012",
+        "amend_published_date": "2026-03-31",
+        "compare_url": "https://laws.e-gov.go.jp/law/340AC0000000033/20261201_508AC0000000012?occasion_date=20261201&tab=compare",
+        "pending": false
+      }
+    ]
+  },
+  {
+    "law_id": "417AC0000000100",
+    "law_no": "平成十七年法律第百号",
+    "law_name": "日本郵便株式会社法",
+    "law_type": "法律",
+    "url": "https://laws.e-gov.go.jp/law/417AC0000000100",
+    "updates": [
+      {
+        "law_data_id": 640735,
+        "sub_revision": "1",
+        "published_date": "2005-10-21",
+        "effective_date": "2026-12-01",
+        "effective_comment": "",
+        "amend_name": "郵政民営化法等の一部を改正する法律",
+        "amend_no": "令和八年法律第五十号",
+        "amendment_id": "508AC1000000050",
+        "amend_published_date": "2026-06-25",
+        "compare_url": "https://laws.e-gov.go.jp/law/417AC0000000100/20261201_508AC1000000050?occasion_date=20261201&tab=compare",
+        "pending": false
+      }
+    ]
+  },
+  {
+    "law_id": "417AC0000000098",
+    "law_no": "平成十七年法律第九十八号",
+    "law_name": "日本郵政株式会社法",
+    "law_type": "法律",
+    "url": "https://laws.e-gov.go.jp/law/417AC0000000098",
+    "updates": [
+      {
+        "law_data_id": 640734,
+        "sub_revision": "1",
+        "published_date": "2005-10-21",
+        "effective_date": "2026-12-01",
+        "effective_comment": "",
+        "amend_name": "郵政民営化法等の一部を改正する法律",
+        "amend_no": "令和八年法律第五十号",
+        "amendment_id": "508AC1000000050",
+        "amend_published_date": "2026-06-25",
+        "compare_url": "https://laws.e-gov.go.jp/law/417AC0000000098/20261201_508AC1000000050?occasion_date=20261201&tab=compare",
+        "pending": false
+      }
+    ]
+  },
+  {
+    "law_id": "407AC0000000086",
+    "law_no": "平成七年法律第八十六号",
+    "law_name": "更生保護事業法",
+    "law_type": "法律",
+    "url": "https://laws.e-gov.go.jp/law/407AC0000000086",
+    "updates": [
+      {
+        "law_data_id": 628863,
+        "sub_revision": "1",
+        "published_date": "1995-05-08",
+        "effective_date": "2026-12-01",
+        "effective_comment": "",
+        "amend_name": "更生保護制度の充実を図るための保護司法等の一部を改正する法律",
+        "amend_no": "令和七年法律第八十二号",
+        "amendment_id": "507AC0000000082",
+        "amend_published_date": "2025-12-10",
+        "compare_url": "https://laws.e-gov.go.jp/law/407AC0000000086/20261201_507AC0000000082?occasion_date=20261201&tab=compare",
+        "pending": false
+      }
+    ]
+  },
+  {
+    "law_id": "419AC0000000088",
+    "law_no": "平成十九年法律第八十八号",
+    "law_name": "更生保護法",
+    "law_type": "法律",
+    "url": "https://laws.e-gov.go.jp/law/419AC0000000088",
+    "updates": [
+      {
+        "law_data_id": 628864,
+        "sub_revision": "1",
+        "published_date": "2007-06-15",
+        "effective_date": "2026-12-01",
+        "effective_comment": "",
+        "amend_name": "更生保護制度の充実を図るための保護司法等の一部を改正する法律",
+        "amend_no": "令和七年法律第八十二号",
+        "amendment_id": "507AC0000000082",
+        "amend_published_date": "2025-12-10",
+        "compare_url": "https://laws.e-gov.go.jp/law/419AC0000000088/20261201_507AC0000000082?occasion_date=20261201&tab=compare",
+        "pending": false
+      }
+    ]
+  },
+  {
+    "law_id": "423AC0000000117",
+    "law_no": "平成二十三年法律第百十七号",
+    "law_name": "東日本大震災からの復興のための施策を実施するために必要な財源の確保に関する特別措置法",
+    "law_type": "法律",
+    "url": "https://laws.e-gov.go.jp/law/423AC0000000117",
+    "updates": [
+      {
+        "law_data_id": 631117,
+        "sub_revision": "1",
+        "published_date": "2011-12-02",
+        "effective_date": "2026-12-01",
+        "effective_comment": "",
+        "amend_name": "所得税法等の一部を改正する法律",
+        "amend_no": "令和八年法律第十二号",
+        "amendment_id": "508AC0000000012",
+        "amend_published_date": "2026-03-31",
+        "compare_url": "https://laws.e-gov.go.jp/law/423AC0000000117/20261201_508AC0000000012?occasion_date=20261201&tab=compare",
+        "pending": false
+      }
+    ]
+  },
+  {
+    "law_id": "414AC0000000099",
+    "law_no": "平成十四年法律第九十九号",
+    "law_name": "民間事業者による信書の送達に関する法律",
+    "law_type": "法律",
+    "url": "https://laws.e-gov.go.jp/law/414AC0000000099",
+    "updates": [
+      {
+        "law_data_id": 636772,
+        "sub_revision": "1",
+        "published_date": "2002-07-31",
+        "effective_date": "2026-12-01",
+        "effective_comment": "",
+        "amend_name": "郵便法及び民間事業者による信書の送達に関する法律の一部を改正する法律",
+        "amend_no": "令和八年法律第四十二号",
+        "amendment_id": "508AC0000000042",
+        "amend_published_date": "2026-06-19",
+        "compare_url": "https://laws.e-gov.go.jp/law/414AC0000000099/20261201_508AC0000000042?occasion_date=20261201&tab=compare",
+        "pending": false
+      }
+    ]
+  },
+  {
+    "law_id": "417AC0000000101",
+    "law_no": "平成十七年法律第百一号",
+    "law_name": "独立行政法人郵便貯金簡易生命保険管理・郵便局ネットワーク支援機構法",
+    "law_type": "法律",
+    "url": "https://laws.e-gov.go.jp/law/417AC0000000101",
+    "updates": [
+      {
+        "law_data_id": 640736,
+        "sub_revision": "1",
+        "published_date": "2005-10-21",
+        "effective_date": "2026-12-01",
+        "effective_comment": "",
+        "amend_name": "郵政民営化法等の一部を改正する法律",
+        "amend_no": "令和八年法律第五十号",
+        "amendment_id": "508AC1000000050",
+        "amend_published_date": "2026-06-25",
+        "compare_url": "https://laws.e-gov.go.jp/law/417AC0000000101/20261201_508AC1000000050?occasion_date=20261201&tab=compare",
+        "pending": false
+      }
+    ]
+  },
+  {
+    "law_id": "413AC0000000088",
+    "law_no": "平成十三年法律第八十八号",
+    "law_name": "確定拠出年金法",
+    "law_type": "法律",
+    "url": "https://laws.e-gov.go.jp/law/413AC0000000088",
+    "updates": [
+      {
+        "law_data_id": 626993,
+        "sub_revision": "1",
+        "published_date": "2001-06-29",
+        "effective_date": "2026-12-01",
+        "effective_comment": "",
+        "amend_name": "社会経済の変化を踏まえた年金制度の機能強化のための国民年金法等の一部を改正する等の法律",
+        "amend_no": "令和七年法律第七十四号",
+        "amendment_id": "507AC0000000074",
+        "amend_published_date": "2025-06-20",
+        "compare_url": "https://laws.e-gov.go.jp/law/413AC0000000088/20261201_507AC0000000074?occasion_date=20261201&tab=compare",
+        "pending": false
+      }
+    ]
+  },
+  {
+    "law_id": "413AC0000000050",
+    "law_no": "平成十三年法律第五十号",
+    "law_name": "確定給付企業年金法",
+    "law_type": "法律",
+    "url": "https://laws.e-gov.go.jp/law/413AC0000000050",
+    "updates": [
+      {
+        "law_data_id": 626999,
+        "sub_revision": "1",
+        "published_date": "2001-06-15",
+        "effective_date": "2026-12-01",
+        "effective_comment": "",
+        "amend_name": "社会経済の変化を踏まえた年金制度の機能強化のための国民年金法等の一部を改正する等の法律",
+        "amend_no": "令和七年法律第七十四号",
+        "amendment_id": "507AC0000000074",
+        "amend_published_date": "2025-06-20",
+        "compare_url": "https://laws.e-gov.go.jp/law/413AC0000000050/20261201_507AC0000000074?occasion_date=20261201&tab=compare",
+        "pending": false
+      }
+    ]
+  },
+  {
+    "law_id": "332AC0000000026",
+    "law_no": "昭和三十二年法律第二十六号",
+    "law_name": "租税特別措置法",
+    "law_type": "法律",
+    "url": "https://laws.e-gov.go.jp/law/332AC0000000026",
+    "updates": [
+      {
+        "law_data_id": 631144,
+        "sub_revision": "1",
+        "published_date": "1957-03-31",
+        "effective_date": "2026-12-01",
+        "effective_comment": "",
+        "amend_name": "所得税法等の一部を改正する法律",
+        "amend_no": "令和八年法律第十二号",
+        "amendment_id": "508AC0000000012",
+        "amend_published_date": "2026-03-31",
+        "compare_url": "https://laws.e-gov.go.jp/law/332AC0000000026/20261201_508AC0000000012?occasion_date=20261201&tab=compare",
+        "pending": false
+      },
+      {
+        "law_data_id": 631154,
+        "sub_revision": "1",
+        "published_date": "1957-03-31",
+        "effective_date": "2026-11-24",
+        "effective_comment": "",
+        "amend_name": "所得税法等の一部を改正する法律",
+        "amend_no": "令和八年法律第十二号",
+        "amendment_id": "508AC0000000012",
+        "amend_published_date": "2026-03-31",
+        "compare_url": "https://laws.e-gov.go.jp/law/332AC0000000026/20261124_508AC0000000012?occasion_date=20261124&tab=compare",
+        "pending": false
+      },
+      {
+        "law_data_id": 631152,
+        "sub_revision": "1",
+        "published_date": "1957-03-31",
         "effective_date": "2026-11-20",
         "effective_comment": "",
-        "amend_name": "防衛省の職員の給与等に関する法律の一部を改正する法律",
-        "amend_no": "令和八年法律第八十九号",
-        "amendment_id": "508AC0000000089",
-        "amend_published_date": "2026-11-20",
-        "compare_url": "https://laws.e-gov.go.jp/law/327AC0000000266/20261120_508AC0000000089?occasion_date=20261120&tab=compare",
-        "pending": false
-      }
-    ]
-  },
-  {
-    "law_id": "507M60000002022",
-    "law_no": "令和七年内閣府令第二十二号",
-    "law_name": "公認会計士法の審判手続における参考人及び鑑定人の旅費及び手当に関する内閣府令",
-    "law_type": "府省令",
-    "url": "https://laws.e-gov.go.jp/law/507M60000002022",
-    "updates": [
-      {
-        "law_data_id": 650160,
-        "sub_revision": "1",
-        "published_date": "2025-03-26",
-        "effective_date": "2026-11-30",
-        "effective_comment": "",
-        "amend_name": "公認会計士法の規定による課徴金に関する内閣府令の一部を改正する内閣府令",
-        "amend_no": "令和八年内閣府令第八十一号",
-        "amendment_id": "508M60000002081",
-        "amend_published_date": "2026-09-16",
-        "compare_url": "https://laws.e-gov.go.jp/law/507M60000002022/20261130_508M60000002081?occasion_date=20261130&tab=compare",
-        "pending": false
-      }
-    ]
-  },
-  {
-    "law_id": "419M60000002082",
-    "law_no": "平成十九年内閣府令第八十二号",
-    "law_name": "公認会計士法の規定による課徴金に関する内閣府令",
-    "law_type": "府省令",
-    "url": "https://laws.e-gov.go.jp/law/419M60000002082",
-    "updates": [
-      {
-        "law_data_id": 650185,
-        "sub_revision": "1",
-        "published_date": "2007-12-07",
-        "effective_date": "2026-11-30",
-        "effective_comment": "",
-        "amend_name": "公認会計士法の規定による課徴金に関する内閣府令の一部を改正する内閣府令",
-        "amend_no": "令和八年内閣府令第八十一号",
-        "amendment_id": "508M60000002081",
-        "amend_published_date": "2026-09-16",
-        "compare_url": "https://laws.e-gov.go.jp/law/419M60000002082/20261130_508M60000002081?occasion_date=20261130&tab=compare",
-        "pending": false
-      }
-    ]
-  },
-  {
-    "law_id": "426M60000400001",
-    "law_no": "平成二十六年経済産業省令第一号",
-    "law_name": "経済産業省関係産業競争力強化法施行規則",
-    "law_type": "府省令",
-    "url": "https://laws.e-gov.go.jp/law/426M60000400001",
-    "updates": [
-      {
-        "law_data_id": 641500,
-        "sub_revision": "1",
-        "published_date": "2014-01-17",
-        "effective_date": "2026-07-31",
-        "effective_comment": "",
-        "amend_name": "経済産業省関係産業競争力強化法施行規則及び株式会社東日本大震災事業者再生支援機構法第五十九条第一項の要件を定める省令の一部を改正する省令",
-        "amend_no": "令和八年経済産業省令第六十三号",
-        "amendment_id": "508M60000400063",
-        "amend_published_date": "2026-07-31",
-        "compare_url": "https://laws.e-gov.go.jp/law/426M60000400001/20260731_508M60000400063?occasion_date=20260731&tab=compare",
-        "pending": false
-      },
-      {
-        "law_data_id": 638332,
-        "sub_revision": "1",
-        "published_date": "2014-01-17",
-        "effective_date": "2026-05-25",
-        "effective_comment": "",
-        "amend_name": "経済産業省関係産業競争力強化法施行規則の一部を改正する省令",
-        "amend_no": "令和八年経済産業省令第五十三号",
-        "amendment_id": "508M60000400053",
-        "amend_published_date": "2026-05-22",
-        "compare_url": "https://laws.e-gov.go.jp/law/426M60000400001/20260525_508M60000400053?occasion_date=20260525&tab=compare",
-        "pending": false
-      },
-      {
-        "law_data_id": 637034,
-        "sub_revision": "1",
-        "published_date": "2014-01-17",
-        "effective_date": "2026-03-31",
-        "effective_comment": "",
-        "amend_name": "経済産業省関係産業競争力強化法施行規則の一部を改正する省令",
-        "amend_no": "令和八年経済産業省令第三十号",
-        "amendment_id": "508M60000400030",
+        "amend_name": "所得税法等の一部を改正する法律",
+        "amend_no": "令和八年法律第十二号",
+        "amendment_id": "508AC0000000012",
         "amend_published_date": "2026-03-31",
-        "compare_url": "https://laws.e-gov.go.jp/law/426M60000400001/20260331_508M60000400030?occasion_date=20260331&tab=compare",
+        "compare_url": "https://laws.e-gov.go.jp/law/332AC0000000026/20261120_508AC0000000012?occasion_date=20261120&tab=compare",
         "pending": false
       }
     ]
   },
   {
-    "law_id": "413M60000040001",
-    "law_no": "平成十三年財務省令第一号",
-    "law_name": "財務省組織規則",
-    "law_type": "府省令",
-    "url": "https://laws.e-gov.go.jp/law/413M60000040001",
+    "law_id": "410AC0000000083",
+    "law_no": "平成十年法律第八十三号",
+    "law_name": "種苗法",
+    "law_type": "法律",
+    "url": "https://laws.e-gov.go.jp/law/410AC0000000083",
     "updates": [
       {
-        "law_data_id": 640913,
+        "law_data_id": 637589,
         "sub_revision": "1",
-        "published_date": "2001-01-06",
-        "effective_date": "2026-10-01",
+        "published_date": "1998-05-29",
+        "effective_date": "2026-12-01",
         "effective_comment": "",
-        "amend_name": "国税不服審判所組織規則及び財務省組織規則の一部を改正する省令",
-        "amend_no": "令和八年財務省令第四十八号",
-        "amendment_id": "508M60000040048",
-        "amend_published_date": "2026-07-01",
-        "compare_url": "https://laws.e-gov.go.jp/law/413M60000040001/20261001_508M60000040048?occasion_date=20261001&tab=compare",
+        "amend_name": "種苗法の一部を改正する法律",
+        "amend_no": "令和八年法律第七十二号",
+        "amendment_id": "508AC0000000072",
+        "amend_published_date": "2026-07-24",
+        "compare_url": "https://laws.e-gov.go.jp/law/410AC0000000083/20261201_508AC0000000072?occasion_date=20261201&tab=compare",
+        "pending": false
+      }
+    ]
+  },
+  {
+    "law_id": "322AC0000000165",
+    "law_no": "昭和二十二年法律第百六十五号",
+    "law_name": "郵便法",
+    "law_type": "法律",
+    "url": "https://laws.e-gov.go.jp/law/322AC0000000165",
+    "updates": [
+      {
+        "law_data_id": 636773,
+        "sub_revision": "1",
+        "published_date": "1947-12-12",
+        "effective_date": "2026-12-01",
+        "effective_comment": "",
+        "amend_name": "郵便法及び民間事業者による信書の送達に関する法律の一部を改正する法律",
+        "amend_no": "令和八年法律第四十二号",
+        "amendment_id": "508AC0000000042",
+        "amend_published_date": "2026-06-19",
+        "compare_url": "https://laws.e-gov.go.jp/law/322AC0000000165/20261201_508AC0000000042?occasion_date=20261201&tab=compare",
+        "pending": false
+      }
+    ]
+  },
+  {
+    "law_id": "417AC0000000097",
+    "law_no": "平成十七年法律第九十七号",
+    "law_name": "郵政民営化法",
+    "law_type": "法律",
+    "url": "https://laws.e-gov.go.jp/law/417AC0000000097",
+    "updates": [
+      {
+        "law_data_id": 640733,
+        "sub_revision": "1",
+        "published_date": "2005-10-21",
+        "effective_date": "2026-12-01",
+        "effective_comment": "",
+        "amend_name": "郵政民営化法等の一部を改正する法律",
+        "amend_no": "令和八年法律第五十号",
+        "amendment_id": "508AC1000000050",
+        "amend_published_date": "2026-06-25",
+        "compare_url": "https://laws.e-gov.go.jp/law/417AC0000000097/20261201_508AC1000000050?occasion_date=20261201&tab=compare",
+        "pending": false
+      }
+    ]
+  },
+  {
+    "law_id": "426CO0000000074",
+    "law_no": "平成二十六年政令第七十四号",
+    "law_name": "公的年金制度の健全性及び信頼性の確保のための厚生年金保険法等の一部を改正する法律の施行に伴う経過措置に関する政令",
+    "law_type": "政令",
+    "url": "https://laws.e-gov.go.jp/law/426CO0000000074",
+    "updates": [
+      {
+        "law_data_id": 629371,
+        "sub_revision": "3",
+        "published_date": "2014-03-24",
+        "effective_date": "2026-12-01",
+        "effective_comment": "",
+        "amend_name": "国民年金基金令等の一部を改正する政令",
+        "amend_no": "令和七年政令第四百四十二号",
+        "amendment_id": "507CO0000000442",
+        "amend_published_date": "2025-12-24",
+        "compare_url": "https://laws.e-gov.go.jp/law/426CO0000000074/20261201_507CO0000000442?occasion_date=20261201&tab=compare",
+        "pending": false
+      }
+    ]
+  },
+  {
+    "law_id": "402CO0000000304",
+    "law_no": "平成二年政令第三百四号",
+    "law_name": "国民年金基金令",
+    "law_type": "政令",
+    "url": "https://laws.e-gov.go.jp/law/402CO0000000304",
+    "updates": [
+      {
+        "law_data_id": 629370,
+        "sub_revision": "1",
+        "published_date": "1990-10-05",
+        "effective_date": "2026-12-01",
+        "effective_comment": "",
+        "amend_name": "国民年金基金令等の一部を改正する政令",
+        "amend_no": "令和七年政令第四百四十二号",
+        "amendment_id": "507CO0000000442",
+        "amend_published_date": "2025-12-24",
+        "compare_url": "https://laws.e-gov.go.jp/law/402CO0000000304/20261201_507CO0000000442?occasion_date=20261201&tab=compare",
+        "pending": false
+      }
+    ]
+  },
+  {
+    "law_id": "340CO0000000096",
+    "law_no": "昭和四十年政令第九十六号",
+    "law_name": "所得税法施行令",
+    "law_type": "政令",
+    "url": "https://laws.e-gov.go.jp/law/340CO0000000096",
+    "updates": [
+      {
+        "law_data_id": 636217,
+        "sub_revision": "1",
+        "published_date": "1965-03-31",
+        "effective_date": "2026-12-01",
+        "effective_comment": "",
+        "amend_name": "所得税法施行令の一部を改正する政令",
+        "amend_no": "令和八年政令第九十三号",
+        "amendment_id": "508CO0000000093",
+        "amend_published_date": "2026-03-31",
+        "compare_url": "https://laws.e-gov.go.jp/law/340CO0000000096/20261201_508CO0000000093?occasion_date=20261201&tab=compare",
+        "pending": false
+      }
+    ]
+  },
+  {
+    "law_id": "347CO0000000095",
+    "law_no": "昭和四十七年政令第九十五号",
+    "law_name": "沖縄の復帰に伴う法務省関係法令の適用の特別措置等に関する政令",
+    "law_type": "政令",
+    "url": "https://laws.e-gov.go.jp/law/347CO0000000095",
+    "updates": [
+      {
+        "law_data_id": 641708,
+        "sub_revision": "1",
+        "published_date": "1972-04-27",
+        "effective_date": "2026-12-01",
+        "effective_comment": "",
+        "amend_name": "更生保護制度の充実を図るための保護司法等の一部を改正する法律の施行に伴う関係政令の整理に関する政令",
+        "amend_no": "令和八年政令第二百五十三号",
+        "amendment_id": "508CO0000000253",
+        "amend_published_date": "2026-08-07",
+        "compare_url": "https://laws.e-gov.go.jp/law/347CO0000000095/20261201_508CO0000000253?occasion_date=20261201&tab=compare",
+        "pending": false
+      }
+    ]
+  },
+  {
+    "law_id": "413CO0000000248",
+    "law_no": "平成十三年政令第二百四十八号",
+    "law_name": "確定拠出年金法施行令",
+    "law_type": "政令",
+    "url": "https://laws.e-gov.go.jp/law/413CO0000000248",
+    "updates": [
+      {
+        "law_data_id": 629319,
+        "sub_revision": "3",
+        "published_date": "2001-07-23",
+        "effective_date": "2026-12-01",
+        "effective_comment": "",
+        "amend_name": "国民年金基金令等の一部を改正する政令",
+        "amend_no": "令和七年政令第四百四十二号",
+        "amendment_id": "507CO0000000442",
+        "amend_published_date": "2025-12-24",
+        "compare_url": "https://laws.e-gov.go.jp/law/413CO0000000248/20261201_507CO0000000442?occasion_date=20261201&tab=compare",
+        "pending": false
+      }
+    ]
+  },
+  {
+    "law_id": "332CO0000000043",
+    "law_no": "昭和三十二年政令第四十三号",
+    "law_name": "租税特別措置法施行令",
+    "law_type": "政令",
+    "url": "https://laws.e-gov.go.jp/law/332CO0000000043",
+    "updates": [
+      {
+        "law_data_id": 636246,
+        "sub_revision": "2",
+        "published_date": "1957-03-31",
+        "effective_date": "2026-12-01",
+        "effective_comment": "",
+        "amend_name": "租税特別措置法施行令の一部を改正する政令",
+        "amend_no": "令和八年政令第九十八号",
+        "amendment_id": "508CO0000000098",
+        "amend_published_date": "2026-03-31",
+        "compare_url": "https://laws.e-gov.go.jp/law/332CO0000000043/20261201_508CO0000000098?occasion_date=20261201&tab=compare",
+        "pending": false
+      }
+    ]
+  },
+  {
+    "law_id": "412CO0000000246",
+    "law_no": "平成十二年政令第二百四十六号",
+    "law_name": "総務省組織令",
+    "law_type": "政令",
+    "url": "https://laws.e-gov.go.jp/law/412CO0000000246",
+    "updates": [
+      {
+        "law_data_id": 651075,
+        "sub_revision": "1",
+        "published_date": "2000-06-07",
+        "effective_date": "2026-12-01",
+        "effective_comment": "",
+        "amend_name": "総務省組織令の一部を改正する政令",
+        "amend_no": "令和八年政令第三百三十九号",
+        "amendment_id": "508CO0000000339",
+        "amend_published_date": "2026-10-30",
+        "compare_url": "https://laws.e-gov.go.jp/law/412CO0000000246/20261201_508CO0000000339?occasion_date=20261201&tab=compare",
+        "pending": false
+      }
+    ]
+  },
+  {
+    "law_id": "420M60000010048",
+    "law_no": "平成二十年法務省令第四十八号",
+    "law_name": "一般社団法人等登記規則",
+    "law_type": "府省令",
+    "url": "https://laws.e-gov.go.jp/law/420M60000010048",
+    "updates": [
+      {
+        "law_data_id": 651124,
+        "sub_revision": "1",
+        "published_date": "2008-08-01",
+        "effective_date": "2026-12-01",
+        "effective_comment": "",
+        "amend_name": "商業登記規則等の一部を改正する省令",
+        "amend_no": "令和八年法務省令第五十一号",
+        "amendment_id": "508M60000010051",
+        "amend_published_date": "2026-10-30",
+        "compare_url": "https://laws.e-gov.go.jp/law/420M60000010048/20261201_508M60000010051?occasion_date=20261201&tab=compare",
+        "pending": false
+      }
+    ]
+  },
+  {
+    "law_id": "346M50000002010",
+    "law_no": "昭和四十六年総理府令第十号",
+    "law_name": "使用済燃料の再処理の事業に関する規則",
+    "law_type": "府省令",
+    "url": "https://laws.e-gov.go.jp/law/346M50000002010",
+    "updates": [
+      {
+        "law_data_id": 651206,
+        "sub_revision": "1",
+        "published_date": "1971-03-27",
+        "effective_date": "2026-12-01",
+        "effective_comment": "",
+        "amend_name": "試験研究の用に供する原子炉等の設置、運転等に関する規則等の一部を改正する規則",
+        "amend_no": "令和八年原子力規制委員会規則第八号",
+        "amendment_id": "508M60080000008",
+        "amend_published_date": "2026-11-05",
+        "compare_url": "https://laws.e-gov.go.jp/law/346M50000002010/20261201_508M60080000008?occasion_date=20261201&tab=compare",
+        "pending": false
+      }
+    ]
+  },
+  {
+    "law_id": "412M50000400112",
+    "law_no": "平成十二年通商産業省令第百十二号",
+    "law_name": "使用済燃料の貯蔵の事業に関する規則",
+    "law_type": "府省令",
+    "url": "https://laws.e-gov.go.jp/law/412M50000400112",
+    "updates": [
+      {
+        "law_data_id": 651210,
+        "sub_revision": "1",
+        "published_date": "2000-06-16",
+        "effective_date": "2026-12-01",
+        "effective_comment": "",
+        "amend_name": "試験研究の用に供する原子炉等の設置、運転等に関する規則等の一部を改正する規則",
+        "amend_no": "令和八年原子力規制委員会規則第八号",
+        "amendment_id": "508M60080000008",
+        "amend_published_date": "2026-11-05",
+        "compare_url": "https://laws.e-gov.go.jp/law/412M50000400112/20261201_508M60080000008?occasion_date=20261201&tab=compare",
+        "pending": false
+      }
+    ]
+  },
+  {
+    "law_id": "414M60000040068",
+    "law_no": "平成十四年財務省令第六十八号",
+    "law_name": "個人向け国債の発行等に関する省令",
+    "law_type": "府省令",
+    "url": "https://laws.e-gov.go.jp/law/414M60000040068",
+    "updates": [
+      {
+        "law_data_id": 641624,
+        "sub_revision": "1",
+        "published_date": "2002-12-06",
+        "effective_date": "2026-12-01",
+        "effective_comment": "",
+        "amend_name": "個人向け国債の発行等に関する省令の一部を改正する省令",
+        "amend_no": "令和八年財務省令第五十七号",
+        "amendment_id": "508M60000040057",
+        "amend_published_date": "2026-08-05",
+        "compare_url": "https://laws.e-gov.go.jp/law/414M60000040068/20261201_508M60000040057?occasion_date=20261201&tab=compare",
+        "pending": false
+      }
+    ]
+  },
+  {
+    "law_id": "426M60000100020",
+    "law_no": "平成二十六年厚生労働省令第二十号",
+    "law_name": "公的年金制度の健全性及び信頼性の確保のための厚生年金保険法等の一部を改正する法律の施行に伴う厚生労働省関係省令の整備等及び経過措置に関する省令",
+    "law_type": "府省令",
+    "url": "https://laws.e-gov.go.jp/law/426M60000100020",
+    "updates": [
+      {
+        "law_data_id": 640821,
+        "sub_revision": "1",
+        "published_date": "2014-03-24",
+        "effective_date": "2026-12-01",
+        "effective_comment": "",
+        "amend_name": "社会経済の変化を踏まえた年金制度の機能強化のための国民年金法等の一部を改正する等の法律の一部の施行に伴う関係省令の整備等及び経過措置に関する省令",
+        "amend_no": "令和八年厚生労働省令第百十一号",
+        "amendment_id": "508M60000100111",
+        "amend_published_date": "2026-06-30",
+        "compare_url": "https://laws.e-gov.go.jp/law/426M60000100020/20261201_508M60000100111?occasion_date=20261201&tab=compare",
+        "pending": false
+      }
+    ]
+  },
+  {
+    "law_id": "508M60000002056",
+    "law_no": "令和八年内閣府令第五十六号",
+    "law_name": "公益通報者保護法第十六条第一項の規定による立入検査をする職員の携帯する身分を示す証明書の様式を定める内閣府令",
+    "law_type": "府省令",
+    "url": "https://laws.e-gov.go.jp/law/508M60000002056",
+    "updates": [
+      {
+        "law_data_id": 638556,
+        "sub_revision": "1",
+        "published_date": "2026-06-23",
+        "effective_date": "2026-12-01",
+        "effective_comment": "",
+        "amend_name": "新規制定",
+        "amend_no": "",
+        "amendment_id": null,
+        "amend_published_date": "2026-06-23",
+        "compare_url": null,
+        "pending": false
+      }
+    ]
+  },
+  {
+    "law_id": "339M50000010046",
+    "law_no": "昭和三十九年法務省令第四十六号",
+    "law_name": "各種法人等登記規則",
+    "law_type": "府省令",
+    "url": "https://laws.e-gov.go.jp/law/339M50000010046",
+    "updates": [
+      {
+        "law_data_id": 651126,
+        "sub_revision": "1",
+        "published_date": "1964-03-31",
+        "effective_date": "2026-12-01",
+        "effective_comment": "",
+        "amend_name": "商業登記規則等の一部を改正する省令",
+        "amend_no": "令和八年法務省令第五十一号",
+        "amendment_id": "508M60000010051",
+        "amend_published_date": "2026-10-30",
+        "compare_url": "https://laws.e-gov.go.jp/law/339M50000010046/20261201_508M60000010051?occasion_date=20261201&tab=compare",
+        "pending": false
+      }
+    ]
+  },
+  {
+    "law_id": "339M50000010023",
+    "law_no": "昭和三十九年法務省令第二十三号",
+    "law_name": "商業登記規則",
+    "law_type": "府省令",
+    "url": "https://laws.e-gov.go.jp/law/339M50000010023",
+    "updates": [
+      {
+        "law_data_id": 651125,
+        "sub_revision": "1",
+        "published_date": "1964-03-11",
+        "effective_date": "2026-12-01",
+        "effective_comment": "",
+        "amend_name": "商業登記規則等の一部を改正する省令",
+        "amend_no": "令和八年法務省令第五十一号",
+        "amendment_id": "508M60000010051",
+        "amend_published_date": "2026-10-30",
+        "compare_url": "https://laws.e-gov.go.jp/law/339M50000010023/20261201_508M60000010051?occasion_date=20261201&tab=compare",
+        "pending": false
+      }
+    ]
+  },
+  {
+    "law_id": "415M60000008006",
+    "law_no": "平成十五年総務省令第六号",
+    "law_name": "国際郵便規則",
+    "law_type": "府省令",
+    "url": "https://laws.e-gov.go.jp/law/415M60000008006",
+    "updates": [
+      {
+        "law_data_id": 651094,
+        "sub_revision": "1",
+        "published_date": "2003-01-14",
+        "effective_date": "2026-12-01",
+        "effective_comment": "",
+        "amend_name": "郵便法施行規則等の一部を改正する省令",
+        "amend_no": "令和八年総務省令第百二十四号",
+        "amendment_id": "508M60000008124",
+        "amend_published_date": "2026-10-30",
+        "compare_url": "https://laws.e-gov.go.jp/law/415M60000008006/20261201_508M60000008124?occasion_date=20261201&tab=compare",
+        "pending": false
+      }
+    ]
+  },
+  {
+    "law_id": "353M50000400077",
+    "law_no": "昭和五十三年通商産業省令第七十七号",
+    "law_name": "実用発電用原子炉の設置、運転等に関する規則",
+    "law_type": "府省令",
+    "url": "https://laws.e-gov.go.jp/law/353M50000400077",
+    "updates": [
+      {
+        "law_data_id": 651203,
+        "sub_revision": "1",
+        "published_date": "1978-12-28",
+        "effective_date": "2026-12-01",
+        "effective_comment": "",
+        "amend_name": "試験研究の用に供する原子炉等の設置、運転等に関する規則等の一部を改正する規則",
+        "amend_no": "令和八年原子力規制委員会規則第八号",
+        "amendment_id": "508M60080000008",
+        "amend_published_date": "2026-11-05",
+        "compare_url": "https://laws.e-gov.go.jp/law/353M50000400077/20261201_508M60080000008?occasion_date=20261201&tab=compare",
+        "pending": false
+      }
+    ]
+  },
+  {
+    "law_id": "340M50000040011",
+    "law_no": "昭和四十年大蔵省令第十一号",
+    "law_name": "所得税法施行規則",
+    "law_type": "府省令",
+    "url": "https://laws.e-gov.go.jp/law/340M50000040011",
+    "updates": [
+      {
+        "law_data_id": 636875,
+        "sub_revision": "1",
+        "published_date": "1965-03-31",
+        "effective_date": "2026-12-01",
+        "effective_comment": "",
+        "amend_name": "所得税法施行規則の一部を改正する省令",
+        "amend_no": "令和八年財務省令第十七号",
+        "amendment_id": "508M60000040017",
+        "amend_published_date": "2026-03-31",
+        "compare_url": "https://laws.e-gov.go.jp/law/340M50000040011/20261201_508M60000040017?occasion_date=20261201&tab=compare",
+        "pending": false
+      }
+    ]
+  },
+  {
+    "law_id": "410M50000010047",
+    "law_no": "平成十年法務省令第四十七号",
+    "law_name": "投資事業有限責任組合契約及び有限責任事業組合契約登記規則",
+    "law_type": "府省令",
+    "url": "https://laws.e-gov.go.jp/law/410M50000010047",
+    "updates": [
+      {
+        "law_data_id": 651128,
+        "sub_revision": "1",
+        "published_date": "1998-10-20",
+        "effective_date": "2026-12-01",
+        "effective_comment": "",
+        "amend_name": "商業登記規則等の一部を改正する省令",
+        "amend_no": "令和八年法務省令第五十一号",
+        "amendment_id": "508M60000010051",
+        "amend_published_date": "2026-10-30",
+        "compare_url": "https://laws.e-gov.go.jp/law/410M50000010047/20261201_508M60000010051?occasion_date=20261201&tab=compare",
+        "pending": false
+      }
+    ]
+  },
+  {
+    "law_id": "410M50000010051",
+    "law_no": "平成十年法務省令第五十一号",
+    "law_name": "投資法人登記規則",
+    "law_type": "府省令",
+    "url": "https://laws.e-gov.go.jp/law/410M50000010051",
+    "updates": [
+      {
+        "law_data_id": 651130,
+        "sub_revision": "1",
+        "published_date": "1998-11-27",
+        "effective_date": "2026-12-01",
+        "effective_comment": "",
+        "amend_name": "商業登記規則等の一部を改正する省令",
+        "amend_no": "令和八年法務省令第五十一号",
+        "amendment_id": "508M60000010051",
+        "amend_published_date": "2026-10-30",
+        "compare_url": "https://laws.e-gov.go.jp/law/410M50000010051/20261201_508M60000010051?occasion_date=20261201&tab=compare",
+        "pending": false
+      }
+    ]
+  },
+  {
+    "law_id": "419M60000008037",
+    "law_no": "平成十九年総務省令第三十七号",
+    "law_name": "日本郵便株式会社法施行規則",
+    "law_type": "府省令",
+    "url": "https://laws.e-gov.go.jp/law/419M60000008037",
+    "updates": [
+      {
+        "law_data_id": 651092,
+        "sub_revision": "1",
+        "published_date": "2007-03-26",
+        "effective_date": "2026-12-01",
+        "effective_comment": "",
+        "amend_name": "日本郵政株式会社法施行規則等の一部を改正する省令",
+        "amend_no": "令和八年総務省令第百二十三号",
+        "amendment_id": "508M60000008123",
+        "amend_published_date": "2026-10-30",
+        "compare_url": "https://laws.e-gov.go.jp/law/419M60000008037/20261201_508M60000008123?occasion_date=20261201&tab=compare",
+        "pending": false
+      }
+    ]
+  },
+  {
+    "law_id": "418M60000008003",
+    "law_no": "平成十八年総務省令第三号",
+    "law_name": "日本郵政株式会社法施行規則",
+    "law_type": "府省令",
+    "url": "https://laws.e-gov.go.jp/law/418M60000008003",
+    "updates": [
+      {
+        "law_data_id": 651090,
+        "sub_revision": "1",
+        "published_date": "2006-01-20",
+        "effective_date": "2026-12-01",
+        "effective_comment": "",
+        "amend_name": "日本郵政株式会社法施行規則等の一部を改正する省令",
+        "amend_no": "令和八年総務省令第百二十三号",
+        "amendment_id": "508M60000008123",
+        "amend_published_date": "2026-10-30",
+        "compare_url": "https://laws.e-gov.go.jp/law/418M60000008003/20261201_508M60000008123?occasion_date=20261201&tab=compare",
+        "pending": false
+      }
+    ]
+  },
+  {
+    "law_id": "332M50000402001",
+    "law_no": "昭和三十二年総理府・通商産業省令第一号",
+    "law_name": "核原料物質又は核燃料物質の製錬の事業に関する規則",
+    "law_type": "府省令",
+    "url": "https://laws.e-gov.go.jp/law/332M50000402001",
+    "updates": [
+      {
+        "law_data_id": 651201,
+        "sub_revision": "1",
+        "published_date": "1957-12-09",
+        "effective_date": "2026-12-01",
+        "effective_comment": "",
+        "amend_name": "試験研究の用に供する原子炉等の設置、運転等に関する規則等の一部を改正する規則",
+        "amend_no": "令和八年原子力規制委員会規則第八号",
+        "amendment_id": "508M60080000008",
+        "amend_published_date": "2026-11-05",
+        "compare_url": "https://laws.e-gov.go.jp/law/332M50000402001/20261201_508M60080000008?occasion_date=20261201&tab=compare",
+        "pending": false
+      }
+    ]
+  },
+  {
+    "law_id": "332M50000002084",
+    "law_no": "昭和三十二年総理府令第八十四号",
+    "law_name": "核燃料物質の使用等に関する規則",
+    "law_type": "府省令",
+    "url": "https://laws.e-gov.go.jp/law/332M50000002084",
+    "updates": [
+      {
+        "law_data_id": 651209,
+        "sub_revision": "1",
+        "published_date": "1957-12-09",
+        "effective_date": "2026-12-01",
+        "effective_comment": "",
+        "amend_name": "試験研究の用に供する原子炉等の設置、運転等に関する規則等の一部を改正する規則",
+        "amend_no": "令和八年原子力規制委員会規則第八号",
+        "amendment_id": "508M60080000008",
+        "amend_published_date": "2026-11-05",
+        "compare_url": "https://laws.e-gov.go.jp/law/332M50000002084/20261201_508M60080000008?occasion_date=20261201&tab=compare",
+        "pending": false
+      }
+    ]
+  },
+  {
+    "law_id": "341M50000002037",
+    "law_no": "昭和四十一年総理府令第三十七号",
+    "law_name": "核燃料物質の加工の事業に関する規則",
+    "law_type": "府省令",
+    "url": "https://laws.e-gov.go.jp/law/341M50000002037",
+    "updates": [
+      {
+        "law_data_id": 651202,
+        "sub_revision": "1",
+        "published_date": "1966-07-19",
+        "effective_date": "2026-12-01",
+        "effective_comment": "",
+        "amend_name": "試験研究の用に供する原子炉等の設置、運転等に関する規則等の一部を改正する規則",
+        "amend_no": "令和八年原子力規制委員会規則第八号",
+        "amendment_id": "508M60080000008",
+        "amend_published_date": "2026-11-05",
+        "compare_url": "https://laws.e-gov.go.jp/law/341M50000002037/20261201_508M60080000008?occasion_date=20261201&tab=compare",
+        "pending": false
+      }
+    ]
+  },
+  {
+    "law_id": "420M60000400023",
+    "law_no": "平成二十年経済産業省令第二十三号",
+    "law_name": "核燃料物質又は核燃料物質によって汚染された物の第一種廃棄物埋設の事業に関する規則",
+    "law_type": "府省令",
+    "url": "https://laws.e-gov.go.jp/law/420M60000400023",
+    "updates": [
+      {
+        "law_data_id": 651212,
+        "sub_revision": "1",
+        "published_date": "2008-03-28",
+        "effective_date": "2026-12-01",
+        "effective_comment": "",
+        "amend_name": "試験研究の用に供する原子炉等の設置、運転等に関する規則等の一部を改正する規則",
+        "amend_no": "令和八年原子力規制委員会規則第八号",
+        "amendment_id": "508M60080000008",
+        "amend_published_date": "2026-11-05",
+        "compare_url": "https://laws.e-gov.go.jp/law/420M60000400023/20261201_508M60080000008?occasion_date=20261201&tab=compare",
+        "pending": false
+      }
+    ]
+  },
+  {
+    "law_id": "363M50000002047",
+    "law_no": "昭和六十三年総理府令第四十七号",
+    "law_name": "核燃料物質又は核燃料物質によつて汚染された物の廃棄物管理の事業に関する規則",
+    "law_type": "府省令",
+    "url": "https://laws.e-gov.go.jp/law/363M50000002047",
+    "updates": [
+      {
+        "law_data_id": 651208,
+        "sub_revision": "1",
+        "published_date": "1988-11-07",
+        "effective_date": "2026-12-01",
+        "effective_comment": "",
+        "amend_name": "試験研究の用に供する原子炉等の設置、運転等に関する規則等の一部を改正する規則",
+        "amend_no": "令和八年原子力規制委員会規則第八号",
+        "amendment_id": "508M60080000008",
+        "amend_published_date": "2026-11-05",
+        "compare_url": "https://laws.e-gov.go.jp/law/363M50000002047/20261201_508M60080000008?occasion_date=20261201&tab=compare",
+        "pending": false
+      }
+    ]
+  },
+  {
+    "law_id": "363M50000002001",
+    "law_no": "昭和六十三年総理府令第一号",
+    "law_name": "核燃料物質又は核燃料物質によつて汚染された物の第二種廃棄物埋設の事業に関する規則",
+    "law_type": "府省令",
+    "url": "https://laws.e-gov.go.jp/law/363M50000002001",
+    "updates": [
+      {
+        "law_data_id": 651207,
+        "sub_revision": "1",
+        "published_date": "1988-01-13",
+        "effective_date": "2026-12-01",
+        "effective_comment": "",
+        "amend_name": "試験研究の用に供する原子炉等の設置、運転等に関する規則等の一部を改正する規則",
+        "amend_no": "令和八年原子力規制委員会規則第八号",
+        "amendment_id": "508M60080000008",
+        "amend_published_date": "2026-11-05",
+        "compare_url": "https://laws.e-gov.go.jp/law/363M50000002001/20261201_508M60080000008?occasion_date=20261201&tab=compare",
+        "pending": false
+      }
+    ]
+  },
+  {
+    "law_id": "415M60000008027",
+    "law_no": "平成十五年総務省令第二十七号",
+    "law_name": "民間事業者による信書の送達に関する法律施行規則",
+    "law_type": "府省令",
+    "url": "https://laws.e-gov.go.jp/law/415M60000008027",
+    "updates": [
+      {
+        "law_data_id": 651095,
+        "sub_revision": "1",
+        "published_date": "2003-01-24",
+        "effective_date": "2026-12-01",
+        "effective_comment": "",
+        "amend_name": "郵便法施行規則等の一部を改正する省令",
+        "amend_no": "令和八年総務省令第百二十四号",
+        "amendment_id": "508M60000008124",
+        "amend_published_date": "2026-10-30",
+        "compare_url": "https://laws.e-gov.go.jp/law/415M60000008027/20261201_508M60000008124?occasion_date=20261201&tab=compare",
+        "pending": false
+      }
+    ]
+  },
+  {
+    "law_id": "410M50000010037",
+    "law_no": "平成十年法務省令第三十七号",
+    "law_name": "特定目的会社登記規則",
+    "law_type": "府省令",
+    "url": "https://laws.e-gov.go.jp/law/410M50000010037",
+    "updates": [
+      {
+        "law_data_id": 651129,
+        "sub_revision": "1",
+        "published_date": "1998-08-07",
+        "effective_date": "2026-12-01",
+        "effective_comment": "",
+        "amend_name": "商業登記規則等の一部を改正する省令",
+        "amend_no": "令和八年法務省令第五十一号",
+        "amendment_id": "508M60000010051",
+        "amend_published_date": "2026-10-30",
+        "compare_url": "https://laws.e-gov.go.jp/law/410M50000010037/20261201_508M60000010051?occasion_date=20261201&tab=compare",
+        "pending": false
+      }
+    ]
+  },
+  {
+    "law_id": "412M50000002122",
+    "law_no": "平成十二年総理府令第百二十二号",
+    "law_name": "研究開発段階発電用原子炉の設置、運転等に関する規則",
+    "law_type": "府省令",
+    "url": "https://laws.e-gov.go.jp/law/412M50000002122",
+    "updates": [
+      {
+        "law_data_id": 651211,
+        "sub_revision": "1",
+        "published_date": "2000-11-06",
+        "effective_date": "2026-12-01",
+        "effective_comment": "",
+        "amend_name": "試験研究の用に供する原子炉等の設置、運転等に関する規則等の一部を改正する規則",
+        "amend_no": "令和八年原子力規制委員会規則第八号",
+        "amendment_id": "508M60080000008",
+        "amend_published_date": "2026-11-05",
+        "compare_url": "https://laws.e-gov.go.jp/law/412M50000002122/20261201_508M60080000008?occasion_date=20261201&tab=compare",
+        "pending": false
+      }
+    ]
+  },
+  {
+    "law_id": "503M60000100150",
+    "law_no": "令和三年厚生労働省令第百五十号",
+    "law_name": "確定拠出年金における他制度掛金相当額及び共済掛金相当額の算定に関する省令",
+    "law_type": "府省令",
+    "url": "https://laws.e-gov.go.jp/law/503M60000100150",
+    "updates": [
+      {
+        "law_data_id": 640822,
+        "sub_revision": "1",
+        "published_date": "2021-09-01",
+        "effective_date": "2026-12-01",
+        "effective_comment": "",
+        "amend_name": "社会経済の変化を踏まえた年金制度の機能強化のための国民年金法等の一部を改正する等の法律の一部の施行に伴う関係省令の整備等及び経過措置に関する省令",
+        "amend_no": "令和八年厚生労働省令第百十一号",
+        "amendment_id": "508M60000100111",
+        "amend_published_date": "2026-06-30",
+        "compare_url": "https://laws.e-gov.go.jp/law/503M60000100150/20261201_508M60000100111?occasion_date=20261201&tab=compare",
+        "pending": false
+      }
+    ]
+  },
+  {
+    "law_id": "413M60000100175",
+    "law_no": "平成十三年厚生労働省令第百七十五号",
+    "law_name": "確定拠出年金法施行規則",
+    "law_type": "府省令",
+    "url": "https://laws.e-gov.go.jp/law/413M60000100175",
+    "updates": [
+      {
+        "law_data_id": 640820,
+        "sub_revision": "1",
+        "published_date": "2001-07-23",
+        "effective_date": "2026-12-01",
+        "effective_comment": "",
+        "amend_name": "社会経済の変化を踏まえた年金制度の機能強化のための国民年金法等の一部を改正する等の法律の一部の施行に伴う関係省令の整備等及び経過措置に関する省令",
+        "amend_no": "令和八年厚生労働省令第百十一号",
+        "amendment_id": "508M60000100111",
+        "amend_published_date": "2026-06-30",
+        "compare_url": "https://laws.e-gov.go.jp/law/413M60000100175/20261201_508M60000100111?occasion_date=20261201&tab=compare",
+        "pending": false
+      }
+    ]
+  },
+  {
+    "law_id": "413M60000102006",
+    "law_no": "平成十三年内閣府・厚生労働省令第六号",
+    "law_name": "確定拠出年金運営管理機関に関する命令",
+    "law_type": "府省令",
+    "url": "https://laws.e-gov.go.jp/law/413M60000102006",
+    "updates": [
+      {
+        "law_data_id": 640828,
+        "sub_revision": "1",
+        "published_date": "2001-07-23",
+        "effective_date": "2026-12-01",
+        "effective_comment": "",
+        "amend_name": "確定拠出年金運営管理機関に関する命令の一部を改正する命令",
+        "amend_no": "令和八年内閣府・厚生労働省令第十号",
+        "amendment_id": "508M60000102010",
+        "amend_published_date": "2026-06-30",
+        "compare_url": "https://laws.e-gov.go.jp/law/413M60000102006/20261201_508M60000102010?occasion_date=20261201&tab=compare",
+        "pending": false
+      }
+    ]
+  },
+  {
+    "law_id": "332M50000040015",
+    "law_no": "昭和三十二年大蔵省令第十五号",
+    "law_name": "租税特別措置法施行規則",
+    "law_type": "府省令",
+    "url": "https://laws.e-gov.go.jp/law/332M50000040015",
+    "updates": [
+      {
+        "law_data_id": 636896,
+        "sub_revision": "2",
+        "published_date": "1957-03-31",
+        "effective_date": "2026-12-03",
+        "effective_comment": "",
+        "amend_name": "租税特別措置法施行規則等の一部を改正する省令",
+        "amend_no": "令和八年財務省令第二十一号",
+        "amendment_id": "508M60000040021",
+        "amend_published_date": "2026-03-31",
+        "compare_url": "https://laws.e-gov.go.jp/law/332M50000040015/20261203_508M60000040021?occasion_date=20261203&tab=compare",
+        "pending": true
+      },
+      {
+        "law_data_id": 636891,
+        "sub_revision": "2",
+        "published_date": "1957-03-31",
+        "effective_date": "2026-12-01",
+        "effective_comment": "",
+        "amend_name": "租税特別措置法施行規則等の一部を改正する省令",
+        "amend_no": "令和八年財務省令第二十一号",
+        "amendment_id": "508M60000040021",
+        "amend_published_date": "2026-03-31",
+        "compare_url": "https://laws.e-gov.go.jp/law/332M50000040015/20261201_508M60000040021?occasion_date=20261201&tab=compare",
         "pending": false
       },
       {
-        "law_data_id": 640912,
-        "sub_revision": "1",
-        "published_date": "2001-01-06",
-        "effective_date": "2026-07-10",
+        "law_data_id": 636898,
+        "sub_revision": "2",
+        "published_date": "1957-03-31",
+        "effective_date": "2026-11-24",
         "effective_comment": "",
-        "amend_name": "国税不服審判所組織規則及び財務省組織規則の一部を改正する省令",
-        "amend_no": "令和八年財務省令第四十八号",
-        "amendment_id": "508M60000040048",
-        "amend_published_date": "2026-07-01",
-        "compare_url": "https://laws.e-gov.go.jp/law/413M60000040001/20260710_508M60000040048?occasion_date=20260710&tab=compare",
+        "amend_name": "租税特別措置法施行規則等の一部を改正する省令",
+        "amend_no": "令和八年財務省令第二十一号",
+        "amendment_id": "508M60000040021",
+        "amend_published_date": "2026-03-31",
+        "compare_url": "https://laws.e-gov.go.jp/law/332M50000040015/20261124_508M60000040021?occasion_date=20261124&tab=compare",
+        "pending": false
+      },
+      {
+        "law_data_id": 636895,
+        "sub_revision": "2",
+        "published_date": "1957-03-31",
+        "effective_date": "2026-11-20",
+        "effective_comment": "",
+        "amend_name": "租税特別措置法施行規則等の一部を改正する省令",
+        "amend_no": "令和八年財務省令第二十一号",
+        "amendment_id": "508M60000040021",
+        "amend_published_date": "2026-03-31",
+        "compare_url": "https://laws.e-gov.go.jp/law/332M50000040015/20261120_508M60000040021?occasion_date=20261120&tab=compare",
         "pending": false
       }
     ]
   },
   {
-    "law_id": "507M60000002021",
-    "law_no": "令和七年内閣府令第二十一号",
-    "law_name": "金融商品取引法の審判手続等における参考人及び鑑定人の旅費及び手当に関する内閣府令",
+    "law_id": "353M50000800070",
+    "law_no": "昭和五十三年運輸省令第七十号",
+    "law_name": "船舶に設置する原子炉（研究開発段階にあるものを除く。）の設置、運転等に関する規則",
     "law_type": "府省令",
-    "url": "https://laws.e-gov.go.jp/law/507M60000002021",
+    "url": "https://laws.e-gov.go.jp/law/353M50000800070",
     "updates": [
       {
-        "law_data_id": 650171,
+        "law_data_id": 651204,
         "sub_revision": "1",
-        "published_date": "2025-03-26",
-        "effective_date": "2026-11-30",
+        "published_date": "1978-12-28",
+        "effective_date": "2026-12-01",
         "effective_comment": "",
-        "amend_name": "金融商品取引法第六章の二の規定による課徴金に関する内閣府令の一部を改正する内閣府令",
-        "amend_no": "令和八年内閣府令第八十号",
-        "amendment_id": "508M60000002080",
-        "amend_published_date": "2026-09-16",
-        "compare_url": "https://laws.e-gov.go.jp/law/507M60000002021/20261130_508M60000002080?occasion_date=20261130&tab=compare",
+        "amend_name": "試験研究の用に供する原子炉等の設置、運転等に関する規則等の一部を改正する規則",
+        "amend_no": "令和八年原子力規制委員会規則第八号",
+        "amendment_id": "508M60080000008",
+        "amend_published_date": "2026-11-05",
+        "compare_url": "https://laws.e-gov.go.jp/law/353M50000800070/20261201_508M60080000008?occasion_date=20261201&tab=compare",
         "pending": false
       }
     ]
   },
   {
-    "law_id": "417M60000002017",
-    "law_no": "平成十七年内閣府令第十七号",
-    "law_name": "金融商品取引法第六章の二の規定による課徴金に関する内閣府令",
+    "law_id": "332M50000002083",
+    "law_no": "昭和三十二年総理府令第八十三号",
+    "law_name": "試験研究の用に供する原子炉等の設置、運転等に関する規則",
     "law_type": "府省令",
-    "url": "https://laws.e-gov.go.jp/law/417M60000002017",
+    "url": "https://laws.e-gov.go.jp/law/332M50000002083",
     "updates": [
       {
-        "law_data_id": 650187,
+        "law_data_id": 651205,
         "sub_revision": "1",
-        "published_date": "2005-03-04",
-        "effective_date": "2026-11-30",
+        "published_date": "1957-12-09",
+        "effective_date": "2026-12-01",
         "effective_comment": "",
-        "amend_name": "金融商品取引法第六章の二の規定による課徴金に関する内閣府令の一部を改正する内閣府令",
-        "amend_no": "令和八年内閣府令第八十号",
-        "amendment_id": "508M60000002080",
-        "amend_published_date": "2026-09-16",
-        "compare_url": "https://laws.e-gov.go.jp/law/417M60000002017/20261130_508M60000002080?occasion_date=20261130&tab=compare",
+        "amend_name": "試験研究の用に供する原子炉等の設置、運転等に関する規則等の一部を改正する規則",
+        "amend_no": "令和八年原子力規制委員会規則第八号",
+        "amendment_id": "508M60080000008",
+        "amend_published_date": "2026-11-05",
+        "compare_url": "https://laws.e-gov.go.jp/law/332M50000002083/20261201_508M60080000008?occasion_date=20261201&tab=compare",
+        "pending": false
+      }
+    ]
+  },
+  {
+    "law_id": "415M60000008005",
+    "law_no": "平成十五年総務省令第五号",
+    "law_name": "郵便法施行規則",
+    "law_type": "府省令",
+    "url": "https://laws.e-gov.go.jp/law/415M60000008005",
+    "updates": [
+      {
+        "law_data_id": 651093,
+        "sub_revision": "1",
+        "published_date": "2003-01-14",
+        "effective_date": "2026-12-01",
+        "effective_comment": "",
+        "amend_name": "郵便法施行規則等の一部を改正する省令",
+        "amend_no": "令和八年総務省令第百二十四号",
+        "amendment_id": "508M60000008124",
+        "amend_published_date": "2026-10-30",
+        "compare_url": "https://laws.e-gov.go.jp/law/415M60000008005/20261201_508M60000008124?occasion_date=20261201&tab=compare",
+        "pending": false
+      }
+    ]
+  },
+  {
+    "law_id": "412M50000010028",
+    "law_no": "平成十二年法務省令第二十八号",
+    "law_name": "電気通信回線による登記情報の提供に関する法律施行規則",
+    "law_type": "府省令",
+    "url": "https://laws.e-gov.go.jp/law/412M50000010028",
+    "updates": [
+      {
+        "law_data_id": 651127,
+        "sub_revision": "1",
+        "published_date": "2000-05-15",
+        "effective_date": "2026-12-01",
+        "effective_comment": "",
+        "amend_name": "商業登記規則等の一部を改正する省令",
+        "amend_no": "令和八年法務省令第五十一号",
+        "amendment_id": "508M60000010051",
+        "amend_published_date": "2026-10-30",
+        "compare_url": "https://laws.e-gov.go.jp/law/412M50000010028/20261201_508M60000010051?occasion_date=20261201&tab=compare",
         "pending": false
       }
     ]
