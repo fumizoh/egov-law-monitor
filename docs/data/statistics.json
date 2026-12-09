@@ -1,18 +1,20 @@
 {
   "egov": {
-    "last_update": "20261207",
-    "update_count": 6,
-    "updated_law_count": 2,
+    "last_update": "20261208",
+    "update_count": 55,
+    "updated_law_count": 46,
     "source": {
-      "egov": 6
+      "egov": 55
     },
     "law_type": {
-      "政令": 1,
-      "府省令": 5
+      "法律": 5,
+      "政令": 29,
+      "府省令": 21
     },
     "law_count": {
-      "政令": 1,
-      "府省令": 1
+      "法律": 2,
+      "政令": 28,
+      "府省令": 16
     }
   }
 }
