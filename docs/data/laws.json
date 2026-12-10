@@ -1,1087 +1,1152 @@
 [
   {
-    "law_id": "410AC0000000104",
-    "law_no": "平成十年法律第百四号",
-    "law_name": "動産及び債権の譲渡の対抗要件に関する民法の特例等に関する法律",
+    "law_id": "333AC0000000079",
+    "law_no": "昭和三十三年法律第七十九号",
+    "law_name": "下水道法",
     "law_type": "法律",
-    "url": "https://laws.e-gov.go.jp/law/410AC0000000104",
+    "url": "https://laws.e-gov.go.jp/law/333AC0000000079",
     "updates": [
       {
-        "law_data_id": 626270,
+        "law_data_id": 636828,
         "sub_revision": "1",
-        "published_date": "1998-06-12",
-        "effective_date": "2027-12-05",
-        "effective_comment": "譲渡担保契約及び所有権留保契約に関する法律（令和七年法律第五十六号）の施行の日",
-        "amend_name": "譲渡担保契約及び所有権留保契約に関する法律の施行に伴う関係法律の整備等に関する法律",
-        "amend_no": "令和七年法律第五十七号",
-        "amendment_id": "507AC0000000057",
-        "amend_published_date": "2025-06-06",
-        "compare_url": "https://laws.e-gov.go.jp/law/410AC0000000104/20271205_507AC0000000057?occasion_date=20271205&tab=compare",
+        "published_date": "1958-04-24",
+        "effective_date": "2027-01-12",
+        "effective_comment": "",
+        "amend_name": "下水道法等の一部を改正する法律",
+        "amend_no": "令和八年法律第六十五号",
+        "amendment_id": "508AC0000000065",
+        "amend_published_date": "2026-07-23",
+        "compare_url": "https://laws.e-gov.go.jp/law/333AC0000000079/20270112_508AC0000000065?occasion_date=20270112&tab=compare",
         "pending": true
       }
     ]
   },
   {
-    "law_id": "325AC0000000226",
-    "law_no": "昭和二十五年法律第二百二十六号",
-    "law_name": "地方税法",
+    "law_id": "508AC0000000092",
+    "law_no": "令和八年法律第九十二号",
+    "law_name": "原油等の安定的な輸送の確保のための指定水路の利用の合理化に関する法律",
     "law_type": "法律",
-    "url": "https://laws.e-gov.go.jp/law/325AC0000000226",
+    "url": "https://laws.e-gov.go.jp/law/508AC0000000092",
     "updates": [
       {
-        "law_data_id": 627059,
-        "sub_revision": "3",
-        "published_date": "1950-07-31",
-        "effective_date": "2030-06-19",
-        "effective_comment": "公布の日から起算して五年を超えない範囲内において政令で定める日",
-        "amend_name": "社会経済の変化を踏まえた年金制度の機能強化のための国民年金法等の一部を改正する等の法律",
-        "amend_no": "令和七年法律第七十四号",
-        "amendment_id": "507AC0000000074",
-        "amend_published_date": "2025-06-20",
-        "compare_url": "https://laws.e-gov.go.jp/law/325AC0000000226/20300619_507AC0000000074?occasion_date=20300619&tab=compare",
+        "law_data_id": 650682,
+        "sub_revision": "1",
+        "published_date": "2026-12-09",
+        "effective_date": "2028-04-01",
+        "effective_comment": "",
+        "amend_name": "新規制定",
+        "amend_no": "",
+        "amendment_id": null,
+        "amend_published_date": "2026-12-09",
+        "compare_url": null,
         "pending": true
       },
       {
-        "law_data_id": 637580,
+        "law_data_id": 650681,
         "sub_revision": "1",
-        "published_date": "1950-07-31",
-        "effective_date": "2029-06-24",
-        "effective_comment": "公布の日から起算して三年を超えない範囲内において政令で定める日",
-        "amend_name": "社会福祉法等の一部を改正する法律",
-        "amend_no": "令和八年法律第五十一号",
-        "amendment_id": "508AC0000000051",
-        "amend_published_date": "2026-06-25",
-        "compare_url": "https://laws.e-gov.go.jp/law/325AC0000000226/20290624_508AC0000000051?occasion_date=20290624&tab=compare",
+        "published_date": "2026-12-09",
+        "effective_date": "2027-06-08",
+        "effective_comment": "公布の日から起算して六月を超えない範囲内において政令で定める日",
+        "amend_name": "新規制定",
+        "amend_no": "",
+        "amendment_id": null,
+        "amend_published_date": "2026-12-09",
+        "compare_url": null,
         "pending": true
       },
       {
-        "law_data_id": 631194,
+        "law_data_id": 650680,
         "sub_revision": "1",
+        "published_date": "2026-12-09",
+        "effective_date": "2026-12-09",
+        "effective_comment": "",
+        "amend_name": "新規制定",
+        "amend_no": "",
+        "amendment_id": null,
+        "amend_published_date": "2026-12-09",
+        "compare_url": null,
+        "pending": false
+      }
+    ]
+  },
+  {
+    "law_id": "411AC0000000192",
+    "law_no": "平成十一年法律第百九十二号",
+    "law_name": "国立研究開発法人農業・食品産業技術総合研究機構法",
+    "law_type": "法律",
+    "url": "https://laws.e-gov.go.jp/law/411AC0000000192",
+    "updates": [
+      {
+        "law_data_id": 637588,
+        "sub_revision": "1",
+        "published_date": "1999-12-22",
+        "effective_date": "2026-12-01",
+        "effective_comment": "",
+        "amend_name": "種苗法の一部を改正する法律",
+        "amend_no": "令和八年法律第七十二号",
+        "amendment_id": "508AC0000000072",
+        "amend_published_date": "2026-07-24",
+        "compare_url": "https://laws.e-gov.go.jp/law/411AC0000000192/20261201_508AC0000000072?occasion_date=20261201&tab=compare",
+        "pending": false
+      },
+      {
+        "law_data_id": 637584,
+        "sub_revision": "1",
+        "published_date": "1999-12-22",
+        "effective_date": "2026-12-01",
+        "effective_comment": "",
+        "amend_name": "重要品種の育成及びその種苗の生産の振興に関する法律",
+        "amend_no": "令和八年法律第七十一号",
+        "amendment_id": "508AC0000000071",
+        "amend_published_date": "2026-07-24",
+        "compare_url": "https://laws.e-gov.go.jp/law/411AC0000000192/20261201_508AC0000000071?occasion_date=20261201&tab=compare",
+        "pending": false
+      }
+    ]
+  },
+  {
+    "law_id": "322AC0000000067",
+    "law_no": "昭和二十二年法律第六十七号",
+    "law_name": "地方自治法",
+    "law_type": "法律",
+    "url": "https://laws.e-gov.go.jp/law/322AC0000000067",
+    "updates": [
+      {
+        "law_data_id": 636815,
+        "sub_revision": "1",
+        "published_date": "1947-04-17",
+        "effective_date": "2027-01-12",
+        "effective_comment": "",
+        "amend_name": "下水道法等の一部を改正する法律",
+        "amend_no": "令和八年法律第六十五号",
+        "amendment_id": "508AC0000000065",
+        "amend_published_date": "2026-07-23",
+        "compare_url": "https://laws.e-gov.go.jp/law/322AC0000000067/20270112_508AC0000000065?occasion_date=20270112&tab=compare",
+        "pending": true
+      },
+      {
+        "law_data_id": 622752,
+        "sub_revision": "12",
+        "published_date": "1947-04-17",
+        "effective_date": "2027-01-01",
+        "effective_comment": "",
+        "amend_name": "政治資金規正法等の一部を改正する法律",
+        "amend_no": "令和七年法律第二号",
+        "amendment_id": "507AC1000000002",
+        "amend_published_date": "2025-01-08",
+        "compare_url": "https://laws.e-gov.go.jp/law/322AC0000000067/20270101_507AC1000000002?occasion_date=20270101&tab=compare",
+        "pending": true
+      },
+      {
+        "law_data_id": 636813,
+        "sub_revision": "1",
+        "published_date": "1947-04-17",
+        "effective_date": "2026-12-03",
+        "effective_comment": "",
+        "amend_name": "地域の自主性及び自立性を高めるための改革の推進を図るための関係法律の整備に関する法律",
+        "amend_no": "令和八年法律第二十七号",
+        "amendment_id": "508AC0000000027",
+        "amend_published_date": "2026-06-03",
+        "compare_url": "https://laws.e-gov.go.jp/law/322AC0000000067/20261203_508AC0000000027?occasion_date=20261203&tab=compare",
+        "pending": false
+      },
+      {
+        "law_data_id": 637583,
+        "sub_revision": "1",
+        "published_date": "1947-04-17",
+        "effective_date": "2026-12-01",
+        "effective_comment": "",
+        "amend_name": "重要品種の育成及びその種苗の生産の振興に関する法律",
+        "amend_no": "令和八年法律第七十一号",
+        "amendment_id": "508AC0000000071",
+        "amend_published_date": "2026-07-24",
+        "compare_url": "https://laws.e-gov.go.jp/law/322AC0000000067/20261201_508AC0000000071?occasion_date=20261201&tab=compare",
+        "pending": false
+      }
+    ]
+  },
+  {
+    "law_id": "416AC0000000059",
+    "law_no": "平成十六年法律第五十九号",
+    "law_name": "市町村の合併の特例に関する法律",
+    "law_type": "法律",
+    "url": "https://laws.e-gov.go.jp/law/416AC0000000059",
+    "updates": [
+      {
+        "law_data_id": 636823,
+        "sub_revision": "1",
+        "published_date": "2004-05-26",
+        "effective_date": "2027-01-12",
+        "effective_comment": "",
+        "amend_name": "下水道法等の一部を改正する法律",
+        "amend_no": "令和八年法律第六十五号",
+        "amendment_id": "508AC0000000065",
+        "amend_published_date": "2026-07-23",
+        "compare_url": "https://laws.e-gov.go.jp/law/416AC0000000059/20270112_508AC0000000065?occasion_date=20270112&tab=compare",
+        "pending": true
+      }
+    ]
+  },
+  {
+    "law_id": "325AC0000000201",
+    "law_no": "昭和二十五年法律第二百一号",
+    "law_name": "建築基準法",
+    "law_type": "法律",
+    "url": "https://laws.e-gov.go.jp/law/325AC0000000201",
+    "updates": [
+      {
+        "law_data_id": 636817,
+        "sub_revision": "1",
+        "published_date": "1950-05-24",
+        "effective_date": "2027-01-12",
+        "effective_comment": "",
+        "amend_name": "下水道法等の一部を改正する法律",
+        "amend_no": "令和八年法律第六十五号",
+        "amendment_id": "508AC0000000065",
+        "amend_published_date": "2026-07-23",
+        "compare_url": "https://laws.e-gov.go.jp/law/325AC0000000201/20270112_508AC0000000065?occasion_date=20270112&tab=compare",
+        "pending": true
+      }
+    ]
+  },
+  {
+    "law_id": "347AC0000000041",
+    "law_no": "昭和四十七年法律第四十一号",
+    "law_name": "日本下水道事業団法",
+    "law_type": "法律",
+    "url": "https://laws.e-gov.go.jp/law/347AC0000000041",
+    "updates": [
+      {
+        "law_data_id": 636816,
+        "sub_revision": "1",
+        "published_date": "1972-05-29",
+        "effective_date": "2027-01-12",
+        "effective_comment": "",
+        "amend_name": "下水道法等の一部を改正する法律",
+        "amend_no": "令和八年法律第六十五号",
+        "amendment_id": "508AC0000000065",
+        "amend_published_date": "2026-07-23",
+        "compare_url": "https://laws.e-gov.go.jp/law/347AC0000000041/20270112_508AC0000000065?occasion_date=20270112&tab=compare",
+        "pending": true
+      }
+    ]
+  },
+  {
+    "law_id": "406AC0000000008",
+    "law_no": "平成六年法律第八号",
+    "law_name": "水道原水水質保全事業の実施の促進に関する法律",
+    "law_type": "法律",
+    "url": "https://laws.e-gov.go.jp/law/406AC0000000008",
+    "updates": [
+      {
+        "law_data_id": 636820,
+        "sub_revision": "1",
+        "published_date": "1994-03-04",
+        "effective_date": "2027-01-12",
+        "effective_comment": "",
+        "amend_name": "下水道法等の一部を改正する法律",
+        "amend_no": "令和八年法律第六十五号",
+        "amendment_id": "508AC0000000065",
+        "amend_published_date": "2026-07-23",
+        "compare_url": "https://laws.e-gov.go.jp/law/406AC0000000008/20270112_508AC0000000065?occasion_date=20270112&tab=compare",
+        "pending": true
+      }
+    ]
+  },
+  {
+    "law_id": "358AC1000000043",
+    "law_no": "昭和五十八年法律第四十三号",
+    "law_name": "浄化槽法",
+    "law_type": "法律",
+    "url": "https://laws.e-gov.go.jp/law/358AC1000000043",
+    "updates": [
+      {
+        "law_data_id": 636818,
+        "sub_revision": "1",
+        "published_date": "1983-05-18",
+        "effective_date": "2027-01-12",
+        "effective_comment": "",
+        "amend_name": "下水道法等の一部を改正する法律",
+        "amend_no": "令和八年法律第六十五号",
+        "amendment_id": "508AC0000000065",
+        "amend_published_date": "2026-07-23",
+        "compare_url": "https://laws.e-gov.go.jp/law/358AC1000000043/20270112_508AC0000000065?occasion_date=20270112&tab=compare",
+        "pending": true
+      }
+    ]
+  },
+  {
+    "law_id": "419AC0000000023",
+    "law_no": "平成十九年法律第二十三号",
+    "law_name": "特別会計に関する法律",
+    "law_type": "法律",
+    "url": "https://laws.e-gov.go.jp/law/419AC0000000023",
+    "updates": [
+      {
+        "law_data_id": 637591,
+        "sub_revision": "1",
+        "published_date": "2007-03-31",
+        "effective_date": "2027-04-01",
+        "effective_comment": "",
+        "amend_name": "主要食糧の需給及び価格の安定に関する法律の一部を改正する法律",
+        "amend_no": "令和八年法律第五十五号",
+        "amendment_id": "508AC0000000055",
+        "amend_published_date": "2026-07-15",
+        "compare_url": "https://laws.e-gov.go.jp/law/419AC0000000023/20270401_508AC0000000055?occasion_date=20270401&tab=compare",
+        "pending": true
+      },
+      {
+        "law_data_id": 636778,
+        "sub_revision": "1",
+        "published_date": "2007-03-31",
+        "effective_date": "2026-12-02",
+        "effective_comment": "",
+        "amend_name": "電気事業法の一部を改正する法律",
+        "amend_no": "令和八年法律第六十八号",
+        "amendment_id": "508AC0000000068",
+        "amend_published_date": "2026-07-24",
+        "compare_url": "https://laws.e-gov.go.jp/law/419AC0000000023/20261202_508AC0000000068?occasion_date=20261202&tab=compare",
+        "pending": false
+      }
+    ]
+  },
+  {
+    "law_id": "508AC0000000093",
+    "law_no": "令和八年法律第九十三号",
+    "law_name": "特定貨物保険契約及び特定船舶保険契約の履行の確保に関する特別措置法",
+    "law_type": "法律",
+    "url": "https://laws.e-gov.go.jp/law/508AC0000000093",
+    "updates": [
+      {
+        "law_data_id": 650683,
+        "sub_revision": "1",
+        "published_date": "2026-12-09",
+        "effective_date": "2027-03-08",
+        "effective_comment": "公布の日から起算して三月を超えない範囲内において政令で定める日",
+        "amend_name": "新規制定",
+        "amend_no": "",
+        "amendment_id": null,
+        "amend_published_date": "2026-12-09",
+        "compare_url": null,
+        "pending": true
+      }
+    ]
+  },
+  {
+    "law_id": "414AC0000000094",
+    "law_no": "平成十四年法律第九十四号",
+    "law_name": "独立行政法人エネルギー・金属鉱物資源機構法",
+    "law_type": "法律",
+    "url": "https://laws.e-gov.go.jp/law/414AC0000000094",
+    "updates": [
+      {
+        "law_data_id": 650679,
+        "sub_revision": "1",
+        "published_date": "2002-07-26",
+        "effective_date": "2028-04-01",
+        "effective_comment": "",
+        "amend_name": "原油等の安定的な輸送の確保のための指定水路の利用の合理化に関する法律",
+        "amend_no": "令和八年法律第九十二号",
+        "amendment_id": "508AC0000000092",
+        "amend_published_date": "2026-12-09",
+        "compare_url": "https://laws.e-gov.go.jp/law/414AC0000000094/20280401_508AC0000000092?occasion_date=20280401&tab=compare",
+        "pending": true
+      },
+      {
+        "law_data_id": 650677,
+        "sub_revision": "1",
+        "published_date": "2002-07-26",
+        "effective_date": "2027-06-08",
+        "effective_comment": "公布の日から起算して六月を超えない範囲内において政令で定める日",
+        "amend_name": "原油等の安定的な輸送の確保のための指定水路の利用の合理化に関する法律",
+        "amend_no": "令和八年法律第九十二号",
+        "amendment_id": "508AC0000000092",
+        "amend_published_date": "2026-12-09",
+        "compare_url": "https://laws.e-gov.go.jp/law/414AC0000000094/20270608_508AC0000000092?occasion_date=20270608&tab=compare",
+        "pending": true
+      },
+      {
+        "law_data_id": 650675,
+        "sub_revision": "1",
+        "published_date": "2002-07-26",
+        "effective_date": "2026-12-09",
+        "effective_comment": "",
+        "amend_name": "原油等の安定的な輸送の確保のための指定水路の利用の合理化に関する法律",
+        "amend_no": "令和八年法律第九十二号",
+        "amendment_id": "508AC0000000092",
+        "amend_published_date": "2026-12-09",
+        "compare_url": "https://laws.e-gov.go.jp/law/414AC0000000094/20261209_508AC0000000092?occasion_date=20261209&tab=compare",
+        "pending": false
+      }
+    ]
+  },
+  {
+    "law_id": "415AC0000000100",
+    "law_no": "平成十五年法律第百号",
+    "law_name": "独立行政法人都市再生機構法",
+    "law_type": "法律",
+    "url": "https://laws.e-gov.go.jp/law/415AC0000000100",
+    "updates": [
+      {
+        "law_data_id": 636819,
+        "sub_revision": "1",
+        "published_date": "2003-06-20",
+        "effective_date": "2027-01-12",
+        "effective_comment": "",
+        "amend_name": "下水道法等の一部を改正する法律",
+        "amend_no": "令和八年法律第六十五号",
+        "amendment_id": "508AC0000000065",
+        "amend_published_date": "2026-07-23",
+        "compare_url": "https://laws.e-gov.go.jp/law/415AC0000000100/20270112_508AC0000000065?occasion_date=20270112&tab=compare",
+        "pending": true
+      }
+    ]
+  },
+  {
+    "law_id": "411AC0000000099",
+    "law_no": "平成十一年法律第九十九号",
+    "law_name": "経済産業省設置法",
+    "law_type": "法律",
+    "url": "https://laws.e-gov.go.jp/law/411AC0000000099",
+    "updates": [
+      {
+        "law_data_id": 650678,
+        "sub_revision": "1",
+        "published_date": "1999-07-16",
+        "effective_date": "2027-06-08",
+        "effective_comment": "公布の日から起算して六月を超えない範囲内において政令で定める日",
+        "amend_name": "原油等の安定的な輸送の確保のための指定水路の利用の合理化に関する法律",
+        "amend_no": "令和八年法律第九十二号",
+        "amendment_id": "508AC0000000092",
+        "amend_published_date": "2026-12-09",
+        "compare_url": "https://laws.e-gov.go.jp/law/411AC0000000099/20270608_508AC0000000092?occasion_date=20270608&tab=compare",
+        "pending": true
+      },
+      {
+        "law_data_id": 624143,
+        "sub_revision": "2",
+        "published_date": "1999-07-16",
+        "effective_date": "2026-12-11",
+        "effective_comment": "",
+        "amend_name": "円滑な事業再生を図るための事業者の金融機関等に対する債務の調整の手続等に関する法律",
+        "amend_no": "令和七年法律第六十七号",
+        "amendment_id": "507AC0000000067",
+        "amend_published_date": "2025-06-13",
+        "compare_url": "https://laws.e-gov.go.jp/law/411AC0000000099/20261211_507AC0000000067?occasion_date=20261211&tab=compare",
+        "pending": true
+      },
+      {
+        "law_data_id": 650676,
+        "sub_revision": "1",
+        "published_date": "1999-07-16",
+        "effective_date": "2026-12-09",
+        "effective_comment": "",
+        "amend_name": "原油等の安定的な輸送の確保のための指定水路の利用の合理化に関する法律",
+        "amend_no": "令和八年法律第九十二号",
+        "amendment_id": "508AC0000000092",
+        "amend_published_date": "2026-12-09",
+        "compare_url": "https://laws.e-gov.go.jp/law/411AC0000000099/20261209_508AC0000000092?occasion_date=20261209&tab=compare",
+        "pending": false
+      }
+    ]
+  },
+  {
+    "law_id": "329AC0000000165",
+    "law_no": "昭和二十九年法律第百六十五号",
+    "law_name": "自衛隊法",
+    "law_type": "法律",
+    "url": "https://laws.e-gov.go.jp/law/329AC0000000165",
+    "updates": [
+      {
+        "law_data_id": 650689,
+        "sub_revision": "1",
+        "published_date": "1954-06-09",
+        "effective_date": "2027-06-08",
+        "effective_comment": "公布の日から起算して六月を超えない範囲内において政令で定める日",
+        "amend_name": "警察官職務執行法の一部を改正する法律",
+        "amend_no": "令和八年法律第九十一号",
+        "amendment_id": "508AC0000000091",
+        "amend_published_date": "2026-12-09",
+        "compare_url": "https://laws.e-gov.go.jp/law/329AC0000000165/20270608_508AC0000000091?occasion_date=20270608&tab=compare",
+        "pending": true
+      },
+      {
+        "law_data_id": 636602,
+        "sub_revision": "1",
+        "published_date": "1954-06-09",
+        "effective_date": "2027-01-01",
+        "effective_comment": "",
+        "amend_name": "防衛省設置法等の一部を改正する法律",
+        "amend_no": "令和八年法律第五十三号",
+        "amendment_id": "508AC0000000053",
+        "amend_published_date": "2026-07-03",
+        "compare_url": "https://laws.e-gov.go.jp/law/329AC0000000165/20270101_508AC0000000053?occasion_date=20270101&tab=compare",
+        "pending": true
+      }
+    ]
+  },
+  {
+    "law_id": "323AC0000000136",
+    "law_no": "昭和二十三年法律第百三十六号",
+    "law_name": "警察官職務執行法",
+    "law_type": "法律",
+    "url": "https://laws.e-gov.go.jp/law/323AC0000000136",
+    "updates": [
+      {
+        "law_data_id": 650690,
+        "sub_revision": "1",
+        "published_date": "1948-07-12",
+        "effective_date": "2027-06-08",
+        "effective_comment": "公布の日から起算して六月を超えない範囲内において政令で定める日",
+        "amend_name": "警察官職務執行法の一部を改正する法律",
+        "amend_no": "令和八年法律第九十一号",
+        "amendment_id": "508AC0000000091",
+        "amend_published_date": "2026-12-09",
+        "compare_url": "https://laws.e-gov.go.jp/law/323AC0000000136/20270608_508AC0000000091?occasion_date=20270608&tab=compare",
+        "pending": true
+      }
+    ]
+  },
+  {
+    "law_id": "331AC0000000007",
+    "law_no": "昭和三十一年法律第七号",
+    "law_name": "道路整備特別措置法",
+    "law_type": "法律",
+    "url": "https://laws.e-gov.go.jp/law/331AC0000000007",
+    "updates": [
+      {
+        "law_data_id": 636826,
+        "sub_revision": "1",
+        "published_date": "1956-03-14",
+        "effective_date": "2027-01-12",
+        "effective_comment": "",
+        "amend_name": "下水道法等の一部を改正する法律",
+        "amend_no": "令和八年法律第六十五号",
+        "amendment_id": "508AC0000000065",
+        "amend_published_date": "2026-07-23",
+        "compare_url": "https://laws.e-gov.go.jp/law/331AC0000000007/20270112_508AC0000000065?occasion_date=20270112&tab=compare",
+        "pending": true
+      }
+    ]
+  },
+  {
+    "law_id": "327AC1000000180",
+    "law_no": "昭和二十七年法律第百八十号",
+    "law_name": "道路法",
+    "law_type": "法律",
+    "url": "https://laws.e-gov.go.jp/law/327AC1000000180",
+    "updates": [
+      {
+        "law_data_id": 636827,
+        "sub_revision": "1",
+        "published_date": "1952-06-10",
+        "effective_date": "2027-01-12",
+        "effective_comment": "",
+        "amend_name": "下水道法等の一部を改正する法律",
+        "amend_no": "令和八年法律第六十五号",
+        "amendment_id": "508AC0000000065",
+        "amend_published_date": "2026-07-23",
+        "compare_url": "https://laws.e-gov.go.jp/law/327AC1000000180/20270112_508AC0000000065?occasion_date=20270112&tab=compare",
+        "pending": true
+      }
+    ]
+  },
+  {
+    "law_id": "325CO0000000245",
+    "law_no": "昭和二十五年政令第二百四十五号",
+    "law_name": "地方税法施行令",
+    "law_type": "政令",
+    "url": "https://laws.e-gov.go.jp/law/325CO0000000245",
+    "updates": [
+      {
+        "law_data_id": 636168,
+        "sub_revision": "4",
         "published_date": "1950-07-31",
         "effective_date": "2029-04-01",
         "effective_comment": "",
-        "amend_name": "地方税法等の一部を改正する法律",
-        "amend_no": "令和八年法律第二号",
-        "amendment_id": "508AC0000000002",
+        "amend_name": "地方税法施行令等の一部を改正する政令",
+        "amend_no": "令和八年政令第八十三号",
+        "amendment_id": "508CO0000000083",
         "amend_published_date": "2026-03-31",
-        "compare_url": "https://laws.e-gov.go.jp/law/325AC0000000226/20290401_508AC0000000002?occasion_date=20290401&tab=compare",
+        "compare_url": "https://laws.e-gov.go.jp/law/325CO0000000245/20290401_508CO0000000083?occasion_date=20290401&tab=compare",
         "pending": true
       },
       {
-        "law_data_id": 626286,
-        "sub_revision": "5",
+        "law_data_id": 636171,
+        "sub_revision": "4",
         "published_date": "1950-07-31",
-        "effective_date": "2027-12-05",
-        "effective_comment": "譲渡担保契約及び所有権留保契約に関する法律（令和七年法律第五十六号）の施行の日",
-        "amend_name": "譲渡担保契約及び所有権留保契約に関する法律の施行に伴う関係法律の整備等に関する法律",
-        "amend_no": "令和七年法律第五十七号",
-        "amendment_id": "507AC0000000057",
-        "amend_published_date": "2025-06-06",
-        "compare_url": "https://laws.e-gov.go.jp/law/325AC0000000226/20271205_507AC0000000057?occasion_date=20271205&tab=compare",
+        "effective_date": "2029-01-01",
+        "effective_comment": "金融商品取引法及び資金決済に関する法律の一部を改正する法律（令和八年法律第六十四号）の施行の日の属する年の翌々年の一月一日",
+        "amend_name": "地方税法施行令等の一部を改正する政令",
+        "amend_no": "令和八年政令第八十三号",
+        "amendment_id": "508CO0000000083",
+        "amend_published_date": "2026-03-31",
+        "compare_url": "https://laws.e-gov.go.jp/law/325CO0000000245/20290101_508CO0000000083?occasion_date=20290101&tab=compare",
+        "pending": true
+      },
+      {
+        "law_data_id": 636167,
+        "sub_revision": "4",
+        "published_date": "1950-07-31",
+        "effective_date": "2028-04-01",
+        "effective_comment": "",
+        "amend_name": "地方税法施行令等の一部を改正する政令",
+        "amend_no": "令和八年政令第八十三号",
+        "amendment_id": "508CO0000000083",
+        "amend_published_date": "2026-03-31",
+        "compare_url": "https://laws.e-gov.go.jp/law/325CO0000000245/20280401_508CO0000000083?occasion_date=20280401&tab=compare",
+        "pending": true
+      },
+      {
+        "law_data_id": 636166,
+        "sub_revision": "4",
+        "published_date": "1950-07-31",
+        "effective_date": "2028-01-01",
+        "effective_comment": "",
+        "amend_name": "地方税法施行令等の一部を改正する政令",
+        "amend_no": "令和八年政令第八十三号",
+        "amendment_id": "508CO0000000083",
+        "amend_published_date": "2026-03-31",
+        "compare_url": "https://laws.e-gov.go.jp/law/325CO0000000245/20280101_508CO0000000083?occasion_date=20280101&tab=compare",
+        "pending": true
+      },
+      {
+        "law_data_id": 636169,
+        "sub_revision": "4",
+        "published_date": "1950-07-31",
+        "effective_date": "2027-06-18",
+        "effective_comment": "産業技術力強化法の一部を改正する法律（令和八年法律第四十一号）の施行の日",
+        "amend_name": "地方税法施行令等の一部を改正する政令",
+        "amend_no": "令和八年政令第八十三号",
+        "amendment_id": "508CO0000000083",
+        "amend_published_date": "2026-03-31",
+        "compare_url": "https://laws.e-gov.go.jp/law/325CO0000000245/20270618_508CO0000000083?occasion_date=20270618&tab=compare",
+        "pending": true
+      },
+      {
+        "law_data_id": 636170,
+        "sub_revision": "4",
+        "published_date": "1950-07-31",
+        "effective_date": "2027-05-26",
+        "effective_comment": "都市再生特別措置法等の一部を改正する法律（令和八年法律第二十三号）附則第一条第二号に掲げる規定の施行の日",
+        "amend_name": "地方税法施行令等の一部を改正する政令",
+        "amend_no": "令和八年政令第八十三号",
+        "amendment_id": "508CO0000000083",
+        "amend_published_date": "2026-03-31",
+        "compare_url": "https://laws.e-gov.go.jp/law/325CO0000000245/20270526_508CO0000000083?occasion_date=20270526&tab=compare",
+        "pending": true
+      },
+      {
+        "law_data_id": 651468,
+        "sub_revision": "1",
+        "published_date": "1950-07-31",
+        "effective_date": "2027-04-01",
+        "effective_comment": "",
+        "amend_name": "健康保険法等の一部を改正する法律の施行に伴う関係政令の整備等に関する政令",
+        "amend_no": "令和八年政令第三百四十七号",
+        "amendment_id": "508CO0000000347",
+        "amend_published_date": "2026-11-11",
+        "compare_url": "https://laws.e-gov.go.jp/law/325CO0000000245/20270401_508CO0000000347?occasion_date=20270401&tab=compare",
+        "pending": true
+      },
+      {
+        "law_data_id": 636165,
+        "sub_revision": "3",
+        "published_date": "1950-07-31",
+        "effective_date": "2027-01-01",
+        "effective_comment": "",
+        "amend_name": "地方税法施行令等の一部を改正する政令",
+        "amend_no": "令和八年政令第八十三号",
+        "amendment_id": "508CO0000000083",
+        "amend_published_date": "2026-03-31",
+        "compare_url": "https://laws.e-gov.go.jp/law/325CO0000000245/20270101_508CO0000000083?occasion_date=20270101&tab=compare",
+        "pending": true
+      },
+      {
+        "law_data_id": 625412,
+        "sub_revision": "7",
+        "published_date": "1950-07-31",
+        "effective_date": "2027-01-01",
+        "effective_comment": "",
+        "amend_name": "地方税法施行令及び国有資産等所在市町村交付金法施行令の一部を改正する政令",
+        "amend_no": "令和七年政令第百十九号",
+        "amendment_id": "507CO0000000119",
+        "amend_published_date": "2025-03-31",
+        "compare_url": "https://laws.e-gov.go.jp/law/325CO0000000245/20270101_507CO0000000119?occasion_date=20270101&tab=compare",
+        "pending": true
+      },
+      {
+        "law_data_id": 619145,
+        "sub_revision": "13",
+        "published_date": "1950-07-31",
+        "effective_date": "2027-01-01",
+        "effective_comment": "",
+        "amend_name": "地方税法施行令の一部を改正する政令",
+        "amend_no": "令和六年政令第百三十八号",
+        "amendment_id": "506CO0000000138",
+        "amend_published_date": "2024-03-30",
+        "compare_url": "https://laws.e-gov.go.jp/law/325CO0000000245/20270101_506CO0000000138?occasion_date=20270101&tab=compare",
+        "pending": true
+      },
+      {
+        "law_data_id": 641706,
+        "sub_revision": "2",
+        "published_date": "1950-07-31",
+        "effective_date": "2026-12-30",
+        "effective_comment": "",
+        "amend_name": "地方税法施行令の一部を改正する政令",
+        "amend_no": "令和八年政令第二百五十一号",
+        "amendment_id": "508CO0000000251",
+        "amend_published_date": "2026-08-07",
+        "compare_url": "https://laws.e-gov.go.jp/law/325CO0000000245/20261230_508CO0000000251?occasion_date=20261230&tab=compare",
         "pending": true
       }
     ]
   },
   {
-    "law_id": "406CO0000000413",
-    "law_no": "平成六年政令第四百十三号",
-    "law_name": "不動産特定共同事業法施行令",
-    "law_type": "政令",
-    "url": "https://laws.e-gov.go.jp/law/406CO0000000413",
+    "law_id": "424M60000400046",
+    "law_no": "平成二十四年経済産業省令第四十六号",
+    "law_name": "再生可能エネルギー電気の利用の促進に関する特別措置法施行規則",
+    "law_type": "府省令",
+    "url": "https://laws.e-gov.go.jp/law/424M60000400046",
     "updates": [
       {
-        "law_data_id": 651584,
-        "sub_revision": "1",
-        "published_date": "1994-12-26",
-        "effective_date": "2026-11-24",
+        "law_data_id": 637033,
+        "sub_revision": "3",
+        "published_date": "2012-06-18",
+        "effective_date": "2027-04-01",
         "effective_comment": "",
-        "amend_name": "都市再生特別措置法等の一部を改正する法律の施行に伴う関係政令の整備に関する政令",
-        "amend_no": "令和八年政令第三百五十五号",
-        "amendment_id": "508CO0000000355",
-        "amend_published_date": "2026-11-20",
-        "compare_url": "https://laws.e-gov.go.jp/law/406CO0000000413/20261124_508CO0000000355?occasion_date=20261124&tab=compare",
+        "amend_name": "再生可能エネルギー電気の利用の促進に関する特別措置法施行規則の一部を改正する省令",
+        "amend_no": "令和八年経済産業省令第二十九号",
+        "amendment_id": "508M60000400029",
+        "amend_published_date": "2026-03-31",
+        "compare_url": "https://laws.e-gov.go.jp/law/424M60000400046/20270401_508M60000400029?occasion_date=20270401&tab=compare",
+        "pending": true
+      },
+      {
+        "law_data_id": 651706,
+        "sub_revision": "1",
+        "published_date": "2012-06-18",
+        "effective_date": "2026-12-02",
+        "effective_comment": "",
+        "amend_name": "電気事業法施行規則等の一部を改正する省令",
+        "amend_no": "令和八年経済産業省令第八十六号",
+        "amendment_id": "508M60000400086",
+        "amend_published_date": "2026-12-01",
+        "compare_url": "https://laws.e-gov.go.jp/law/424M60000400046/20261202_508M60000400086?occasion_date=20261202&tab=compare",
         "pending": false
       }
     ]
   },
   {
-    "law_id": "347CO0000000284",
-    "law_no": "昭和四十七年政令第二百八十四号",
-    "law_name": "公有地の拡大の推進に関する法律施行令",
-    "law_type": "政令",
-    "url": "https://laws.e-gov.go.jp/law/347CO0000000284",
+    "law_id": "347M50002000032",
+    "law_no": "昭和四十七年労働省令第三十二号",
+    "law_name": "労働安全衛生規則",
+    "law_type": "府省令",
+    "url": "https://laws.e-gov.go.jp/law/347M50002000032",
     "updates": [
       {
-        "law_data_id": 651572,
+        "law_data_id": 651621,
         "sub_revision": "1",
-        "published_date": "1972-07-17",
-        "effective_date": "2026-11-24",
+        "published_date": "1972-09-30",
+        "effective_date": "2030-04-01",
         "effective_comment": "",
-        "amend_name": "都市再生特別措置法等の一部を改正する法律の施行に伴う関係政令の整備に関する政令",
-        "amend_no": "令和八年政令第三百五十五号",
-        "amendment_id": "508CO0000000355",
-        "amend_published_date": "2026-11-20",
-        "compare_url": "https://laws.e-gov.go.jp/law/347CO0000000284/20261124_508CO0000000355?occasion_date=20261124&tab=compare",
+        "amend_name": "労働安全衛生規則の一部を改正する省令",
+        "amend_no": "令和八年厚生労働省令第百五十八号",
+        "amendment_id": "508M60000100158",
+        "amend_published_date": "2026-11-24",
+        "compare_url": "https://laws.e-gov.go.jp/law/347M50002000032/20300401_508M60000100158?occasion_date=20300401&tab=compare",
+        "pending": true
+      }
+    ]
+  },
+  {
+    "law_id": "431M60000180001",
+    "law_no": "平成三十一年文部科学省・厚生労働省令第一号",
+    "law_name": "医療法第三十条の二十三第二項第五号に規定する取組を定める省令",
+    "law_type": "府省令",
+    "url": "https://laws.e-gov.go.jp/law/431M60000180001",
+    "updates": [
+      {
+        "law_data_id": 651645,
+        "sub_revision": "1",
+        "published_date": "2019-03-28",
+        "effective_date": "2027-04-01",
+        "effective_comment": "",
+        "amend_name": "医療法第三十条の二十三第二項第五号に規定する取組を定める省令の一部を改正する省令",
+        "amend_no": "令和八年文部科学省・厚生労働省令第五号",
+        "amendment_id": "508M60000180005",
+        "amend_published_date": "2026-11-26",
+        "compare_url": "https://laws.e-gov.go.jp/law/431M60000180001/20270401_508M60000180005?occasion_date=20270401&tab=compare",
+        "pending": true
+      }
+    ]
+  },
+  {
+    "law_id": "327M50000020024",
+    "law_no": "昭和二十七年外務省令第二十四号",
+    "law_name": "在外公館に勤務する外務公務員の特殊語学手当に関する政令施行規則",
+    "law_type": "府省令",
+    "url": "https://laws.e-gov.go.jp/law/327M50000020024",
+    "updates": [
+      {
+        "law_data_id": 651616,
+        "sub_revision": "1",
+        "published_date": "1952-10-03",
+        "effective_date": "2026-11-25",
+        "effective_comment": "",
+        "amend_name": "在外公館に勤務する外務公務員の特殊語学手当に関する政令施行規則の一部を改正する省令",
+        "amend_no": "令和八年外務省令第二十五号",
+        "amendment_id": "508M60000020025",
+        "amend_published_date": "2026-11-25",
+        "compare_url": "https://laws.e-gov.go.jp/law/327M50000020024/20261125_508M60000020025?occasion_date=20261125&tab=compare",
         "pending": false
       }
     ]
   },
   {
-    "law_id": "412CO0000000255",
-    "law_no": "平成十二年政令第二百五十五号",
-    "law_name": "国土交通省組織令",
-    "law_type": "政令",
-    "url": "https://laws.e-gov.go.jp/law/412CO0000000255",
+    "law_id": "419M60000800074",
+    "law_no": "平成十九年国土交通省令第七十四号",
+    "law_name": "広域的地域活性化のための基盤整備に関する法律施行規則",
+    "law_type": "府省令",
+    "url": "https://laws.e-gov.go.jp/law/419M60000800074",
     "updates": [
       {
-        "law_data_id": 651560,
+        "law_data_id": 651625,
         "sub_revision": "1",
-        "published_date": "2000-06-07",
+        "published_date": "2007-08-03",
         "effective_date": "2026-11-24",
         "effective_comment": "",
-        "amend_name": "都市再生特別措置法等の一部を改正する法律の施行に伴う関係政令の整備に関する政令",
-        "amend_no": "令和八年政令第三百五十五号",
-        "amendment_id": "508CO0000000355",
-        "amend_published_date": "2026-11-20",
-        "compare_url": "https://laws.e-gov.go.jp/law/412CO0000000255/20261124_508CO0000000355?occasion_date=20261124&tab=compare",
+        "amend_name": "都市再生特別措置法等の一部を改正する法律の施行に伴う国土交通省関係省令の整備等に関する省令",
+        "amend_no": "令和八年国土交通省令第八十八号",
+        "amendment_id": "508M60000800088",
+        "amend_published_date": "2026-11-24",
+        "compare_url": "https://laws.e-gov.go.jp/law/419M60000800074/20261124_508M60000800088?occasion_date=20261124&tab=compare",
         "pending": false
       }
     ]
   },
   {
-    "law_id": "506CO0000000266",
-    "law_no": "令和六年政令第二百六十六号",
-    "law_name": "国立健康危機管理研究機構法施行令",
-    "law_type": "政令",
-    "url": "https://laws.e-gov.go.jp/law/506CO0000000266",
+    "law_id": "427M60000400012",
+    "law_no": "平成二十七年経済産業省令第十二号",
+    "law_name": "広域的運営推進機関の財務及び会計に関する省令",
+    "law_type": "府省令",
+    "url": "https://laws.e-gov.go.jp/law/427M60000400012",
     "updates": [
       {
-        "law_data_id": 651585,
+        "law_data_id": 651708,
         "sub_revision": "1",
-        "published_date": "2024-08-20",
-        "effective_date": "2026-11-24",
+        "published_date": "2015-03-16",
+        "effective_date": "2026-12-02",
         "effective_comment": "",
-        "amend_name": "都市再生特別措置法等の一部を改正する法律の施行に伴う関係政令の整備に関する政令",
-        "amend_no": "令和八年政令第三百五十五号",
-        "amendment_id": "508CO0000000355",
-        "amend_published_date": "2026-11-20",
-        "compare_url": "https://laws.e-gov.go.jp/law/506CO0000000266/20261124_508CO0000000355?occasion_date=20261124&tab=compare",
+        "amend_name": "電気事業法施行規則等の一部を改正する省令",
+        "amend_no": "令和八年経済産業省令第八十六号",
+        "amendment_id": "508M60000400086",
+        "amend_published_date": "2026-12-01",
+        "compare_url": "https://laws.e-gov.go.jp/law/427M60000400012/20261202_508M60000400086?occasion_date=20261202&tab=compare",
         "pending": false
       }
     ]
   },
   {
-    "law_id": "415CO0000000478",
-    "law_no": "平成十五年政令第四百七十八号",
-    "law_name": "国立大学法人法施行令",
-    "law_type": "政令",
-    "url": "https://laws.e-gov.go.jp/law/415CO0000000478",
+    "law_id": "411M50004000013",
+    "law_no": "平成十一年建設省令第十三号",
+    "law_name": "建築基準法に基づく指定建築基準適合判定資格者検定機関等に関する省令",
+    "law_type": "府省令",
+    "url": "https://laws.e-gov.go.jp/law/411M50004000013",
     "updates": [
       {
-        "law_data_id": 651563,
+        "law_data_id": 651624,
         "sub_revision": "1",
-        "published_date": "2003-12-03",
-        "effective_date": "2026-11-24",
+        "published_date": "1999-04-26",
+        "effective_date": "2028-04-01",
         "effective_comment": "",
-        "amend_name": "都市再生特別措置法等の一部を改正する法律の施行に伴う関係政令の整備に関する政令",
-        "amend_no": "令和八年政令第三百五十五号",
-        "amendment_id": "508CO0000000355",
+        "amend_name": "建築基準法施行規則及び建築基準法に基づく指定建築基準適合判定資格者検定機関等に関する省令の一部を改正する省令",
+        "amend_no": "令和八年国土交通省令第八十七号",
+        "amendment_id": "508M60000800087",
         "amend_published_date": "2026-11-20",
-        "compare_url": "https://laws.e-gov.go.jp/law/415CO0000000478/20261124_508CO0000000355?occasion_date=20261124&tab=compare",
-        "pending": false
+        "compare_url": "https://laws.e-gov.go.jp/law/411M50004000013/20280401_508M60000800087?occasion_date=20280401&tab=compare",
+        "pending": true
       }
     ]
   },
   {
-    "law_id": "420CO0000000337",
-    "law_no": "平成二十年政令第三百三十七号",
-    "law_name": "地域における歴史的風致の維持及び向上に関する法律施行令",
-    "law_type": "政令",
-    "url": "https://laws.e-gov.go.jp/law/420CO0000000337",
+    "law_id": "420M60000A80001",
+    "law_no": "平成二十年文部科学省・農林水産省・国土交通省令第一号",
+    "law_name": "文部科学省・農林水産省・国土交通省関係地域における歴史的風致の維持及び向上に関する法律施行規則",
+    "law_type": "府省令",
+    "url": "https://laws.e-gov.go.jp/law/420M60000A80001",
     "updates": [
       {
-        "law_data_id": 651579,
+        "law_data_id": 651646,
         "sub_revision": "1",
         "published_date": "2008-10-31",
         "effective_date": "2026-11-24",
         "effective_comment": "",
-        "amend_name": "都市再生特別措置法等の一部を改正する法律の施行に伴う関係政令の整備に関する政令",
-        "amend_no": "令和八年政令第三百五十五号",
-        "amendment_id": "508CO0000000355",
-        "amend_published_date": "2026-11-20",
-        "compare_url": "https://laws.e-gov.go.jp/law/420CO0000000337/20261124_508CO0000000355?occasion_date=20261124&tab=compare",
+        "amend_name": "文部科学省・農林水産省・国土交通省関係地域における歴史的風致の維持及び向上に関する法律施行規則の一部を改正する省令",
+        "amend_no": "令和八年文部科学省・農林水産省・国土交通省令第一号",
+        "amendment_id": "508M60000A80001",
+        "amend_published_date": "2026-11-24",
+        "compare_url": "https://laws.e-gov.go.jp/law/420M60000A80001/20261124_508M60000A80001?occasion_date=20261124&tab=compare",
         "pending": false
       }
     ]
   },
   {
-    "law_id": "404CO0000000266",
-    "law_no": "平成四年政令第二百六十六号",
-    "law_name": "地方拠点都市地域の整備及び産業業務施設の再配置の促進に関する法律施行令",
-    "law_type": "政令",
-    "url": "https://laws.e-gov.go.jp/law/404CO0000000266",
+    "law_id": "416M60000800100",
+    "law_no": "平成十六年国土交通省令第百号",
+    "law_name": "景観法施行規則",
+    "law_type": "府省令",
+    "url": "https://laws.e-gov.go.jp/law/416M60000800100",
     "updates": [
       {
-        "law_data_id": 651575,
-        "sub_revision": "1",
-        "published_date": "1992-07-31",
-        "effective_date": "2026-11-24",
-        "effective_comment": "",
-        "amend_name": "都市再生特別措置法等の一部を改正する法律の施行に伴う関係政令の整備に関する政令",
-        "amend_no": "令和八年政令第三百五十五号",
-        "amendment_id": "508CO0000000355",
-        "amend_published_date": "2026-11-20",
-        "compare_url": "https://laws.e-gov.go.jp/law/404CO0000000266/20261124_508CO0000000355?occasion_date=20261124&tab=compare",
-        "pending": false
-      }
-    ]
-  },
-  {
-    "law_id": "415CO0000000486",
-    "law_no": "平成十五年政令第四百八十六号",
-    "law_name": "地方独立行政法人法施行令",
-    "law_type": "政令",
-    "url": "https://laws.e-gov.go.jp/law/415CO0000000486",
-    "updates": [
-      {
-        "law_data_id": 651570,
-        "sub_revision": "1",
-        "published_date": "2003-12-03",
-        "effective_date": "2026-11-24",
-        "effective_comment": "",
-        "amend_name": "都市再生特別措置法等の一部を改正する法律の施行に伴う関係政令の整備に関する政令",
-        "amend_no": "令和八年政令第三百五十五号",
-        "amendment_id": "508CO0000000355",
-        "amend_published_date": "2026-11-20",
-        "compare_url": "https://laws.e-gov.go.jp/law/415CO0000000486/20261124_508CO0000000355?occasion_date=20261124&tab=compare",
-        "pending": false
-      }
-    ]
-  },
-  {
-    "law_id": "345CO0000000202",
-    "law_no": "昭和四十五年政令第二百二号",
-    "law_name": "地方道路公社法施行令",
-    "law_type": "政令",
-    "url": "https://laws.e-gov.go.jp/law/345CO0000000202",
-    "updates": [
-      {
-        "law_data_id": 651580,
-        "sub_revision": "1",
-        "published_date": "1970-06-29",
-        "effective_date": "2026-11-24",
-        "effective_comment": "",
-        "amend_name": "都市再生特別措置法等の一部を改正する法律の施行に伴う関係政令の整備に関する政令",
-        "amend_no": "令和八年政令第三百五十五号",
-        "amendment_id": "508CO0000000355",
-        "amend_published_date": "2026-11-20",
-        "compare_url": "https://laws.e-gov.go.jp/law/345CO0000000202/20261124_508CO0000000355?occasion_date=20261124&tab=compare",
-        "pending": false
-      }
-    ]
-  },
-  {
-    "law_id": "339CO0000000383",
-    "law_no": "昭和三十九年政令第三百八十三号",
-    "law_name": "宅地建物取引業法施行令",
-    "law_type": "政令",
-    "url": "https://laws.e-gov.go.jp/law/339CO0000000383",
-    "updates": [
-      {
-        "law_data_id": 651583,
-        "sub_revision": "1",
-        "published_date": "1964-12-28",
-        "effective_date": "2026-11-24",
-        "effective_comment": "",
-        "amend_name": "都市再生特別措置法等の一部を改正する法律の施行に伴う関係政令の整備に関する政令",
-        "amend_no": "令和八年政令第三百五十五号",
-        "amendment_id": "508CO0000000355",
-        "amend_published_date": "2026-11-20",
-        "compare_url": "https://laws.e-gov.go.jp/law/339CO0000000383/20261124_508CO0000000355?occasion_date=20261124&tab=compare",
-        "pending": false
-      }
-    ]
-  },
-  {
-    "law_id": "325CO0000000338",
-    "law_no": "昭和二十五年政令第三百三十八号",
-    "law_name": "建築基準法施行令",
-    "law_type": "政令",
-    "url": "https://laws.e-gov.go.jp/law/325CO0000000338",
-    "updates": [
-      {
-        "law_data_id": 651581,
-        "sub_revision": "1",
-        "published_date": "1950-11-16",
-        "effective_date": "2026-11-24",
-        "effective_comment": "",
-        "amend_name": "都市再生特別措置法等の一部を改正する法律の施行に伴う関係政令の整備に関する政令",
-        "amend_no": "令和八年政令第三百五十五号",
-        "amendment_id": "508CO0000000355",
-        "amend_published_date": "2026-11-20",
-        "compare_url": "https://laws.e-gov.go.jp/law/325CO0000000338/20261124_508CO0000000355?occasion_date=20261124&tab=compare",
-        "pending": false
-      }
-    ]
-  },
-  {
-    "law_id": "428CO0000000216",
-    "law_no": "平成二十八年政令第二百十六号",
-    "law_name": "成年後見制度利用促進委員会令",
-    "law_type": "政令",
-    "url": "https://laws.e-gov.go.jp/law/428CO0000000216",
-    "updates": []
-  },
-  {
-    "law_id": "426CO0000000192",
-    "law_no": "平成二十六年政令第百九十二号",
-    "law_name": "採用試験の対象官職及び種類並びに採用試験により確保すべき人材に関する政令",
-    "law_type": "政令",
-    "url": "https://laws.e-gov.go.jp/law/426CO0000000192",
-    "updates": [
-      {
-        "law_data_id": 651680,
-        "sub_revision": "1",
-        "published_date": "2014-05-29",
-        "effective_date": "2026-12-01",
-        "effective_comment": "",
-        "amend_name": "採用試験の対象官職及び種類並びに採用試験により確保すべき人材に関する政令の一部を改正する政令",
-        "amend_no": "令和八年政令第三百五十八号",
-        "amendment_id": "508CO0000000358",
-        "amend_published_date": "2026-11-27",
-        "compare_url": "https://laws.e-gov.go.jp/law/426CO0000000192/20261201_508CO0000000358?occasion_date=20261201&tab=compare",
-        "pending": false
-      }
-    ]
-  },
-  {
-    "law_id": "347CO0000000286",
-    "law_no": "昭和四十七年政令第二百八十六号",
-    "law_name": "日本下水道事業団法施行令",
-    "law_type": "政令",
-    "url": "https://laws.e-gov.go.jp/law/347CO0000000286",
-    "updates": [
-      {
-        "law_data_id": 651586,
-        "sub_revision": "1",
-        "published_date": "1972-07-20",
-        "effective_date": "2026-11-24",
-        "effective_comment": "",
-        "amend_name": "都市再生特別措置法等の一部を改正する法律の施行に伴う関係政令の整備に関する政令",
-        "amend_no": "令和八年政令第三百五十五号",
-        "amendment_id": "508CO0000000355",
-        "amend_published_date": "2026-11-20",
-        "compare_url": "https://laws.e-gov.go.jp/law/347CO0000000286/20261124_508CO0000000355?occasion_date=20261124&tab=compare",
-        "pending": false
-      }
-    ]
-  },
-  {
-    "law_id": "416CO0000000398",
-    "law_no": "平成十六年政令第三百九十八号",
-    "law_name": "景観法施行令",
-    "law_type": "政令",
-    "url": "https://laws.e-gov.go.jp/law/416CO0000000398",
-    "updates": [
-      {
-        "law_data_id": 651578,
+        "law_data_id": 651629,
         "sub_revision": "1",
         "published_date": "2004-12-15",
         "effective_date": "2026-11-24",
         "effective_comment": "",
-        "amend_name": "都市再生特別措置法等の一部を改正する法律の施行に伴う関係政令の整備に関する政令",
-        "amend_no": "令和八年政令第三百五十五号",
-        "amendment_id": "508CO0000000355",
-        "amend_published_date": "2026-11-20",
-        "compare_url": "https://laws.e-gov.go.jp/law/416CO0000000398/20261124_508CO0000000355?occasion_date=20261124&tab=compare",
+        "amend_name": "都市再生特別措置法等の一部を改正する法律の施行に伴う国土交通省関係省令の整備等に関する省令",
+        "amend_no": "令和八年国土交通省令第八十八号",
+        "amendment_id": "508M60000800088",
+        "amend_published_date": "2026-11-24",
+        "compare_url": "https://laws.e-gov.go.jp/law/416M60000800100/20261124_508M60000800088?occasion_date=20261124&tab=compare",
         "pending": false
       }
     ]
   },
   {
-    "law_id": "362CO0000000275",
-    "law_no": "昭和六十二年政令第二百七十五号",
-    "law_name": "民間都市開発の推進に関する特別措置法施行令",
-    "law_type": "政令",
-    "url": "https://laws.e-gov.go.jp/law/362CO0000000275",
+    "law_id": "416M60001A00001",
+    "law_no": "平成十六年農林水産省・国土交通省・環境省令第一号",
+    "law_name": "景観行政団体及び景観計画に関する省令",
+    "law_type": "府省令",
+    "url": "https://laws.e-gov.go.jp/law/416M60001A00001",
     "updates": [
       {
-        "law_data_id": 651576,
+        "law_data_id": 651644,
         "sub_revision": "1",
-        "published_date": "1987-08-04",
+        "published_date": "2004-12-15",
         "effective_date": "2026-11-24",
         "effective_comment": "",
-        "amend_name": "都市再生特別措置法等の一部を改正する法律の施行に伴う関係政令の整備に関する政令",
-        "amend_no": "令和八年政令第三百五十五号",
-        "amendment_id": "508CO0000000355",
-        "amend_published_date": "2026-11-20",
-        "compare_url": "https://laws.e-gov.go.jp/law/362CO0000000275/20261124_508CO0000000355?occasion_date=20261124&tab=compare",
+        "amend_name": "景観行政団体及び景観計画に関する省令の一部を改正する省令",
+        "amend_no": "令和八年農林水産省・国土交通省・環境省令第二号",
+        "amendment_id": "508M60001A00002",
+        "amend_published_date": "2026-11-24",
+        "compare_url": "https://laws.e-gov.go.jp/law/416M60001A00001/20261124_508M60001A00002?occasion_date=20261124&tab=compare",
         "pending": false
       }
     ]
   },
   {
-    "law_id": "415CO0000000556",
-    "law_no": "平成十五年政令第五百五十六号",
-    "law_name": "独立行政法人労働者健康安全機構法施行令",
-    "law_type": "政令",
-    "url": "https://laws.e-gov.go.jp/law/415CO0000000556",
+    "law_id": "419M60000840001",
+    "law_no": "平成十九年財務省・国土交通省令第一号",
+    "law_name": "独立行政法人住宅金融支援機構に関する省令",
+    "law_type": "府省令",
+    "url": "https://laws.e-gov.go.jp/law/419M60000840001",
     "updates": [
       {
-        "law_data_id": 651566,
+        "law_data_id": 651634,
         "sub_revision": "1",
-        "published_date": "2003-12-25",
+        "published_date": "2007-03-28",
         "effective_date": "2026-11-24",
         "effective_comment": "",
-        "amend_name": "都市再生特別措置法等の一部を改正する法律の施行に伴う関係政令の整備に関する政令",
-        "amend_no": "令和八年政令第三百五十五号",
-        "amendment_id": "508CO0000000355",
-        "amend_published_date": "2026-11-20",
-        "compare_url": "https://laws.e-gov.go.jp/law/415CO0000000556/20261124_508CO0000000355?occasion_date=20261124&tab=compare",
+        "amend_name": "独立行政法人住宅金融支援機構に関する省令の一部を改正する省令",
+        "amend_no": "令和八年財務省・国土交通省令第三号",
+        "amendment_id": "508M60000840003",
+        "amend_published_date": "2026-11-24",
+        "compare_url": "https://laws.e-gov.go.jp/law/419M60000840001/20261124_508M60000840003?occasion_date=20261124&tab=compare",
         "pending": false
       }
     ]
   },
   {
-    "law_id": "415CO0000000516",
-    "law_no": "平成十五年政令第五百十六号",
-    "law_name": "独立行政法人国立病院機構法施行令",
-    "law_type": "政令",
-    "url": "https://laws.e-gov.go.jp/law/415CO0000000516",
+    "law_id": "503M60000A00006",
+    "law_no": "令和三年農林水産省・国土交通省令第六号",
+    "law_name": "畜舎等の建築等及び利用の特例に関する法律施行規則",
+    "law_type": "府省令",
+    "url": "https://laws.e-gov.go.jp/law/503M60000A00006",
     "updates": [
       {
-        "law_data_id": 628408,
-        "sub_revision": "3",
-        "published_date": "2003-12-12",
-        "effective_date": "2027-04-01",
+        "law_data_id": 651643,
+        "sub_revision": "1",
+        "published_date": "2021-12-16",
+        "effective_date": "2026-11-24",
         "effective_comment": "",
-        "amend_name": "出入国管理及び難民認定法及び外国人の技能実習の適正な実施及び技能実習生の保護に関する法律の一部を改正する法律の施行に伴う関係政令の整備及び経過措置に関する政令",
-        "amend_no": "令和七年政令第三百四十一号",
-        "amendment_id": "507CO0000000341",
-        "amend_published_date": "2025-10-01",
-        "compare_url": "https://laws.e-gov.go.jp/law/415CO0000000516/20270401_507CO0000000341?occasion_date=20270401&tab=compare",
+        "amend_name": "都市計画区域外の景観重要樹木及び景観協定に関する省令及び畜舎等の建築等及び利用の特例に関する法律施行規則の一部を改正する省令",
+        "amend_no": "令和八年農林水産省・国土交通省令第三号",
+        "amendment_id": "508M60000A00003",
+        "amend_published_date": "2026-11-24",
+        "compare_url": "https://laws.e-gov.go.jp/law/503M60000A00006/20261124_508M60000A00003?occasion_date=20261124&tab=compare",
+        "pending": false
+      }
+    ]
+  },
+  {
+    "law_id": "335M50000002060",
+    "law_no": "昭和三十五年総理府令第六十号",
+    "law_name": "道路交通法施行規則",
+    "law_type": "府省令",
+    "url": "https://laws.e-gov.go.jp/law/335M50000002060",
+    "updates": [
+      {
+        "law_data_id": 620506,
+        "sub_revision": "15",
+        "published_date": "1960-12-03",
+        "effective_date": "2027-10-01",
+        "effective_comment": "",
+        "amend_name": "道路交通法施行規則の一部を改正する内閣府令",
+        "amend_no": "令和六年内閣府令第六十号",
+        "amendment_id": "506M60000002060",
+        "amend_published_date": "2024-06-26",
+        "compare_url": "https://laws.e-gov.go.jp/law/335M50000002060/20271001_506M60000002060?occasion_date=20271001&tab=compare",
         "pending": true
       },
       {
-        "law_data_id": 651565,
+        "law_data_id": 651639,
         "sub_revision": "1",
-        "published_date": "2003-12-12",
-        "effective_date": "2026-11-24",
+        "published_date": "1960-12-03",
+        "effective_date": "2027-06-01",
         "effective_comment": "",
-        "amend_name": "都市再生特別措置法等の一部を改正する法律の施行に伴う関係政令の整備に関する政令",
-        "amend_no": "令和八年政令第三百五十五号",
-        "amendment_id": "508CO0000000355",
+        "amend_name": "道路交通法施行規則の一部を改正する内閣府令",
+        "amend_no": "令和八年内閣府令第九十六号",
+        "amendment_id": "508M60000002096",
         "amend_published_date": "2026-11-20",
-        "compare_url": "https://laws.e-gov.go.jp/law/415CO0000000516/20261124_508CO0000000355?occasion_date=20261124&tab=compare",
-        "pending": false
+        "compare_url": "https://laws.e-gov.go.jp/law/335M50000002060/20270601_508M60000002096?occasion_date=20270601&tab=compare",
+        "pending": true
+      },
+      {
+        "law_data_id": 620505,
+        "sub_revision": "15",
+        "published_date": "1960-12-03",
+        "effective_date": "2027-04-01",
+        "effective_comment": "",
+        "amend_name": "道路交通法施行規則の一部を改正する内閣府令",
+        "amend_no": "令和六年内閣府令第六十号",
+        "amendment_id": "506M60000002060",
+        "amend_published_date": "2024-06-26",
+        "compare_url": "https://laws.e-gov.go.jp/law/335M50000002060/20270401_506M60000002060?occasion_date=20270401&tab=compare",
+        "pending": true
+      },
+      {
+        "law_data_id": 651638,
+        "sub_revision": "1",
+        "published_date": "1960-12-03",
+        "effective_date": "2027-02-01",
+        "effective_comment": "",
+        "amend_name": "道路交通法施行規則の一部を改正する内閣府令",
+        "amend_no": "令和八年内閣府令第九十六号",
+        "amendment_id": "508M60000002096",
+        "amend_published_date": "2026-11-20",
+        "compare_url": "https://laws.e-gov.go.jp/law/335M50000002060/20270201_508M60000002096?occasion_date=20270201&tab=compare",
+        "pending": true
       }
     ]
   },
   {
-    "law_id": "415CO0000000479",
-    "law_no": "平成十五年政令第四百七十九号",
-    "law_name": "独立行政法人国立高等専門学校機構法施行令",
-    "law_type": "政令",
-    "url": "https://laws.e-gov.go.jp/law/415CO0000000479",
+    "law_id": "414M60000800066",
+    "law_no": "平成十四年国土交通省令第六十六号",
+    "law_name": "都市再生特別措置法施行規則",
+    "law_type": "府省令",
+    "url": "https://laws.e-gov.go.jp/law/414M60000800066",
     "updates": [
       {
-        "law_data_id": 651564,
-        "sub_revision": "1",
-        "published_date": "2003-12-03",
-        "effective_date": "2026-11-24",
-        "effective_comment": "",
-        "amend_name": "都市再生特別措置法等の一部を改正する法律の施行に伴う関係政令の整備に関する政令",
-        "amend_no": "令和八年政令第三百五十五号",
-        "amendment_id": "508CO0000000355",
-        "amend_published_date": "2026-11-20",
-        "compare_url": "https://laws.e-gov.go.jp/law/415CO0000000479/20261124_508CO0000000355?occasion_date=20261124&tab=compare",
-        "pending": false
-      }
-    ]
-  },
-  {
-    "law_id": "415CO0000000329",
-    "law_no": "平成十五年政令第三百二十九号",
-    "law_name": "独立行政法人水資源機構法施行令",
-    "law_type": "政令",
-    "url": "https://laws.e-gov.go.jp/law/415CO0000000329",
-    "updates": [
-      {
-        "law_data_id": 651562,
-        "sub_revision": "1",
-        "published_date": "2003-07-24",
-        "effective_date": "2026-11-24",
-        "effective_comment": "",
-        "amend_name": "都市再生特別措置法等の一部を改正する法律の施行に伴う関係政令の整備に関する政令",
-        "amend_no": "令和八年政令第三百五十五号",
-        "amendment_id": "508CO0000000355",
-        "amend_published_date": "2026-11-20",
-        "compare_url": "https://laws.e-gov.go.jp/law/415CO0000000329/20261124_508CO0000000355?occasion_date=20261124&tab=compare",
-        "pending": false
-      }
-    ]
-  },
-  {
-    "law_id": "416CO0000000160",
-    "law_no": "平成十六年政令第百六十号",
-    "law_name": "独立行政法人都市再生機構法施行令",
-    "law_type": "政令",
-    "url": "https://laws.e-gov.go.jp/law/416CO0000000160",
-    "updates": [
-      {
-        "law_data_id": 651567,
-        "sub_revision": "1",
-        "published_date": "2004-04-09",
-        "effective_date": "2026-11-24",
-        "effective_comment": "",
-        "amend_name": "都市再生特別措置法等の一部を改正する法律の施行に伴う関係政令の整備に関する政令",
-        "amend_no": "令和八年政令第三百五十五号",
-        "amendment_id": "508CO0000000355",
-        "amend_published_date": "2026-11-20",
-        "compare_url": "https://laws.e-gov.go.jp/law/416CO0000000160/20261124_508CO0000000355?occasion_date=20261124&tab=compare",
-        "pending": false
-      }
-    ]
-  },
-  {
-    "law_id": "415CO0000000293",
-    "law_no": "平成十五年政令第二百九十三号",
-    "law_name": "独立行政法人鉄道建設・運輸施設整備支援機構法施行令",
-    "law_type": "政令",
-    "url": "https://laws.e-gov.go.jp/law/415CO0000000293",
-    "updates": [
-      {
-        "law_data_id": 651561,
-        "sub_revision": "1",
-        "published_date": "2003-06-27",
-        "effective_date": "2026-11-24",
-        "effective_comment": "",
-        "amend_name": "都市再生特別措置法等の一部を改正する法律の施行に伴う関係政令の整備に関する政令",
-        "amend_no": "令和八年政令第三百五十五号",
-        "amendment_id": "508CO0000000355",
-        "amend_published_date": "2026-11-20",
-        "compare_url": "https://laws.e-gov.go.jp/law/415CO0000000293/20261124_508CO0000000355?occasion_date=20261124&tab=compare",
-        "pending": false
-      }
-    ]
-  },
-  {
-    "law_id": "423CO0000000167",
-    "law_no": "平成二十三年政令第百六十七号",
-    "law_name": "独立行政法人高齢・障害・求職者雇用支援機構法施行令",
-    "law_type": "政令",
-    "url": "https://laws.e-gov.go.jp/law/423CO0000000167",
-    "updates": [
-      {
-        "law_data_id": 651569,
-        "sub_revision": "1",
-        "published_date": "2011-06-10",
-        "effective_date": "2026-11-24",
-        "effective_comment": "",
-        "amend_name": "都市再生特別措置法等の一部を改正する法律の施行に伴う関係政令の整備に関する政令",
-        "amend_no": "令和八年政令第三百五十五号",
-        "amendment_id": "508CO0000000355",
-        "amend_published_date": "2026-11-20",
-        "compare_url": "https://laws.e-gov.go.jp/law/423CO0000000167/20261124_508CO0000000355?occasion_date=20261124&tab=compare",
-        "pending": false
-      }
-    ]
-  },
-  {
-    "law_id": "331CO0000000290",
-    "law_no": "昭和三十一年政令第二百九十号",
-    "law_name": "都市公園法施行令",
-    "law_type": "政令",
-    "url": "https://laws.e-gov.go.jp/law/331CO0000000290",
-    "updates": [
-      {
-        "law_data_id": 651577,
-        "sub_revision": "1",
-        "published_date": "1956-09-11",
-        "effective_date": "2026-11-24",
-        "effective_comment": "",
-        "amend_name": "都市再生特別措置法等の一部を改正する法律の施行に伴う関係政令の整備に関する政令",
-        "amend_no": "令和八年政令第三百五十五号",
-        "amendment_id": "508CO0000000355",
-        "amend_published_date": "2026-11-20",
-        "compare_url": "https://laws.e-gov.go.jp/law/331CO0000000290/20261124_508CO0000000355?occasion_date=20261124&tab=compare",
-        "pending": false
-      }
-    ]
-  },
-  {
-    "law_id": "414CO0000000190",
-    "law_no": "平成十四年政令第百九十号",
-    "law_name": "都市再生特別措置法施行令",
-    "law_type": "政令",
-    "url": "https://laws.e-gov.go.jp/law/414CO0000000190",
-    "updates": [
-      {
-        "law_data_id": 651574,
+        "law_data_id": 651628,
         "sub_revision": "1",
         "published_date": "2002-05-31",
         "effective_date": "2026-11-24",
         "effective_comment": "",
-        "amend_name": "都市再生特別措置法等の一部を改正する法律の施行に伴う関係政令の整備に関する政令",
-        "amend_no": "令和八年政令第三百五十五号",
-        "amendment_id": "508CO0000000355",
-        "amend_published_date": "2026-11-20",
-        "compare_url": "https://laws.e-gov.go.jp/law/414CO0000000190/20261124_508CO0000000355?occasion_date=20261124&tab=compare",
+        "amend_name": "都市再生特別措置法等の一部を改正する法律の施行に伴う国土交通省関係省令の整備等に関する省令",
+        "amend_no": "令和八年国土交通省令第八十八号",
+        "amendment_id": "508M60000800088",
+        "amend_published_date": "2026-11-24",
+        "compare_url": "https://laws.e-gov.go.jp/law/414M60000800066/20261124_508M60000800088?occasion_date=20261124&tab=compare",
         "pending": false
       }
     ]
   },
   {
-    "law_id": "344CO0000000158",
-    "law_no": "昭和四十四年政令第百五十八号",
-    "law_name": "都市計画法施行令",
-    "law_type": "政令",
-    "url": "https://laws.e-gov.go.jp/law/344CO0000000158",
+    "law_id": "344M50004000054",
+    "law_no": "昭和四十四年建設省令第五十四号",
+    "law_name": "都市再開発法施行規則",
+    "law_type": "府省令",
+    "url": "https://laws.e-gov.go.jp/law/344M50004000054",
     "updates": [
       {
-        "law_data_id": 651573,
+        "law_data_id": 651627,
         "sub_revision": "1",
-        "published_date": "1969-06-13",
+        "published_date": "1969-11-26",
         "effective_date": "2026-11-24",
         "effective_comment": "",
-        "amend_name": "都市再生特別措置法等の一部を改正する法律の施行に伴う関係政令の整備に関する政令",
-        "amend_no": "令和八年政令第三百五十五号",
-        "amendment_id": "508CO0000000355",
-        "amend_published_date": "2026-11-20",
-        "compare_url": "https://laws.e-gov.go.jp/law/344CO0000000158/20261124_508CO0000000355?occasion_date=20261124&tab=compare",
+        "amend_name": "都市再生特別措置法等の一部を改正する法律の施行に伴う国土交通省関係省令の整備等に関する省令",
+        "amend_no": "令和八年国土交通省令第八十八号",
+        "amendment_id": "508M60000800088",
+        "amend_published_date": "2026-11-24",
+        "compare_url": "https://laws.e-gov.go.jp/law/344M50004000054/20261124_508M60000800088?occasion_date=20261124&tab=compare",
         "pending": false
       }
     ]
   },
   {
-    "law_id": "341CO0000000122",
-    "law_no": "昭和四十一年政令第百二十二号",
-    "law_name": "都市開発資金の貸付けに関する法律施行令",
-    "law_type": "政令",
-    "url": "https://laws.e-gov.go.jp/law/341CO0000000122",
+    "law_id": "416M60000A00004",
+    "law_no": "平成十六年農林水産省・国土交通省令第四号",
+    "law_name": "都市計画区域外の景観重要樹木及び景観協定に関する省令",
+    "law_type": "府省令",
+    "url": "https://laws.e-gov.go.jp/law/416M60000A00004",
     "updates": [
       {
-        "law_data_id": 651571,
+        "law_data_id": 651642,
         "sub_revision": "1",
-        "published_date": "1966-04-18",
+        "published_date": "2004-12-15",
         "effective_date": "2026-11-24",
         "effective_comment": "",
-        "amend_name": "都市再生特別措置法等の一部を改正する法律の施行に伴う関係政令の整備に関する政令",
-        "amend_no": "令和八年政令第三百五十五号",
-        "amendment_id": "508CO0000000355",
-        "amend_published_date": "2026-11-20",
-        "compare_url": "https://laws.e-gov.go.jp/law/341CO0000000122/20261124_508CO0000000355?occasion_date=20261124&tab=compare",
+        "amend_name": "都市計画区域外の景観重要樹木及び景観協定に関する省令及び畜舎等の建築等及び利用の特例に関する法律施行規則の一部を改正する省令",
+        "amend_no": "令和八年農林水産省・国土交通省令第三号",
+        "amendment_id": "508M60000A00003",
+        "amend_published_date": "2026-11-24",
+        "compare_url": "https://laws.e-gov.go.jp/law/416M60000A00004/20261124_508M60000A00003?occasion_date=20261124&tab=compare",
         "pending": false
       }
     ]
   },
   {
-    "law_id": "422CO0000000041",
-    "law_no": "平成二十二年政令第四十一号",
-    "law_name": "高度専門医療に関する研究等を行う国立研究開発法人に関する法律施行令",
-    "law_type": "政令",
-    "url": "https://laws.e-gov.go.jp/law/422CO0000000041",
+    "law_id": "344M50004000049",
+    "law_no": "昭和四十四年建設省令第四十九号",
+    "law_name": "都市計画法施行規則",
+    "law_type": "府省令",
+    "url": "https://laws.e-gov.go.jp/law/344M50004000049",
     "updates": [
       {
-        "law_data_id": 651568,
+        "law_data_id": 651626,
         "sub_revision": "1",
-        "published_date": "2010-03-25",
+        "published_date": "1969-08-25",
         "effective_date": "2026-11-24",
         "effective_comment": "",
-        "amend_name": "都市再生特別措置法等の一部を改正する法律の施行に伴う関係政令の整備に関する政令",
-        "amend_no": "令和八年政令第三百五十五号",
-        "amendment_id": "508CO0000000355",
-        "amend_published_date": "2026-11-20",
-        "compare_url": "https://laws.e-gov.go.jp/law/422CO0000000041/20261124_508CO0000000355?occasion_date=20261124&tab=compare",
+        "amend_name": "都市再生特別措置法等の一部を改正する法律の施行に伴う国土交通省関係省令の整備等に関する省令",
+        "amend_no": "令和八年国土交通省令第八十八号",
+        "amendment_id": "508M60000800088",
+        "amend_published_date": "2026-11-24",
+        "compare_url": "https://laws.e-gov.go.jp/law/344M50004000049/20261124_508M60000800088?occasion_date=20261124&tab=compare",
         "pending": false
       }
     ]
   },
   {
-    "law_id": "337M50000400014",
-    "law_no": "昭和三十七年通商産業省令第十四号",
-    "law_name": "中小企業信用保険法施行規則",
+    "law_id": "416M60001FFA001",
+    "law_no": "平成十六年内閣府・総務省・法務省・外務省・財務省・文部科学省・厚生労働省・農林水産省・経済産業省・国土交通省・環境省令第一号",
+    "law_name": "関係行政機関が所管する法令に係る情報通信技術を活用した行政の推進等に関する法律施行規則",
     "law_type": "府省令",
-    "url": "https://laws.e-gov.go.jp/law/337M50000400014",
+    "url": "https://laws.e-gov.go.jp/law/416M60001FFA001",
     "updates": [
       {
-        "law_data_id": 651619,
+        "law_data_id": 651637,
         "sub_revision": "1",
-        "published_date": "1962-03-27",
-        "effective_date": "2026-11-20",
+        "published_date": "2004-03-26",
+        "effective_date": "2026-11-24",
         "effective_comment": "",
-        "amend_name": "中小企業信用保険法施行規則の一部を改正する省令",
-        "amend_no": "令和八年経済産業省令第八十四号",
-        "amendment_id": "508M60000400084",
-        "amend_published_date": "2026-11-20",
-        "compare_url": "https://laws.e-gov.go.jp/law/337M50000400014/20261120_508M60000400084?occasion_date=20261120&tab=compare",
-        "pending": false
-      }
-    ]
-  },
-  {
-    "law_id": "508M60000008057",
-    "law_no": "令和八年総務省令第五十七号",
-    "law_name": "令和八年度分の地方特例交付金の交付額の特例に関する省令",
-    "law_type": "府省令",
-    "url": "https://laws.e-gov.go.jp/law/508M60000008057",
-    "updates": []
-  },
-  {
-    "law_id": "422M60003D08001",
-    "law_no": "平成二十二年総務省・厚生労働省・経済産業省・国土交通省・環境省・防衛省令第一号",
-    "law_name": "化学物質の審査及び製造等の規制に関する法律施行令附則第四項の表ＰＦＯＳ又はその塩の項等に規定する消火器、消火器用消火薬剤及び泡消火薬剤に関する技術上の基準を定める省令",
-    "law_type": "府省令",
-    "url": "https://laws.e-gov.go.jp/law/422M60003D08001",
-    "updates": [
-      {
-        "law_data_id": 651636,
-        "sub_revision": "1",
-        "published_date": "2010-09-03",
-        "effective_date": "2026-11-22",
-        "effective_comment": "",
-        "amend_name": "化学物質の審査及び製造等の規制に関する法律施行令附則第四項の表ＰＦＯＳ又はその塩の項等に規定する消火器、消火器用消火薬剤及び泡消火薬剤に関する技術上の基準を定める省令の一部を改正する省令",
-        "amend_no": "令和八年総務省・厚生労働省・経済産業省・国土交通省・環境省・防衛省令第二号",
-        "amendment_id": "508M60003D08002",
-        "amend_published_date": "2026-11-20",
-        "compare_url": "https://laws.e-gov.go.jp/law/422M60003D08001/20261122_508M60003D08002?occasion_date=20261122&tab=compare",
-        "pending": false
-      }
-    ]
-  },
-  {
-    "law_id": "419M60000008094",
-    "law_no": "平成十九年総務省令第九十四号",
-    "law_name": "地域経済牽引事業の促進による地域の成長発展の基盤強化に関する法律第二十六条の地方公共団体等を定める省令",
-    "law_type": "府省令",
-    "url": "https://laws.e-gov.go.jp/law/419M60000008094",
-    "updates": [
-      {
-        "law_data_id": 651635,
-        "sub_revision": "1",
-        "published_date": "2007-08-16",
-        "effective_date": "2026-11-20",
-        "effective_comment": "",
-        "amend_name": "地域経済牽引事業の促進による地域の成長発展の基盤強化に関する法律第二十六条の地方公共団体等を定める省令の一部を改正する省令",
-        "amend_no": "令和八年総務省令第百二十七号",
-        "amendment_id": "508M60000008127",
-        "amend_published_date": "2026-11-20",
-        "compare_url": "https://laws.e-gov.go.jp/law/419M60000008094/20261120_508M60000008127?occasion_date=20261120&tab=compare",
-        "pending": false
-      }
-    ]
-  },
-  {
-    "law_id": "339M50000002033",
-    "law_no": "昭和三十九年総理府令第三十三号",
-    "law_name": "寒冷地手当支給規則",
-    "law_type": "府省令",
-    "url": "https://laws.e-gov.go.jp/law/339M50000002033",
-    "updates": [
-      {
-        "law_data_id": 651695,
-        "sub_revision": "1",
-        "published_date": "1964-08-14",
-        "effective_date": "2026-12-01",
-        "effective_comment": "",
-        "amend_name": "寒冷地手当支給規則の一部を改正する内閣官房令",
-        "amend_no": "令和八年内閣官房令第十一号",
-        "amendment_id": "508M60000001011",
-        "amend_published_date": "2026-11-30",
-        "compare_url": "https://laws.e-gov.go.jp/law/339M50000002033/20261201_508M60000001011?occasion_date=20261201&tab=compare",
-        "pending": false
-      }
-    ]
-  },
-  {
-    "law_id": "428M60000002041",
-    "law_no": "平成二十八年内閣府令第四十一号",
-    "law_name": "成年後見制度利用促進委員会事務局組織規則",
-    "law_type": "府省令",
-    "url": "https://laws.e-gov.go.jp/law/428M60000002041",
-    "updates": []
-  },
-  {
-    "law_id": "416M60000440002",
-    "law_no": "平成十六年財務省・経済産業省令第二号",
-    "law_name": "独立行政法人中小企業基盤整備機構の産業基盤整備業務に係る業務運営、財務及び会計に関する省令",
-    "law_type": "府省令",
-    "url": "https://laws.e-gov.go.jp/law/416M60000440002",
-    "updates": [
-      {
-        "law_data_id": 651633,
-        "sub_revision": "1",
-        "published_date": "2004-06-30",
-        "effective_date": "2026-11-20",
-        "effective_comment": "",
-        "amend_name": "独立行政法人中小企業基盤整備機構の産業基盤整備業務に係る業務運営、財務及び会計に関する省令の一部を改正する省令",
-        "amend_no": "令和八年財務省・経済産業省令第三号",
-        "amendment_id": "508M60000440003",
-        "amend_published_date": "2026-11-19",
-        "compare_url": "https://laws.e-gov.go.jp/law/416M60000440002/20261120_508M60000440003?occasion_date=20261120&tab=compare",
-        "pending": false
-      }
-    ]
-  },
-  {
-    "law_id": "416M60000400074",
-    "law_no": "平成十六年経済産業省令第七十四号",
-    "law_name": "独立行政法人中小企業基盤整備機構の産業基盤整備業務を除く業務に係る業務運営、財務及び会計並びに人事管理に関する省令",
-    "law_type": "府省令",
-    "url": "https://laws.e-gov.go.jp/law/416M60000400074",
-    "updates": [
-      {
-        "law_data_id": 651617,
-        "sub_revision": "1",
-        "published_date": "2004-06-30",
-        "effective_date": "2026-11-20",
-        "effective_comment": "",
-        "amend_name": "独立行政法人中小企業基盤整備機構の産業基盤整備業務を除く業務に係る業務運営、財務及び会計並びに人事管理に関する省令の一部を改正する省令",
-        "amend_no": "令和八年経済産業省令第八十二号",
-        "amendment_id": "508M60000400082",
-        "amend_published_date": "2026-11-19",
-        "compare_url": "https://laws.e-gov.go.jp/law/416M60000400074/20261120_508M60000400082?occasion_date=20261120&tab=compare",
-        "pending": false
-      }
-    ]
-  },
-  {
-    "law_id": "508M60000500002",
-    "law_no": "令和八年厚生労働省・経済産業省令第二号",
-    "law_name": "産業競争力強化法の規定による株式会社への組織変更に関する省令",
-    "law_type": "府省令",
-    "url": "https://laws.e-gov.go.jp/law/508M60000500002",
-    "updates": [
-      {
-        "law_data_id": 651622,
-        "sub_revision": "1",
-        "published_date": "2026-11-19",
-        "effective_date": "2026-11-20",
-        "effective_comment": "",
-        "amend_name": "新規制定",
-        "amend_no": "",
-        "amendment_id": null,
-        "amend_published_date": "2026-11-19",
-        "compare_url": null,
-        "pending": false
-      }
-    ]
-  },
-  {
-    "law_id": "430M60001FCA001",
-    "law_no": "平成三十年内閣府・総務省・財務省・文部科学省・厚生労働省・農林水産省・経済産業省・国土交通省・環境省令第一号",
-    "law_name": "産業競争力強化法施行規則",
-    "law_type": "府省令",
-    "url": "https://laws.e-gov.go.jp/law/430M60001FCA001",
-    "updates": [
-      {
-        "law_data_id": 651640,
-        "sub_revision": "1",
-        "published_date": "2018-07-06",
-        "effective_date": "2026-11-20",
-        "effective_comment": "",
-        "amend_name": "産業競争力強化法施行規則の一部を改正する命令",
-        "amend_no": "令和八年内閣府・総務省・財務省・文部科学省・厚生労働省・農林水産省・経済産業省・国土交通省・環境省令第七号",
-        "amendment_id": "508M60001FCA007",
-        "amend_published_date": "2026-11-20",
-        "compare_url": "https://laws.e-gov.go.jp/law/430M60001FCA001/20261120_508M60001FCA007?occasion_date=20261120&tab=compare",
-        "pending": false
-      }
-    ]
-  },
-  {
-    "law_id": "508M60000400085",
-    "law_no": "令和八年経済産業省令第八十五号",
-    "law_name": "産業競争力強化法第百四十条の二十八第一項に規定する生活維持物品役務需要減等事業適応支援業務を行う者の認定等に関する省令",
-    "law_type": "府省令",
-    "url": "https://laws.e-gov.go.jp/law/508M60000400085",
-    "updates": [
-      {
-        "law_data_id": 651620,
-        "sub_revision": "1",
-        "published_date": "2026-11-20",
-        "effective_date": "2026-11-20",
-        "effective_comment": "",
-        "amend_name": "新規制定",
-        "amend_no": "",
-        "amendment_id": null,
-        "amend_published_date": "2026-11-20",
-        "compare_url": null,
-        "pending": false
-      }
-    ]
-  },
-  {
-    "law_id": "508M60000E00003",
-    "law_no": "令和八年農林水産省・経済産業省・国土交通省令第三号",
-    "law_name": "産業競争力強化法第百四十条の二第三項ただし書の経済産業省令・農林水産省令・国土交通省令で定める軽微な変更を定める省令",
-    "law_type": "府省令",
-    "url": "https://laws.e-gov.go.jp/law/508M60000E00003",
-    "updates": [
-      {
-        "law_data_id": 651641,
-        "sub_revision": "1",
-        "published_date": "2026-11-19",
-        "effective_date": "2026-11-20",
-        "effective_comment": "",
-        "amend_name": "新規制定",
-        "amend_no": "",
-        "amendment_id": null,
-        "amend_published_date": "2026-11-19",
-        "compare_url": null,
-        "pending": false
-      }
-    ]
-  },
-  {
-    "law_id": "426M60000400001",
-    "law_no": "平成二十六年経済産業省令第一号",
-    "law_name": "経済産業省関係産業競争力強化法施行規則",
-    "law_type": "府省令",
-    "url": "https://laws.e-gov.go.jp/law/426M60000400001",
-    "updates": [
-      {
-        "law_data_id": 651618,
-        "sub_revision": "1",
-        "published_date": "2014-01-17",
-        "effective_date": "2026-11-20",
-        "effective_comment": "",
-        "amend_name": "経済産業省関係産業競争力強化法施行規則の一部を改正する省令",
-        "amend_no": "令和八年経済産業省令第八十三号",
-        "amendment_id": "508M60000400083",
-        "amend_published_date": "2026-11-19",
-        "compare_url": "https://laws.e-gov.go.jp/law/426M60000400001/20261120_508M60000400083?occasion_date=20261120&tab=compare",
-        "pending": false
-      }
-    ]
-  },
-  {
-    "law_id": "506M60002000004",
-    "law_no": "令和六年防衛省令第四号",
-    "law_name": "自衛官等に対する療養の給付等に関する省令",
-    "law_type": "府省令",
-    "url": "https://laws.e-gov.go.jp/law/506M60002000004",
-    "updates": [
-      {
-        "law_data_id": 650409,
-        "sub_revision": "1",
-        "published_date": "2024-03-29",
-        "effective_date": "2026-10-01",
-        "effective_comment": "",
-        "amend_name": "防衛省設置法等の一部を改正する法律の一部の施行に伴う関係省令の整理に関する省令",
-        "amend_no": "令和八年防衛省令第二十四号",
-        "amendment_id": "508M60002000024",
-        "amend_published_date": "2026-09-30",
-        "compare_url": "https://laws.e-gov.go.jp/law/506M60002000004/20261001_508M60002000024?occasion_date=20261001&tab=compare",
-        "pending": false
-      },
-      {
-        "law_data_id": 650404,
-        "sub_revision": "1",
-        "published_date": "2024-03-29",
-        "effective_date": "2026-10-01",
-        "effective_comment": "",
-        "amend_name": "自衛官等に対する療養の給付等に関する省令の一部を改正する省令",
-        "amend_no": "令和八年防衛省令第二十三号",
-        "amendment_id": "508M60002000023",
-        "amend_published_date": "2026-09-30",
-        "compare_url": "https://laws.e-gov.go.jp/law/506M60002000004/20261001_508M60002000023?occasion_date=20261001&tab=compare",
-        "pending": false
-      },
-      {
-        "law_data_id": 641862,
-        "sub_revision": "1",
-        "published_date": "2024-03-29",
-        "effective_date": "2026-08-31",
-        "effective_comment": "",
-        "amend_name": "自衛官等に対する療養の給付等に関する省令の一部を改正する省令",
-        "amend_no": "令和八年防衛省令第二十号",
-        "amendment_id": "508M60002000020",
-        "amend_published_date": "2026-08-31",
-        "compare_url": "https://laws.e-gov.go.jp/law/506M60002000004/20260831_508M60002000020?occasion_date=20260831&tab=compare",
-        "pending": false
-      },
-      {
-        "law_data_id": 641507,
-        "sub_revision": "1",
-        "published_date": "2024-03-29",
-        "effective_date": "2026-08-01",
-        "effective_comment": "",
-        "amend_name": "自衛官等に対する療養の給付等に関する省令の一部を改正する省令",
-        "amend_no": "令和八年防衛省令第十九号",
-        "amendment_id": "508M60002000019",
-        "amend_published_date": "2026-07-31",
-        "compare_url": "https://laws.e-gov.go.jp/law/506M60002000004/20260801_508M60002000019?occasion_date=20260801&tab=compare",
-        "pending": false
-      }
-    ]
-  },
-  {
-    "law_id": "329M50000002040",
-    "law_no": "昭和二十九年総理府令第四十号",
-    "law_name": "自衛隊法施行規則",
-    "law_type": "府省令",
-    "url": "https://laws.e-gov.go.jp/law/329M50000002040",
-    "updates": [
-      {
-        "law_data_id": 650592,
-        "sub_revision": "1",
-        "published_date": "1954-06-30",
-        "effective_date": "2026-10-16",
-        "effective_comment": "",
-        "amend_name": "自衛隊法施行規則の一部を改正する省令",
-        "amend_no": "令和八年防衛省令第二十六号",
-        "amendment_id": "508M60002000026",
-        "amend_published_date": "2026-10-16",
-        "compare_url": "https://laws.e-gov.go.jp/law/329M50000002040/20261016_508M60002000026?occasion_date=20261016&tab=compare",
-        "pending": false
-      },
-      {
-        "law_data_id": 650532,
-        "sub_revision": "1",
-        "published_date": "1954-06-30",
-        "effective_date": "2026-10-01",
-        "effective_comment": "",
-        "amend_name": "自衛隊法施行規則の一部を改正する省令",
-        "amend_no": "令和八年防衛省令第二十五号",
-        "amendment_id": "508M60002000025",
-        "amend_published_date": "2026-10-01",
-        "compare_url": "https://laws.e-gov.go.jp/law/329M50000002040/20261001_508M60002000025?occasion_date=20261001&tab=compare",
-        "pending": false
-      },
-      {
-        "law_data_id": 650406,
-        "sub_revision": "1",
-        "published_date": "1954-06-30",
-        "effective_date": "2026-10-01",
-        "effective_comment": "",
-        "amend_name": "防衛省設置法等の一部を改正する法律の一部の施行に伴う関係省令の整理に関する省令",
-        "amend_no": "令和八年防衛省令第二十四号",
-        "amendment_id": "508M60002000024",
-        "amend_published_date": "2026-09-30",
-        "compare_url": "https://laws.e-gov.go.jp/law/329M50000002040/20261001_508M60002000024?occasion_date=20261001&tab=compare",
-        "pending": false
-      }
-    ]
-  },
-  {
-    "law_id": "344M50000002045",
-    "law_no": "昭和四十四年総理府令第四十五号",
-    "law_name": "防衛省職員給与施行規則",
-    "law_type": "府省令",
-    "url": "https://laws.e-gov.go.jp/law/344M50000002045",
-    "updates": [
-      {
-        "law_data_id": 651648,
-        "sub_revision": "1",
-        "published_date": "1969-12-02",
-        "effective_date": "2026-11-20",
-        "effective_comment": "",
-        "amend_name": "防衛省職員給与施行規則の一部を改正する省令",
-        "amend_no": "令和八年防衛省令第二十八号",
-        "amendment_id": "508M60002000028",
-        "amend_published_date": "2026-11-20",
-        "compare_url": "https://laws.e-gov.go.jp/law/344M50000002045/20261120_508M60002000028?occasion_date=20261120&tab=compare",
+        "amend_name": "関係行政機関が所管する法令に係る情報通信技術を活用した行政の推進等に関する法律施行規則の一部を改正する命令",
+        "amend_no": "令和八年内閣官房・内閣府・デジタル庁・防災庁・カジノ管理委員会・総務省・法務省・外務省・財務省・文部科学省・厚生労働省・農林水産省・経済産業省・国土交通省・環境省・原子力規制委員会・防衛省令第二号",
+        "amendment_id": "508M6208FFFB002",
+        "amend_published_date": "2026-11-24",
+        "compare_url": "https://laws.e-gov.go.jp/law/416M60001FFA001/20261124_508M6208FFFB002?occasion_date=20261124&tab=compare",
         "pending": false
       }
     ]
