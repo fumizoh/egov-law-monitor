@@ -1,13 +1,14 @@
 name: Check e-Gov Updates
 
+concurrency:
+  group: egov-law-monitor
+  cancel-in-progress: false
+
 permissions:
   contents: write
   id-token: write
 
 on:
-  schedule:
-    - cron: "17 19 * * *"
-
   workflow_dispatch:
     inputs:
       date:
