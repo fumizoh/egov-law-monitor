@@ -1,741 +1,243 @@
 [
   {
-    "law_id": "505CO0000000125",
-    "law_no": "令和五年政令第百二十五号",
-    "law_name": "こども家庭庁組織令",
-    "law_type": "政令",
-    "url": "https://laws.e-gov.go.jp/law/505CO0000000125",
+    "law_id": "357M50000040010",
+    "law_no": "昭和五十七年大蔵省令第十号",
+    "law_name": "銀行法施行規則",
+    "law_type": "府省令",
+    "url": "https://laws.e-gov.go.jp/law/357M50000040010",
     "updates": [
       {
-        "law_data_id": 651767,
-        "sub_revision": "1",
-        "published_date": "2023-03-30",
-        "effective_date": "2026-12-25",
-        "effective_comment": "",
-        "amend_name": "学校設置者等及び民間教育保育等事業者による児童対象性暴力等の防止等のための措置に関する法律の施行に伴う関係政令の整備に関する政令",
-        "amend_no": "令和八年政令第三百七十三号",
-        "amendment_id": "508CO0000000373",
-        "amend_published_date": "2026-12-09",
-        "compare_url": "https://laws.e-gov.go.jp/law/505CO0000000125/20261225_508CO0000000373?occasion_date=20261225&tab=compare",
-        "pending": true
-      }
-    ]
-  },
-  {
-    "law_id": "323CO0000000074",
-    "law_no": "昭和二十三年政令第七十四号",
-    "law_name": "児童福祉法施行令",
-    "law_type": "政令",
-    "url": "https://laws.e-gov.go.jp/law/323CO0000000074",
-    "updates": [
-      {
-        "law_data_id": 638146,
-        "sub_revision": "4",
-        "published_date": "1948-03-31",
-        "effective_date": "2027-02-01",
-        "effective_comment": "",
-        "amend_name": "児童福祉法施行令の一部を改正する政令",
-        "amend_no": "令和八年政令第百七十号",
-        "amendment_id": "508CO0000000170",
-        "amend_published_date": "2026-05-20",
-        "compare_url": "https://laws.e-gov.go.jp/law/323CO0000000074/20270201_508CO0000000170?occasion_date=20270201&tab=compare",
-        "pending": true
-      },
-      {
-        "law_data_id": 651770,
-        "sub_revision": "1",
-        "published_date": "1948-03-31",
-        "effective_date": "2026-12-25",
-        "effective_comment": "",
-        "amend_name": "学校設置者等及び民間教育保育等事業者による児童対象性暴力等の防止等のための措置に関する法律の施行に伴う関係政令の整備に関する政令",
-        "amend_no": "令和八年政令第三百七十三号",
-        "amendment_id": "508CO0000000373",
-        "amend_published_date": "2026-12-09",
-        "compare_url": "https://laws.e-gov.go.jp/law/323CO0000000074/20261225_508CO0000000373?occasion_date=20261225&tab=compare",
-        "pending": true
-      }
-    ]
-  },
-  {
-    "law_id": "412CO0000000255",
-    "law_no": "平成十二年政令第二百五十五号",
-    "law_name": "国土交通省組織令",
-    "law_type": "政令",
-    "url": "https://laws.e-gov.go.jp/law/412CO0000000255",
-    "updates": [
-      {
-        "law_data_id": 651760,
-        "sub_revision": "1",
-        "published_date": "2000-06-07",
-        "effective_date": "2027-01-12",
-        "effective_comment": "",
-        "amend_name": "下水道法等の一部を改正する法律の施行に伴う関係政令の整備等に関する政令",
-        "amend_no": "令和八年政令第三百七十二号",
-        "amendment_id": "508CO0000000372",
-        "amend_published_date": "2026-12-09",
-        "compare_url": "https://laws.e-gov.go.jp/law/412CO0000000255/20270112_508CO0000000372?occasion_date=20270112&tab=compare",
-        "pending": true
-      }
-    ]
-  },
-  {
-    "law_id": "322CO0000000016",
-    "law_no": "昭和二十二年政令第十六号",
-    "law_name": "地方自治法施行令",
-    "law_type": "政令",
-    "url": "https://laws.e-gov.go.jp/law/322CO0000000016",
-    "updates": [
-      {
-        "law_data_id": 603795,
-        "sub_revision": "50",
-        "published_date": "1947-05-03",
-        "effective_date": "2117-12-31",
-        "effective_comment": "環太平洋パートナーシップ協定が日本国について効力を生ずる日の前日",
-        "amend_name": "畜産物の価格安定に関する法律施行令等の一部を改正する政令",
-        "amend_no": "平成二十九年政令第七号",
-        "amendment_id": "429CO0000000007",
-        "amend_published_date": "2017-01-25",
-        "compare_url": "https://laws.e-gov.go.jp/law/322CO0000000016/21171231_429CO0000000007?occasion_date=21171231&tab=compare",
-        "pending": true
-      },
-      {
-        "law_data_id": 636153,
-        "sub_revision": "7",
-        "published_date": "1947-05-03",
-        "effective_date": "2028-04-01",
-        "effective_comment": "",
-        "amend_name": "地方税法施行令等の一部を改正する政令",
-        "amend_no": "令和八年政令第八十三号",
-        "amendment_id": "508CO0000000083",
-        "amend_published_date": "2026-03-31",
-        "compare_url": "https://laws.e-gov.go.jp/law/322CO0000000016/20280401_508CO0000000083?occasion_date=20280401&tab=compare",
-        "pending": true
-      },
-      {
-        "law_data_id": 640333,
-        "sub_revision": "5",
-        "published_date": "1947-05-03",
-        "effective_date": "2027-05-20",
-        "effective_comment": "",
-        "amend_name": "医薬品、医療機器等の品質、有効性及び安全性の確保等に関する法律等の一部を改正する法律の一部の施行に伴う関係政令の整備等に関する政令",
-        "amend_no": "令和八年政令第二百十号",
-        "amendment_id": "508CO0000000210",
-        "amend_published_date": "2026-06-24",
-        "compare_url": "https://laws.e-gov.go.jp/law/322CO0000000016/20270520_508CO0000000210?occasion_date=20270520&tab=compare",
-        "pending": true
-      },
-      {
-        "law_data_id": 651467,
-        "sub_revision": "2",
-        "published_date": "1947-05-03",
+        "law_data_id": 638503,
+        "sub_revision": "3",
+        "published_date": "1982-03-31",
         "effective_date": "2027-04-01",
         "effective_comment": "",
-        "amend_name": "健康保険法等の一部を改正する法律の施行に伴う関係政令の整備等に関する政令",
-        "amend_no": "令和八年政令第三百四十七号",
-        "amendment_id": "508CO0000000347",
-        "amend_published_date": "2026-11-11",
-        "compare_url": "https://laws.e-gov.go.jp/law/322CO0000000016/20270401_508CO0000000347?occasion_date=20270401&tab=compare",
+        "amend_name": "銀行法施行規則等の一部を改正する内閣府令",
+        "amend_no": "令和八年内閣府令第五十五号",
+        "amendment_id": "508M60000002055",
+        "amend_published_date": "2026-06-12",
+        "compare_url": "https://laws.e-gov.go.jp/law/357M50000040010/20270401_508M60000002055?occasion_date=20270401&tab=compare",
         "pending": true
       },
       {
-        "law_data_id": 651768,
-        "sub_revision": "1",
-        "published_date": "1947-05-03",
-        "effective_date": "2026-12-25",
-        "effective_comment": "",
-        "amend_name": "学校設置者等及び民間教育保育等事業者による児童対象性暴力等の防止等のための措置に関する法律の施行に伴う関係政令の整備に関する政令",
-        "amend_no": "令和八年政令第三百七十三号",
-        "amendment_id": "508CO0000000373",
-        "amend_published_date": "2026-12-09",
-        "compare_url": "https://laws.e-gov.go.jp/law/322CO0000000016/20261225_508CO0000000373?occasion_date=20261225&tab=compare",
-        "pending": true
-      }
-    ]
-  },
-  {
-    "law_id": "417CO0000000203",
-    "law_no": "平成十七年政令第二百三号",
-    "law_name": "日本道路公団等の民営化に伴う経過措置及び関係政令の整備等に関する政令",
-    "law_type": "政令",
-    "url": "https://laws.e-gov.go.jp/law/417CO0000000203",
-    "updates": [
-      {
-        "law_data_id": 651765,
-        "sub_revision": "1",
-        "published_date": "2005-06-01",
-        "effective_date": "2027-01-12",
-        "effective_comment": "",
-        "amend_name": "下水道法等の一部を改正する法律の施行に伴う関係政令の整備等に関する政令",
-        "amend_no": "令和八年政令第三百七十二号",
-        "amendment_id": "508CO0000000372",
-        "amend_published_date": "2026-12-09",
-        "compare_url": "https://laws.e-gov.go.jp/law/417CO0000000203/20270112_508CO0000000372?occasion_date=20270112&tab=compare",
-        "pending": true
-      }
-    ]
-  },
-  {
-    "law_id": "331CO0000000319",
-    "law_no": "昭和三十一年政令第三百十九号",
-    "law_name": "道路整備特別措置法施行令",
-    "law_type": "政令",
-    "url": "https://laws.e-gov.go.jp/law/331CO0000000319",
-    "updates": [
-      {
-        "law_data_id": 651764,
-        "sub_revision": "1",
-        "published_date": "1956-10-25",
-        "effective_date": "2027-01-12",
-        "effective_comment": "",
-        "amend_name": "下水道法等の一部を改正する法律の施行に伴う関係政令の整備等に関する政令",
-        "amend_no": "令和八年政令第三百七十二号",
-        "amendment_id": "508CO0000000372",
-        "amend_published_date": "2026-12-09",
-        "compare_url": "https://laws.e-gov.go.jp/law/331CO0000000319/20270112_508CO0000000372?occasion_date=20270112&tab=compare",
-        "pending": true
-      }
-    ]
-  },
-  {
-    "law_id": "327CO0000000479",
-    "law_no": "昭和二十七年政令第四百七十九号",
-    "law_name": "道路法施行令",
-    "law_type": "政令",
-    "url": "https://laws.e-gov.go.jp/law/327CO0000000479",
-    "updates": [
-      {
-        "law_data_id": 651762,
-        "sub_revision": "1",
-        "published_date": "1952-12-04",
-        "effective_date": "2027-01-12",
-        "effective_comment": "",
-        "amend_name": "下水道法等の一部を改正する法律の施行に伴う関係政令の整備等に関する政令",
-        "amend_no": "令和八年政令第三百七十二号",
-        "amendment_id": "508CO0000000372",
-        "amend_published_date": "2026-12-09",
-        "compare_url": "https://laws.e-gov.go.jp/law/327CO0000000479/20270112_508CO0000000372?occasion_date=20270112&tab=compare",
-        "pending": true
-      }
-    ]
-  },
-  {
-    "law_id": "414CO0000000190",
-    "law_no": "平成十四年政令第百九十号",
-    "law_name": "都市再生特別措置法施行令",
-    "law_type": "政令",
-    "url": "https://laws.e-gov.go.jp/law/414CO0000000190",
-    "updates": [
-      {
-        "law_data_id": 651761,
-        "sub_revision": "1",
-        "published_date": "2002-05-31",
-        "effective_date": "2027-01-12",
-        "effective_comment": "",
-        "amend_name": "下水道法等の一部を改正する法律の施行に伴う関係政令の整備等に関する政令",
-        "amend_no": "令和八年政令第三百七十二号",
-        "amendment_id": "508CO0000000372",
-        "amend_published_date": "2026-12-09",
-        "compare_url": "https://laws.e-gov.go.jp/law/414CO0000000190/20270112_508CO0000000372?occasion_date=20270112&tab=compare",
-        "pending": true
-      }
-    ]
-  },
-  {
-    "law_id": "332CO0000000205",
-    "law_no": "昭和三十二年政令第二百五号",
-    "law_name": "高速自動車国道法施行令",
-    "law_type": "政令",
-    "url": "https://laws.e-gov.go.jp/law/332CO0000000205",
-    "updates": [
-      {
-        "law_data_id": 651763,
-        "sub_revision": "1",
-        "published_date": "1957-07-26",
-        "effective_date": "2027-01-12",
-        "effective_comment": "",
-        "amend_name": "下水道法等の一部を改正する法律の施行に伴う関係政令の整備等に関する政令",
-        "amend_no": "令和八年政令第三百七十二号",
-        "amendment_id": "508CO0000000372",
-        "amend_published_date": "2026-12-09",
-        "compare_url": "https://laws.e-gov.go.jp/law/332CO0000000205/20270112_508CO0000000372?occasion_date=20270112&tab=compare",
-        "pending": true
-      }
-    ]
-  },
-  {
-    "law_id": "413M60000800110",
-    "law_no": "平成十三年国土交通省令第百十号",
-    "law_name": "マンションの管理の適正化の推進に関する法律施行規則",
-    "law_type": "府省令",
-    "url": "https://laws.e-gov.go.jp/law/413M60000800110",
-    "updates": [
-      {
-        "law_data_id": 641495,
+        "law_data_id": 641209,
         "sub_revision": "2",
-        "published_date": "2001-07-19",
-        "effective_date": "2027-04-01",
-        "effective_comment": "",
-        "amend_name": "マンションの管理の適正化の推進に関する法律施行規則及び長期優良住宅の普及の促進に関する法律施行規則の一部を改正する省令",
-        "amend_no": "令和八年国土交通省令第七十号",
-        "amendment_id": "508M60000800070",
-        "amend_published_date": "2026-07-31",
-        "compare_url": "https://laws.e-gov.go.jp/law/413M60000800110/20270401_508M60000800070?occasion_date=20270401&tab=compare",
-        "pending": true
-      },
-      {
-        "law_data_id": 650508,
-        "sub_revision": "1",
-        "published_date": "2001-07-19",
-        "effective_date": "2026-10-01",
-        "effective_comment": "",
-        "amend_name": "船員法施行規則等の一部を改正する省令",
-        "amend_no": "令和八年国土交通省令第八十二号",
-        "amendment_id": "508M60000800082",
-        "amend_published_date": "2026-10-01",
-        "compare_url": "https://laws.e-gov.go.jp/law/413M60000800110/20261001_508M60000800082?occasion_date=20261001&tab=compare",
-        "pending": false
-      }
-    ]
-  },
-  {
-    "law_id": "342M50004100001",
-    "law_no": "昭和四十二年厚生省・建設省令第一号",
-    "law_name": "下水の処理開始の公示事項等に関する省令",
-    "law_type": "府省令",
-    "url": "https://laws.e-gov.go.jp/law/342M50004100001",
-    "updates": [
-      {
-        "law_data_id": 651781,
-        "sub_revision": "1",
-        "published_date": "1967-12-19",
-        "effective_date": "2027-01-12",
-        "effective_comment": "",
-        "amend_name": "下水の処理開始の公示事項等に関する省令の一部を改正する省令",
-        "amend_no": "令和八年国土交通省・環境省令第二号",
-        "amendment_id": "508M60001800002",
-        "amend_published_date": "2026-12-09",
-        "compare_url": "https://laws.e-gov.go.jp/law/342M50004100001/20270112_508M60001800002?occasion_date=20270112&tab=compare",
-        "pending": true
-      }
-    ]
-  },
-  {
-    "law_id": "342M50004000037",
-    "law_no": "昭和四十二年建設省令第三十七号",
-    "law_name": "下水道法施行規則",
-    "law_type": "府省令",
-    "url": "https://laws.e-gov.go.jp/law/342M50004000037",
-    "updates": [
-      {
-        "law_data_id": 651780,
-        "sub_revision": "1",
-        "published_date": "1967-12-19",
-        "effective_date": "2027-01-12",
-        "effective_comment": "",
-        "amend_name": "下水道法等の一部を改正する法律の施行に伴う国土交通省関係省令の整備等に関する省令",
-        "amend_no": "令和八年国土交通省令第九十三号",
-        "amendment_id": "508M60000800093",
-        "amend_published_date": "2026-12-09",
-        "compare_url": "https://laws.e-gov.go.jp/law/342M50004000037/20270112_508M60000800093?occasion_date=20270112&tab=compare",
-        "pending": true
-      }
-    ]
-  },
-  {
-    "law_id": "503M60000028001",
-    "law_no": "令和三年総務省・外務省令第一号",
-    "law_name": "令和三年四月二十五日に行われる参議院選挙区選出議員の再選挙又は補欠選挙に係る在外公館等における在外投票の時間の特例を定める省令",
-    "law_type": "府省令",
-    "url": "https://laws.e-gov.go.jp/law/503M60000028001",
-    "updates": [
-      {
-        "law_data_id": 596219,
-        "sub_revision": "1",
-        "published_date": "2021-04-06",
-        "effective_date": "2021-04-06",
-        "effective_comment": "",
-        "amend_name": "新規制定",
-        "amend_no": "",
-        "amendment_id": null,
-        "amend_published_date": "2021-04-06",
-        "compare_url": null,
-        "pending": false
-      }
-    ]
-  },
-  {
-    "law_id": "502M60000048001",
-    "law_no": "令和二年総務省・財務省令第一号",
-    "law_name": "令和六年度における地方公共団体金融機構法附則第十四条の規定により国に帰属させるものとする金額を定める省令",
-    "law_type": "府省令",
-    "url": "https://laws.e-gov.go.jp/law/502M60000048001",
-    "updates": [
-      {
-        "law_data_id": 622534,
-        "sub_revision": "1",
-        "published_date": "2020-03-31",
-        "effective_date": "2024-12-23",
-        "effective_comment": "",
-        "amend_name": "令和六年度における地方公共団体金融機構法附則第十四条の規定により国に帰属させるものとする金額を定める省令の一部を改正する省令",
-        "amend_no": "令和六年総務省・財務省令第六号",
-        "amendment_id": "506M60000048006",
-        "amend_published_date": "2024-12-23",
-        "compare_url": "https://laws.e-gov.go.jp/law/502M60000048001/20241223_506M60000048006?occasion_date=20241223&tab=compare",
-        "pending": false
-      }
-    ]
-  },
-  {
-    "law_id": "504M60000028001",
-    "law_no": "令和四年総務省・外務省令第一号",
-    "law_name": "令和四年七月二十五日に任期が満了することに伴う参議院議員の通常選挙に係る在外公館等における在外投票の時間の特例を定める省令",
-    "law_type": "府省令",
-    "url": "https://laws.e-gov.go.jp/law/504M60000028001",
-    "updates": [
-      {
-        "law_data_id": 605542,
-        "sub_revision": "1",
-        "published_date": "2022-06-16",
-        "effective_date": "2022-06-16",
-        "effective_comment": "",
-        "amend_name": "新規制定",
-        "amend_no": "",
-        "amendment_id": null,
-        "amend_published_date": "2022-06-16",
-        "compare_url": null,
-        "pending": false
-      }
-    ]
-  },
-  {
-    "law_id": "413M60000800022",
-    "law_no": "平成十三年国土交通省令第二十二号",
-    "law_name": "北海道開発局組織規則",
-    "law_type": "府省令",
-    "url": "https://laws.e-gov.go.jp/law/413M60000800022",
-    "updates": [
-      {
-        "law_data_id": 651776,
-        "sub_revision": "1",
-        "published_date": "2001-01-06",
-        "effective_date": "2027-01-12",
-        "effective_comment": "",
-        "amend_name": "下水道法等の一部を改正する法律の施行に伴う国土交通省関係省令の整備等に関する省令",
-        "amend_no": "令和八年国土交通省令第九十三号",
-        "amendment_id": "508M60000800093",
-        "amend_published_date": "2026-12-09",
-        "compare_url": "https://laws.e-gov.go.jp/law/413M60000800022/20270112_508M60000800093?occasion_date=20270112&tab=compare",
-        "pending": true
-      }
-    ]
-  },
-  {
-    "law_id": "409M50000002053",
-    "law_no": "平成九年総理府令第五十三号",
-    "law_name": "南極地域の環境の保護に関する法律施行規則",
-    "law_type": "府省令",
-    "url": "https://laws.e-gov.go.jp/law/409M50000002053",
-    "updates": [
-      {
-        "law_data_id": 641873,
-        "sub_revision": "2",
-        "published_date": "1997-09-29",
-        "effective_date": "2117-12-31",
-        "effective_comment": "南極地域の環境の保護に関する法律の一部を改正する法律の施行の日（環境保護に関する南極条約議定書附属書ＶＩが日本国について効力を生ずる日から起算して一月を経過した日）",
-        "amend_name": "南極地域の環境の保護に関する法律施行規則の一部を改正する省令",
-        "amend_no": "令和八年環境省令第二十四号",
-        "amendment_id": "508M60001000024",
-        "amend_published_date": "2026-09-02",
-        "compare_url": "https://laws.e-gov.go.jp/law/409M50000002053/21171231_508M60001000024?occasion_date=21171231&tab=compare",
-        "pending": true
-      },
-      {
-        "law_data_id": 651792,
-        "sub_revision": "1",
-        "published_date": "1997-09-29",
-        "effective_date": "2026-12-10",
-        "effective_comment": "",
-        "amend_name": "南極地域の環境の保護に関する法律施行規則の一部を改正する省令",
-        "amend_no": "令和八年環境省令第三十号",
-        "amendment_id": "508M60001000030",
-        "amend_published_date": "2026-12-10",
-        "compare_url": "https://laws.e-gov.go.jp/law/409M50000002053/20261210_508M60001000030?occasion_date=20261210&tab=compare",
-        "pending": false
-      }
-    ]
-  },
-  {
-    "law_id": "338M50000100010",
-    "law_no": "昭和三十八年厚生省令第十号",
-    "law_name": "国民健康保険の調整交付金等の交付額の算定に関する省令",
-    "law_type": "府省令",
-    "url": "https://laws.e-gov.go.jp/law/338M50000100010",
-    "updates": [
-      {
-        "law_data_id": 651774,
-        "sub_revision": "1",
-        "published_date": "1963-03-23",
-        "effective_date": "2027-04-01",
-        "effective_comment": "",
-        "amend_name": "健康保険法等の一部を改正する法律の施行に伴う厚生労働省関係省令の整備に関する省令",
-        "amend_no": "令和八年厚生労働省令第百六十一号",
-        "amendment_id": "508M60000100161",
-        "amend_published_date": "2026-12-09",
-        "compare_url": "https://laws.e-gov.go.jp/law/338M50000100010/20270401_508M60000100161?occasion_date=20270401&tab=compare",
-        "pending": true
-      }
-    ]
-  },
-  {
-    "law_id": "413M60000800021",
-    "law_no": "平成十三年国土交通省令第二十一号",
-    "law_name": "地方整備局組織規則",
-    "law_type": "府省令",
-    "url": "https://laws.e-gov.go.jp/law/413M60000800021",
-    "updates": [
-      {
-        "law_data_id": 651777,
-        "sub_revision": "1",
-        "published_date": "2001-01-06",
-        "effective_date": "2027-01-12",
-        "effective_comment": "",
-        "amend_name": "下水道法等の一部を改正する法律の施行に伴う国土交通省関係省令の整備等に関する省令",
-        "amend_no": "令和八年国土交通省令第九十三号",
-        "amendment_id": "508M60000800093",
-        "amend_published_date": "2026-12-09",
-        "compare_url": "https://laws.e-gov.go.jp/law/413M60000800021/20270112_508M60000800093?occasion_date=20270112&tab=compare",
-        "pending": true
-      }
-    ]
-  },
-  {
-    "law_id": "430M60000048001",
-    "law_no": "平成三十年総務省・財務省令第一号",
-    "law_name": "平成三十年度における地方公共団体金融機構法附則第十四条の規定により国に帰属させるものとする金額を定める省令",
-    "law_type": "府省令",
-    "url": "https://laws.e-gov.go.jp/law/430M60000048001",
-    "updates": [
-      {
-        "law_data_id": 581147,
-        "sub_revision": "1",
-        "published_date": "2018-03-30",
-        "effective_date": "2019-03-25",
-        "effective_comment": "",
-        "amend_name": "平成三十年度における地方公共団体金融機構法附則第十四条の規定により国に帰属させるものとする金額を定める省令の一部を改正する省令",
-        "amend_no": "平成三十一年総務省・財務省令第一号",
-        "amendment_id": "431M60000048001",
-        "amend_published_date": "2019-03-25",
-        "compare_url": "https://laws.e-gov.go.jp/law/430M60000048001/20190325_431M60000048001?occasion_date=20190325&tab=compare",
-        "pending": false
-      }
-    ]
-  },
-  {
-    "law_id": "419M60000800074",
-    "law_no": "平成十九年国土交通省令第七十四号",
-    "law_name": "広域的地域活性化のための基盤整備に関する法律施行規則",
-    "law_type": "府省令",
-    "url": "https://laws.e-gov.go.jp/law/419M60000800074",
-    "updates": [
-      {
-        "law_data_id": 651778,
-        "sub_revision": "1",
-        "published_date": "2007-08-03",
-        "effective_date": "2027-01-12",
-        "effective_comment": "",
-        "amend_name": "下水道法等の一部を改正する法律の施行に伴う国土交通省関係省令の整備等に関する省令",
-        "amend_no": "令和八年国土交通省令第九十三号",
-        "amendment_id": "508M60000800093",
-        "amend_published_date": "2026-12-09",
-        "compare_url": "https://laws.e-gov.go.jp/law/419M60000800074/20270112_508M60000800093?occasion_date=20270112&tab=compare",
-        "pending": true
-      }
-    ]
-  },
-  {
-    "law_id": "332M50000040015",
-    "law_no": "昭和三十二年大蔵省令第十五号",
-    "law_name": "租税特別措置法施行規則",
-    "law_type": "府省令",
-    "url": "https://laws.e-gov.go.jp/law/332M50000040015",
-    "updates": [
-      {
-        "law_data_id": 613122,
-        "sub_revision": "23",
-        "published_date": "1957-03-31",
-        "effective_date": "2030-01-01",
-        "effective_comment": "",
-        "amend_name": "租税特別措置法施行規則等の一部を改正する省令",
-        "amend_no": "令和五年財務省令第十九号",
-        "amendment_id": "505M60000040019",
-        "amend_published_date": "2023-03-31",
-        "compare_url": "https://laws.e-gov.go.jp/law/332M50000040015/20300101_505M60000040019?occasion_date=20300101&tab=compare",
-        "pending": true
-      },
-      {
-        "law_data_id": 636894,
-        "sub_revision": "3",
-        "published_date": "1957-03-31",
-        "effective_date": "2028-04-01",
-        "effective_comment": "",
-        "amend_name": "租税特別措置法施行規則等の一部を改正する省令",
-        "amend_no": "令和八年財務省令第二十一号",
-        "amendment_id": "508M60000040021",
-        "amend_published_date": "2026-03-31",
-        "compare_url": "https://laws.e-gov.go.jp/law/332M50000040015/20280401_508M60000040021?occasion_date=20280401&tab=compare",
-        "pending": true
-      },
-      {
-        "law_data_id": 636893,
-        "sub_revision": "3",
-        "published_date": "1957-03-31",
-        "effective_date": "2028-01-01",
-        "effective_comment": "金融商品取引法及び資金決済に関する法律の一部を改正する法律（令和八年法律第六十四号）の施行の日の属する年の翌年の一月一日",
-        "amend_name": "租税特別措置法施行規則等の一部を改正する省令",
-        "amend_no": "令和八年財務省令第二十一号",
-        "amendment_id": "508M60000040021",
-        "amend_published_date": "2026-03-31",
-        "compare_url": "https://laws.e-gov.go.jp/law/332M50000040015/20280101_508M60000040021?occasion_date=20280101&tab=compare",
-        "pending": true
-      },
-      {
-        "law_data_id": 636897,
-        "sub_revision": "3",
-        "published_date": "1957-03-31",
-        "effective_date": "2027-05-26",
-        "effective_comment": "都市再生特別措置法等の一部を改正する法律（令和八年法律第二十三号）附則第一条第二号に掲げる規定の施行の日",
-        "amend_name": "租税特別措置法施行規則等の一部を改正する省令",
-        "amend_no": "令和八年財務省令第二十一号",
-        "amendment_id": "508M60000040021",
-        "amend_published_date": "2026-03-31",
-        "compare_url": "https://laws.e-gov.go.jp/law/332M50000040015/20270526_508M60000040021?occasion_date=20270526&tab=compare",
-        "pending": true
-      },
-      {
-        "law_data_id": 636892,
-        "sub_revision": "3",
-        "published_date": "1957-03-31",
-        "effective_date": "2027-01-01",
-        "effective_comment": "",
-        "amend_name": "租税特別措置法施行規則等の一部を改正する省令",
-        "amend_no": "令和八年財務省令第二十一号",
-        "amendment_id": "508M60000040021",
-        "amend_published_date": "2026-03-31",
-        "compare_url": "https://laws.e-gov.go.jp/law/332M50000040015/20270101_508M60000040021?occasion_date=20270101&tab=compare",
-        "pending": true
-      },
-      {
-        "law_data_id": 625765,
-        "sub_revision": "9",
-        "published_date": "1957-03-31",
-        "effective_date": "2027-01-01",
-        "effective_comment": "",
-        "amend_name": "租税特別措置法施行規則等の一部を改正する省令",
-        "amend_no": "令和七年財務省令第二十六号",
-        "amendment_id": "507M60000040026",
-        "amend_published_date": "2025-03-31",
-        "compare_url": "https://laws.e-gov.go.jp/law/332M50000040015/20270101_507M60000040026?occasion_date=20270101&tab=compare",
-        "pending": true
-      },
-      {
-        "law_data_id": 651790,
-        "sub_revision": "1",
-        "published_date": "1957-03-31",
+        "published_date": "1982-03-31",
         "effective_date": "2026-12-11",
         "effective_comment": "",
-        "amend_name": "租税特別措置法施行規則の一部を改正する省令",
-        "amend_no": "令和八年財務省令第六十六号",
-        "amendment_id": "508M60000040066",
-        "amend_published_date": "2026-12-10",
-        "compare_url": "https://laws.e-gov.go.jp/law/332M50000040015/20261211_508M60000040066?occasion_date=20261211&tab=compare",
+        "amend_name": "銀行法施行規則等の一部を改正する内閣府令",
+        "amend_no": "令和八年内閣府令第六十号",
+        "amendment_id": "508M60000002060",
+        "amend_published_date": "2026-07-09",
+        "compare_url": "https://laws.e-gov.go.jp/law/357M50000040010/20261211_508M60000002060?occasion_date=20261211&tab=compare",
         "pending": false
-      }
-    ]
-  },
-  {
-    "law_id": "503M60000028003",
-    "law_no": "令和三年総務省・外務省令第三号",
-    "law_name": "第四十九回衆議院議員総選挙に係る在外公館等における在外投票の時間の特例を定める省令",
-    "law_type": "府省令",
-    "url": "https://laws.e-gov.go.jp/law/503M60000028003",
-    "updates": [
+      },
       {
-        "law_data_id": 600298,
+        "law_data_id": 650383,
         "sub_revision": "1",
-        "published_date": "2021-10-14",
-        "effective_date": "2021-10-14",
+        "published_date": "1982-03-31",
+        "effective_date": "2026-09-30",
         "effective_comment": "",
-        "amend_name": "新規制定",
-        "amend_no": "",
-        "amendment_id": null,
-        "amend_published_date": "2021-10-14",
-        "compare_url": null,
+        "amend_name": "銀行法施行規則等の一部を改正する内閣府令",
+        "amend_no": "令和八年内閣府令第八十六号",
+        "amendment_id": "508M60000002086",
+        "amend_published_date": "2026-09-30",
+        "compare_url": "https://laws.e-gov.go.jp/law/357M50000040010/20260930_508M60000002086?occasion_date=20260930&tab=compare",
         "pending": false
-      }
-    ]
-  },
-  {
-    "law_id": "328M50000400010",
-    "law_no": "昭和二十八年通商産業省令第十号",
-    "law_name": "経済産業省生産動態統計調査規則",
-    "law_type": "府省令",
-    "url": "https://laws.e-gov.go.jp/law/328M50000400010",
-    "updates": [
+      },
       {
-        "law_data_id": 651789,
+        "law_data_id": 638500,
         "sub_revision": "1",
-        "published_date": "1953-04-01",
-        "effective_date": "2027-01-01",
+        "published_date": "1982-03-31",
+        "effective_date": "2026-06-15",
         "effective_comment": "",
-        "amend_name": "経済産業省生産動態統計調査規則の一部を改正する省令",
-        "amend_no": "令和八年経済産業省令第八十七号",
-        "amendment_id": "508M60000400087",
-        "amend_published_date": "2026-12-10",
-        "compare_url": "https://laws.e-gov.go.jp/law/328M50000400010/20270101_508M60000400087?occasion_date=20270101&tab=compare",
-        "pending": true
-      }
-    ]
-  },
-  {
-    "law_id": "327M50004000025",
-    "law_no": "昭和二十七年建設省令第二十五号",
-    "law_name": "道路法施行規則",
-    "law_type": "府省令",
-    "url": "https://laws.e-gov.go.jp/law/327M50004000025",
-    "updates": [
+        "amend_name": "銀行法施行規則等の一部を改正する内閣府令",
+        "amend_no": "令和八年内閣府令第五十五号",
+        "amendment_id": "508M60000002055",
+        "amend_published_date": "2026-06-12",
+        "compare_url": "https://laws.e-gov.go.jp/law/357M50000040010/20260615_508M60000002055?occasion_date=20260615&tab=compare",
+        "pending": false
+      },
       {
-        "law_data_id": 651779,
+        "law_data_id": 638334,
         "sub_revision": "1",
-        "published_date": "1952-08-01",
-        "effective_date": "2027-01-12",
+        "published_date": "1982-03-31",
+        "effective_date": "2026-06-01",
         "effective_comment": "",
-        "amend_name": "下水道法等の一部を改正する法律の施行に伴う国土交通省関係省令の整備等に関する省令",
-        "amend_no": "令和八年国土交通省令第九十三号",
-        "amendment_id": "508M60000800093",
-        "amend_published_date": "2026-12-09",
-        "compare_url": "https://laws.e-gov.go.jp/law/327M50004000025/20270112_508M60000800093?occasion_date=20270112&tab=compare",
-        "pending": true
-      }
-    ]
-  },
-  {
-    "law_id": "422M60000080013",
-    "law_no": "平成二十二年文部科学省令第十三号",
-    "law_name": "高等学校等就学支援金の支給に関する法律施行規則",
-    "law_type": "府省令",
-    "url": "https://laws.e-gov.go.jp/law/422M60000080013",
-    "updates": [
+        "amend_name": "資金移動業者に関する内閣府令等の一部を改正する内閣府令",
+        "amend_no": "令和八年内閣府令第五十一号",
+        "amendment_id": "508M60000002051",
+        "amend_published_date": "2026-05-22",
+        "compare_url": "https://laws.e-gov.go.jp/law/357M50000040010/20260601_508M60000002051?occasion_date=20260601&tab=compare",
+        "pending": false
+      },
       {
-        "law_data_id": 651791,
+        "law_data_id": 629204,
         "sub_revision": "1",
-        "published_date": "2010-04-01",
-        "effective_date": "2026-12-10",
+        "published_date": "1982-03-31",
+        "effective_date": "2026-01-01",
         "effective_comment": "",
-        "amend_name": "高等学校等就学支援金の支給に関する法律施行規則の一部を改正する省令",
-        "amend_no": "令和八年文部科学省令第三十三号",
-        "amendment_id": "508M60000080033",
-        "amend_published_date": "2026-12-10",
-        "compare_url": "https://laws.e-gov.go.jp/law/422M60000080013/20261210_508M60000080033?occasion_date=20261210&tab=compare",
+        "amend_name": "銀行法施行規則等の一部を改正する内閣府令",
+        "amend_no": "令和七年内閣府令第百一号",
+        "amendment_id": "507M60000002101",
+        "amend_published_date": "2025-12-15",
+        "compare_url": "https://laws.e-gov.go.jp/law/357M50000040010/20260101_507M60000002101?occasion_date=20260101&tab=compare",
+        "pending": false
+      },
+      {
+        "law_data_id": 628491,
+        "sub_revision": "1",
+        "published_date": "1982-03-31",
+        "effective_date": "2025-09-30",
+        "effective_comment": "",
+        "amend_name": "銀行法施行規則等の一部を改正する内閣府令",
+        "amend_no": "令和七年内閣府令第八十五号",
+        "amendment_id": "507M60000002085",
+        "amend_published_date": "2025-09-30",
+        "compare_url": "https://laws.e-gov.go.jp/law/357M50000040010/20250930_507M60000002085?occasion_date=20250930&tab=compare",
+        "pending": false
+      },
+      {
+        "law_data_id": 628043,
+        "sub_revision": "1",
+        "published_date": "1982-03-31",
+        "effective_date": "2025-08-29",
+        "effective_comment": "",
+        "amend_name": "銀行法施行規則等の一部を改正する内閣府令の一部を改正する内閣府令",
+        "amend_no": "令和七年内閣府令第七十九号",
+        "amendment_id": "507M60000002079",
+        "amend_published_date": "2025-08-29",
+        "compare_url": "https://laws.e-gov.go.jp/law/357M50000040010/20250829_507M60000002079?occasion_date=20250829&tab=compare",
+        "pending": false
+      },
+      {
+        "law_data_id": 626795,
+        "sub_revision": "1",
+        "published_date": "1982-03-31",
+        "effective_date": "2025-06-01",
+        "effective_comment": "",
+        "amend_name": "無尽業法施行細則等の一部を改正する内閣府令",
+        "amend_no": "令和七年内閣府令第四十九号",
+        "amendment_id": "507M60000002049",
+        "amend_published_date": "2025-05-23",
+        "compare_url": "https://laws.e-gov.go.jp/law/357M50000040010/20250601_507M60000002049?occasion_date=20250601&tab=compare",
+        "pending": false
+      },
+      {
+        "law_data_id": 625184,
+        "sub_revision": "1",
+        "published_date": "1982-03-31",
+        "effective_date": "2025-05-01",
+        "effective_comment": "",
+        "amend_name": "金融商品取引業等に関する内閣府令等の一部を改正する内閣府令",
+        "amend_no": "令和七年内閣府令第二十三号",
+        "amendment_id": "507M60000002023",
+        "amend_published_date": "2025-03-28",
+        "compare_url": "https://laws.e-gov.go.jp/law/357M50000040010/20250501_507M60000002023?occasion_date=20250501&tab=compare",
+        "pending": false
+      },
+      {
+        "law_data_id": 623108,
+        "sub_revision": "2",
+        "published_date": "1982-03-31",
+        "effective_date": "2025-04-01",
+        "effective_comment": "",
+        "amend_name": "金融商品取引業等に関する内閣府令等の一部を改正する内閣府令",
+        "amend_no": "令和七年内閣府令第八号",
+        "amendment_id": "507M60000002008",
+        "amend_published_date": "2025-02-07",
+        "compare_url": "https://laws.e-gov.go.jp/law/357M50000040010/20250401_507M60000002008?occasion_date=20250401&tab=compare",
+        "pending": false
+      },
+      {
+        "law_data_id": 625205,
+        "sub_revision": "1",
+        "published_date": "1982-03-31",
+        "effective_date": "2025-03-31",
+        "effective_comment": "",
+        "amend_name": "銀行法施行規則等の一部を改正する内閣府令",
+        "amend_no": "令和七年内閣府令第二十四号",
+        "amendment_id": "507M60000002024",
+        "amend_published_date": "2025-03-28",
+        "compare_url": "https://laws.e-gov.go.jp/law/357M50000040010/20250331_507M60000002024?occasion_date=20250331&tab=compare",
+        "pending": false
+      },
+      {
+        "law_data_id": 622159,
+        "sub_revision": "1",
+        "published_date": "1982-03-31",
+        "effective_date": "2024-11-30",
+        "effective_comment": "",
+        "amend_name": "銀行法施行規則等の一部を改正する内閣府令",
+        "amend_no": "令和六年内閣府令第百四号",
+        "amendment_id": "506M60000002104",
+        "amend_published_date": "2024-11-29",
+        "compare_url": "https://laws.e-gov.go.jp/law/357M50000040010/20241130_506M60000002104?occasion_date=20241130&tab=compare",
+        "pending": false
+      },
+      {
+        "law_data_id": 621778,
+        "sub_revision": "1",
+        "published_date": "1982-03-31",
+        "effective_date": "2024-11-01",
+        "effective_comment": "",
+        "amend_name": "金融商品取引業等に関する内閣府令等の一部を改正する内閣府令",
+        "amend_no": "令和六年内閣府令第八十九号",
+        "amendment_id": "506M60000002089",
+        "amend_published_date": "2024-10-30",
+        "compare_url": "https://laws.e-gov.go.jp/law/357M50000040010/20241101_506M60000002089?occasion_date=20241101&tab=compare",
+        "pending": false
+      },
+      {
+        "law_data_id": 620669,
+        "sub_revision": "1",
+        "published_date": "1982-03-31",
+        "effective_date": "2024-07-09",
+        "effective_comment": "",
+        "amend_name": "銀行法施行規則等の一部を改正する内閣府令",
+        "amend_no": "令和六年内閣府令第六十六号",
+        "amendment_id": "506M60000002066",
+        "amend_published_date": "2024-07-08",
+        "compare_url": "https://laws.e-gov.go.jp/law/357M50000040010/20240709_506M60000002066?occasion_date=20240709&tab=compare",
+        "pending": false
+      },
+      {
+        "law_data_id": 619939,
+        "sub_revision": "1",
+        "published_date": "1982-03-31",
+        "effective_date": "2024-05-18",
+        "effective_comment": "",
+        "amend_name": "銀行法施行規則等の一部を改正する内閣府令",
+        "amend_no": "令和六年内閣府令第五十七号",
+        "amendment_id": "506M60000002057",
+        "amend_published_date": "2024-05-17",
+        "compare_url": "https://laws.e-gov.go.jp/law/357M50000040010/20240518_506M60000002057?occasion_date=20240518&tab=compare",
+        "pending": false
+      },
+      {
+        "law_data_id": 618279,
+        "sub_revision": "1",
+        "published_date": "1982-03-31",
+        "effective_date": "2024-04-01",
+        "effective_comment": "",
+        "amend_name": "銀行法施行規則等の一部を改正する内閣府令",
+        "amend_no": "令和六年内閣府令第三十一号",
+        "amendment_id": "506M60000002031",
+        "amend_published_date": "2024-03-28",
+        "compare_url": "https://laws.e-gov.go.jp/law/357M50000040010/20240401_506M60000002031?occasion_date=20240401&tab=compare",
+        "pending": false
+      },
+      {
+        "law_data_id": 618111,
+        "sub_revision": "1",
+        "published_date": "1982-03-31",
+        "effective_date": "2024-04-01",
+        "effective_comment": "",
+        "amend_name": "企業内容等の開示に関する内閣府令等の一部を改正する内閣府令",
+        "amend_no": "令和六年内閣府令第二十九号",
+        "amendment_id": "506M60000002029",
+        "amend_published_date": "2024-03-27",
+        "compare_url": "https://laws.e-gov.go.jp/law/357M50000040010/20240401_506M60000002029?occasion_date=20240401&tab=compare",
         "pending": false
       }
     ]
