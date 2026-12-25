@@ -1,243 +1,605 @@
 [
   {
-    "law_id": "357M50000040010",
-    "law_no": "昭和五十七年大蔵省令第十号",
-    "law_name": "銀行法施行規則",
-    "law_type": "府省令",
-    "url": "https://laws.e-gov.go.jp/law/357M50000040010",
+    "law_id": "504AC0000000075",
+    "law_no": "令和四年法律第七十五号",
+    "law_name": "こども家庭庁設置法",
+    "law_type": "法律",
+    "url": "https://laws.e-gov.go.jp/law/504AC0000000075",
     "updates": [
       {
-        "law_data_id": 638503,
-        "sub_revision": "3",
-        "published_date": "1982-03-31",
-        "effective_date": "2027-04-01",
+        "law_data_id": 618677,
+        "sub_revision": "5",
+        "published_date": "2022-06-22",
+        "effective_date": "2026-12-25",
         "effective_comment": "",
-        "amend_name": "銀行法施行規則等の一部を改正する内閣府令",
-        "amend_no": "令和八年内閣府令第五十五号",
-        "amendment_id": "508M60000002055",
-        "amend_published_date": "2026-06-12",
-        "compare_url": "https://laws.e-gov.go.jp/law/357M50000040010/20270401_508M60000002055?occasion_date=20270401&tab=compare",
+        "amend_name": "学校設置者等及び民間教育保育等事業者による児童対象性暴力等の防止等のための措置に関する法律",
+        "amend_no": "令和六年法律第六十九号",
+        "amendment_id": "506AC0000000069",
+        "amend_published_date": "2024-06-26",
+        "compare_url": "https://laws.e-gov.go.jp/law/504AC0000000075/20261225_506AC0000000069?occasion_date=20261225&tab=compare",
+        "pending": false
+      }
+    ]
+  },
+  {
+    "law_id": "322AC0000000164",
+    "law_no": "昭和二十二年法律第百六十四号",
+    "law_name": "児童福祉法",
+    "law_type": "法律",
+    "url": "https://laws.e-gov.go.jp/law/322AC0000000164",
+    "updates": [
+      {
+        "law_data_id": 618674,
+        "sub_revision": "8",
+        "published_date": "1947-12-12",
+        "effective_date": "2026-12-25",
+        "effective_comment": "",
+        "amend_name": "学校設置者等及び民間教育保育等事業者による児童対象性暴力等の防止等のための措置に関する法律",
+        "amend_no": "令和六年法律第六十九号",
+        "amendment_id": "506AC0000000069",
+        "amend_published_date": "2024-06-26",
+        "compare_url": "https://laws.e-gov.go.jp/law/322AC0000000164/20261225_506AC0000000069?occasion_date=20261225&tab=compare",
+        "pending": false
+      }
+    ]
+  },
+  {
+    "law_id": "411AC0000000097",
+    "law_no": "平成十一年法律第九十七号",
+    "law_name": "厚生労働省設置法",
+    "law_type": "法律",
+    "url": "https://laws.e-gov.go.jp/law/411AC0000000097",
+    "updates": [
+      {
+        "law_data_id": 619949,
+        "sub_revision": "3",
+        "published_date": "1999-07-16",
+        "effective_date": "2026-12-25",
+        "effective_comment": "",
+        "amend_name": "学校設置者等及び民間教育保育等事業者による児童対象性暴力等の防止等のための措置に関する法律",
+        "amend_no": "令和六年法律第六十九号",
+        "amendment_id": "506AC0000000069",
+        "amend_published_date": "2024-06-26",
+        "compare_url": "https://laws.e-gov.go.jp/law/411AC0000000097/20261225_506AC0000000069?occasion_date=20261225&tab=compare",
+        "pending": false
+      }
+    ]
+  },
+  {
+    "law_id": "322AC0000000026",
+    "law_no": "昭和二十二年法律第二十六号",
+    "law_name": "学校教育法",
+    "law_type": "法律",
+    "url": "https://laws.e-gov.go.jp/law/322AC0000000026",
+    "updates": [
+      {
+        "law_data_id": 618673,
+        "sub_revision": "5",
+        "published_date": "1947-03-31",
+        "effective_date": "2026-12-25",
+        "effective_comment": "",
+        "amend_name": "学校設置者等及び民間教育保育等事業者による児童対象性暴力等の防止等のための措置に関する法律",
+        "amend_no": "令和六年法律第六十九号",
+        "amendment_id": "506AC0000000069",
+        "amend_published_date": "2024-06-26",
+        "compare_url": "https://laws.e-gov.go.jp/law/322AC0000000026/20261225_506AC0000000069?occasion_date=20261225&tab=compare",
+        "pending": false
+      }
+    ]
+  },
+  {
+    "law_id": "506AC0000000069",
+    "law_no": "令和六年法律第六十九号",
+    "law_name": "学校設置者等及び民間教育保育等事業者による児童対象性暴力等の防止等のための措置に関する法律",
+    "law_type": "法律",
+    "url": "https://laws.e-gov.go.jp/law/506AC0000000069",
+    "updates": []
+  },
+  {
+    "law_id": "418AC0000000077",
+    "law_no": "平成十八年法律第七十七号",
+    "law_name": "就学前の子どもに関する教育、保育等の総合的な提供の推進に関する法律",
+    "law_type": "法律",
+    "url": "https://laws.e-gov.go.jp/law/418AC0000000077",
+    "updates": [
+      {
+        "law_data_id": 619950,
+        "sub_revision": "5",
+        "published_date": "2006-06-15",
+        "effective_date": "2026-12-25",
+        "effective_comment": "",
+        "amend_name": "学校設置者等及び民間教育保育等事業者による児童対象性暴力等の防止等のための措置に関する法律",
+        "amend_no": "令和六年法律第六十九号",
+        "amendment_id": "506AC0000000069",
+        "amend_published_date": "2024-06-26",
+        "compare_url": "https://laws.e-gov.go.jp/law/418AC0000000077/20261225_506AC0000000069?occasion_date=20261225&tab=compare",
+        "pending": false
+      }
+    ]
+  },
+  {
+    "law_id": "508AC0000000102",
+    "law_no": "令和八年法律第百二号",
+    "law_name": "租税及び社会保険料による負担の軽減のための飲食料品に係る消費税率の臨時的な引下げ及び就業者負担軽減支援金の支給に関する法律",
+    "law_type": "法律",
+    "url": "https://laws.e-gov.go.jp/law/508AC0000000102",
+    "updates": [
+      {
+        "law_data_id": 650644,
+        "sub_revision": "1",
+        "published_date": "2026-12-18",
+        "effective_date": "2029-01-01",
+        "effective_comment": "",
+        "amend_name": "新規制定",
+        "amend_no": "",
+        "amendment_id": null,
+        "amend_published_date": "2026-12-18",
+        "compare_url": null,
         "pending": true
       },
       {
-        "law_data_id": 641209,
+        "law_data_id": 650643,
+        "sub_revision": "1",
+        "published_date": "2026-12-18",
+        "effective_date": "2028-04-01",
+        "effective_comment": "",
+        "amend_name": "新規制定",
+        "amend_no": "",
+        "amendment_id": null,
+        "amend_published_date": "2026-12-18",
+        "compare_url": null,
+        "pending": true
+      },
+      {
+        "law_data_id": 651874,
+        "sub_revision": "1",
+        "published_date": "2026-12-18",
+        "effective_date": "2028-04-01",
+        "effective_comment": "",
+        "amend_name": "所得税法等の一部を改正する法律",
+        "amend_no": "令和八年法律第十二号",
+        "amendment_id": "508AC0000000012",
+        "amend_published_date": "2026-03-31",
+        "compare_url": "https://laws.e-gov.go.jp/law/508AC0000000102/20280401_508AC0000000012?occasion_date=20280401&tab=compare",
+        "pending": true
+      },
+      {
+        "law_data_id": 650642,
+        "sub_revision": "1",
+        "published_date": "2026-12-18",
+        "effective_date": "2027-04-01",
+        "effective_comment": "",
+        "amend_name": "新規制定",
+        "amend_no": "",
+        "amendment_id": null,
+        "amend_published_date": "2026-12-18",
+        "compare_url": null,
+        "pending": true
+      },
+      {
+        "law_data_id": 650641,
+        "sub_revision": "1",
+        "published_date": "2026-12-18",
+        "effective_date": "2027-02-01",
+        "effective_comment": "",
+        "amend_name": "新規制定",
+        "amend_no": "",
+        "amendment_id": null,
+        "amend_published_date": "2026-12-18",
+        "compare_url": null,
+        "pending": true
+      },
+      {
+        "law_data_id": 650640,
+        "sub_revision": "1",
+        "published_date": "2026-12-18",
+        "effective_date": "2026-12-18",
+        "effective_comment": "",
+        "amend_name": "新規制定",
+        "amend_no": "",
+        "amendment_id": null,
+        "amend_published_date": "2026-12-18",
+        "compare_url": null,
+        "pending": false
+      }
+    ]
+  },
+  {
+    "law_id": "505CO0000000125",
+    "law_no": "令和五年政令第百二十五号",
+    "law_name": "こども家庭庁組織令",
+    "law_type": "政令",
+    "url": "https://laws.e-gov.go.jp/law/505CO0000000125",
+    "updates": [
+      {
+        "law_data_id": 651767,
+        "sub_revision": "1",
+        "published_date": "2023-03-30",
+        "effective_date": "2026-12-25",
+        "effective_comment": "",
+        "amend_name": "学校設置者等及び民間教育保育等事業者による児童対象性暴力等の防止等のための措置に関する法律の施行に伴う関係政令の整備に関する政令",
+        "amend_no": "令和八年政令第三百七十三号",
+        "amendment_id": "508CO0000000373",
+        "amend_published_date": "2026-12-09",
+        "compare_url": "https://laws.e-gov.go.jp/law/505CO0000000125/20261225_508CO0000000373?occasion_date=20261225&tab=compare",
+        "pending": false
+      }
+    ]
+  },
+  {
+    "law_id": "323CO0000000074",
+    "law_no": "昭和二十三年政令第七十四号",
+    "law_name": "児童福祉法施行令",
+    "law_type": "政令",
+    "url": "https://laws.e-gov.go.jp/law/323CO0000000074",
+    "updates": [
+      {
+        "law_data_id": 651770,
+        "sub_revision": "1",
+        "published_date": "1948-03-31",
+        "effective_date": "2026-12-25",
+        "effective_comment": "",
+        "amend_name": "学校設置者等及び民間教育保育等事業者による児童対象性暴力等の防止等のための措置に関する法律の施行に伴う関係政令の整備に関する政令",
+        "amend_no": "令和八年政令第三百七十三号",
+        "amendment_id": "508CO0000000373",
+        "amend_published_date": "2026-12-09",
+        "compare_url": "https://laws.e-gov.go.jp/law/323CO0000000074/20261225_508CO0000000373?occasion_date=20261225&tab=compare",
+        "pending": false
+      }
+    ]
+  },
+  {
+    "law_id": "417CO0000000146",
+    "law_no": "平成十七年政令第百四十六号",
+    "law_name": "公益通報者保護法別表第八号の法律を定める政令",
+    "law_type": "政令",
+    "url": "https://laws.e-gov.go.jp/law/417CO0000000146",
+    "updates": [
+      {
+        "law_data_id": 651723,
+        "sub_revision": "1",
+        "published_date": "2005-04-01",
+        "effective_date": "2026-12-25",
+        "effective_comment": "",
+        "amend_name": "公益通報者保護法別表第八号の法律を定める政令の一部を改正する政令",
+        "amend_no": "令和八年政令第三百六十八号",
+        "amendment_id": "508CO0000000368",
+        "amend_published_date": "2026-12-02",
+        "compare_url": "https://laws.e-gov.go.jp/law/417CO0000000146/20261225_508CO0000000368?occasion_date=20261225&tab=compare",
+        "pending": false
+      }
+    ]
+  },
+  {
+    "law_id": "322CO0000000016",
+    "law_no": "昭和二十二年政令第十六号",
+    "law_name": "地方自治法施行令",
+    "law_type": "政令",
+    "url": "https://laws.e-gov.go.jp/law/322CO0000000016",
+    "updates": [
+      {
+        "law_data_id": 651768,
+        "sub_revision": "1",
+        "published_date": "1947-05-03",
+        "effective_date": "2026-12-25",
+        "effective_comment": "",
+        "amend_name": "学校設置者等及び民間教育保育等事業者による児童対象性暴力等の防止等のための措置に関する法律の施行に伴う関係政令の整備に関する政令",
+        "amend_no": "令和八年政令第三百七十三号",
+        "amendment_id": "508CO0000000373",
+        "amend_published_date": "2026-12-09",
+        "compare_url": "https://laws.e-gov.go.jp/law/322CO0000000016/20261225_508CO0000000373?occasion_date=20261225&tab=compare",
+        "pending": false
+      }
+    ]
+  },
+  {
+    "law_id": "347CO0000000047",
+    "law_no": "昭和四十七年政令第四十七号",
+    "law_name": "失業保険法及び労働者災害補償保険法の一部を改正する法律及び労働保険の保険料の徴収等に関する法律の施行に伴う関係政令の整備等に関する政令",
+    "law_type": "政令",
+    "url": "https://laws.e-gov.go.jp/law/347CO0000000047",
+    "updates": [
+      {
+        "law_data_id": 651861,
+        "sub_revision": "1",
+        "published_date": "1972-03-31",
+        "effective_date": "2031-04-01",
+        "effective_comment": "",
+        "amend_name": "労働者災害補償保険法等の一部を改正する法律の一部の施行に伴う関係政令の整理に関する政令",
+        "amend_no": "令和八年政令第三百八十号",
+        "amendment_id": "508CO0000000380",
+        "amend_published_date": "2026-12-16",
+        "compare_url": "https://laws.e-gov.go.jp/law/347CO0000000047/20310401_508CO0000000380?occasion_date=20310401&tab=compare",
+        "pending": true
+      }
+    ]
+  },
+  {
+    "law_id": "507CO0000000440",
+    "law_no": "令和七年政令第四百四十号",
+    "law_name": "学校設置者等及び民間教育保育等事業者による児童対象性暴力等の防止等のための措置に関する法律施行令",
+    "law_type": "政令",
+    "url": "https://laws.e-gov.go.jp/law/507CO0000000440",
+    "updates": [
+      {
+        "law_data_id": 629369,
+        "sub_revision": "1",
+        "published_date": "2025-12-24",
+        "effective_date": "2026-12-25",
+        "effective_comment": "",
+        "amend_name": "新規制定",
+        "amend_no": "",
+        "amendment_id": null,
+        "amend_published_date": "2025-12-24",
+        "compare_url": null,
+        "pending": false
+      }
+    ]
+  },
+  {
+    "law_id": "507M60000002001",
+    "law_no": "令和七年内閣府令第一号",
+    "law_name": "乳児等通園支援事業の設備及び運営に関する基準",
+    "law_type": "府省令",
+    "url": "https://laws.e-gov.go.jp/law/507M60000002001",
+    "updates": [
+      {
+        "law_data_id": 629393,
+        "sub_revision": "1",
+        "published_date": "2025-01-14",
+        "effective_date": "2026-12-25",
+        "effective_comment": "",
+        "amend_name": "学校設置者等及び民間教育保育等事業者による児童対象性暴力等の防止等のための措置に関する法律施行規則",
+        "amend_no": "令和七年内閣府令第百四号",
+        "amendment_id": "507M60000002104",
+        "amend_published_date": "2025-12-25",
+        "compare_url": "https://laws.e-gov.go.jp/law/507M60000002001/20261225_507M60000002104?occasion_date=20261225&tab=compare",
+        "pending": false
+      }
+    ]
+  },
+  {
+    "law_id": "323M40000100063",
+    "law_no": "昭和二十三年厚生省令第六十三号",
+    "law_name": "児童福祉施設の設備及び運営に関する基準",
+    "law_type": "府省令",
+    "url": "https://laws.e-gov.go.jp/law/323M40000100063",
+    "updates": [
+      {
+        "law_data_id": 629392,
+        "sub_revision": "3",
+        "published_date": "1948-12-29",
+        "effective_date": "2026-12-25",
+        "effective_comment": "",
+        "amend_name": "学校設置者等及び民間教育保育等事業者による児童対象性暴力等の防止等のための措置に関する法律施行規則",
+        "amend_no": "令和七年内閣府令第百四号",
+        "amendment_id": "507M60000002104",
+        "amend_published_date": "2025-12-25",
+        "compare_url": "https://laws.e-gov.go.jp/law/323M40000100063/20261225_507M60000002104?occasion_date=20261225&tab=compare",
+        "pending": false
+      }
+    ]
+  },
+  {
+    "law_id": "424M60000100015",
+    "law_no": "平成二十四年厚生労働省令第十五号",
+    "law_name": "児童福祉法に基づく指定通所支援の事業等の人員、設備及び運営に関する基準",
+    "law_type": "府省令",
+    "url": "https://laws.e-gov.go.jp/law/424M60000100015",
+    "updates": [
+      {
+        "law_data_id": 629417,
+        "sub_revision": "1",
+        "published_date": "2012-02-03",
+        "effective_date": "2026-12-25",
+        "effective_comment": "",
+        "amend_name": "学校設置者等及び民間教育保育等事業者による児童対象性暴力等の防止等のための措置に関する法律施行規則",
+        "amend_no": "令和七年内閣府令第百四号",
+        "amendment_id": "507M60000002104",
+        "amend_published_date": "2025-12-25",
+        "compare_url": "https://laws.e-gov.go.jp/law/424M60000100015/20261225_507M60000002104?occasion_date=20261225&tab=compare",
+        "pending": false
+      }
+    ]
+  },
+  {
+    "law_id": "424M60000100016",
+    "law_no": "平成二十四年厚生労働省令第十六号",
+    "law_name": "児童福祉法に基づく指定障害児入所施設等の人員、設備及び運営に関する基準",
+    "law_type": "府省令",
+    "url": "https://laws.e-gov.go.jp/law/424M60000100016",
+    "updates": [
+      {
+        "law_data_id": 629418,
+        "sub_revision": "1",
+        "published_date": "2012-02-03",
+        "effective_date": "2026-12-25",
+        "effective_comment": "",
+        "amend_name": "学校設置者等及び民間教育保育等事業者による児童対象性暴力等の防止等のための措置に関する法律施行規則",
+        "amend_no": "令和七年内閣府令第百四号",
+        "amendment_id": "507M60000002104",
+        "amend_published_date": "2025-12-25",
+        "compare_url": "https://laws.e-gov.go.jp/law/424M60000100016/20261225_507M60000002104?occasion_date=20261225&tab=compare",
+        "pending": false
+      }
+    ]
+  },
+  {
+    "law_id": "323M40000100011",
+    "law_no": "昭和二十三年厚生省令第十一号",
+    "law_name": "児童福祉法施行規則",
+    "law_type": "府省令",
+    "url": "https://laws.e-gov.go.jp/law/323M40000100011",
+    "updates": [
+      {
+        "law_data_id": 636960,
+        "sub_revision": "4",
+        "published_date": "1948-03-31",
+        "effective_date": "2026-12-25",
+        "effective_comment": "",
+        "amend_name": "児童福祉法施行規則の一部を改正する内閣府令",
+        "amend_no": "令和八年内閣府令第十五号",
+        "amendment_id": "508M60000002015",
+        "amend_published_date": "2026-03-30",
+        "compare_url": "https://laws.e-gov.go.jp/law/323M40000100011/20261225_508M60000002015?occasion_date=20261225&tab=compare",
+        "pending": false
+      }
+    ]
+  },
+  {
+    "law_id": "507M60000002104",
+    "law_no": "令和七年内閣府令第百四号",
+    "law_name": "学校設置者等及び民間教育保育等事業者による児童対象性暴力等の防止等のための措置に関する法律施行規則",
+    "law_type": "府省令",
+    "url": "https://laws.e-gov.go.jp/law/507M60000002104",
+    "updates": [
+      {
+        "law_data_id": 651715,
+        "sub_revision": "1",
+        "published_date": "2025-12-25",
+        "effective_date": "2026-12-25",
+        "effective_comment": "",
+        "amend_name": "学校設置者等及び民間教育保育等事業者による児童対象性暴力等の防止等のための措置に関する法律施行規則の一部を改正する内閣府令",
+        "amend_no": "令和八年内閣府令第九十七号",
+        "amendment_id": "508M60000002097",
+        "amend_published_date": "2026-11-27",
+        "compare_url": "https://laws.e-gov.go.jp/law/507M60000002104/20261225_508M60000002097?occasion_date=20261225&tab=compare",
+        "pending": false
+      }
+    ]
+  },
+  {
+    "law_id": "426M60000100061",
+    "law_no": "平成二十六年厚生労働省令第六十一号",
+    "law_name": "家庭的保育事業等の設備及び運営に関する基準",
+    "law_type": "府省令",
+    "url": "https://laws.e-gov.go.jp/law/426M60000100061",
+    "updates": [
+      {
+        "law_data_id": 629419,
+        "sub_revision": "3",
+        "published_date": "2014-04-30",
+        "effective_date": "2026-12-25",
+        "effective_comment": "",
+        "amend_name": "学校設置者等及び民間教育保育等事業者による児童対象性暴力等の防止等のための措置に関する法律施行規則",
+        "amend_no": "令和七年内閣府令第百四号",
+        "amendment_id": "507M60000002104",
+        "amend_published_date": "2025-12-25",
+        "compare_url": "https://laws.e-gov.go.jp/law/426M60000100061/20261225_507M60000002104?occasion_date=20261225&tab=compare",
+        "pending": false
+      }
+    ]
+  },
+  {
+    "law_id": "426M60000182001",
+    "law_no": "平成二十六年内閣府・文部科学省・厚生労働省令第一号",
+    "law_name": "幼保連携型認定こども園の学級の編制、職員、設備及び運営に関する基準",
+    "law_type": "府省令",
+    "url": "https://laws.e-gov.go.jp/law/426M60000182001",
+    "updates": [
+      {
+        "law_data_id": 629388,
+        "sub_revision": "3",
+        "published_date": "2014-04-30",
+        "effective_date": "2026-12-25",
+        "effective_comment": "",
+        "amend_name": "幼保連携型認定こども園の学級の編制、職員、設備及び運営に関する基準の一部を改正する命令",
+        "amend_no": "令和七年内閣府・文部科学省令第五号",
+        "amendment_id": "507M60000082005",
+        "amend_published_date": "2025-12-25",
+        "compare_url": "https://laws.e-gov.go.jp/law/426M60000182001/20261225_507M60000082005?occasion_date=20261225&tab=compare",
+        "pending": false
+      }
+    ]
+  },
+  {
+    "law_id": "322M40000010094",
+    "law_no": "昭和二十二年司法省令第九十四号",
+    "law_name": "戸籍法施行規則",
+    "law_type": "府省令",
+    "url": "https://laws.e-gov.go.jp/law/322M40000010094",
+    "updates": [
+      {
+        "law_data_id": 635730,
         "sub_revision": "2",
-        "published_date": "1982-03-31",
+        "published_date": "1947-12-29",
+        "effective_date": "2026-12-25",
+        "effective_comment": "",
+        "amend_name": "戸籍法施行規則の一部を改正する省令",
+        "amend_no": "令和八年法務省令第十八号",
+        "amendment_id": "508M60000010018",
+        "amend_published_date": "2026-03-26",
+        "compare_url": "https://laws.e-gov.go.jp/law/322M40000010094/20261225_508M60000010018?occasion_date=20261225&tab=compare",
+        "pending": false
+      }
+    ]
+  },
+  {
+    "law_id": "508M60000008128",
+    "law_no": "令和八年総務省令第百二十八号",
+    "law_name": "豪雪地帯対策特別措置法第十三条の四の四に規定する除排雪に要する経費を定める省令",
+    "law_type": "府省令",
+    "url": "https://laws.e-gov.go.jp/law/508M60000008128",
+    "updates": [
+      {
+        "law_data_id": 651870,
+        "sub_revision": "1",
+        "published_date": "2026-12-16",
+        "effective_date": "2026-12-16",
+        "effective_comment": "",
+        "amend_name": "新規制定",
+        "amend_no": "",
+        "amendment_id": null,
+        "amend_published_date": "2026-12-16",
+        "compare_url": null,
+        "pending": false
+      }
+    ]
+  },
+  {
+    "law_id": "410M50400000013",
+    "law_no": "平成十年国家公安委員会規則第十三号",
+    "law_name": "指定自動車教習所等の教習の基準の細目に関する規則",
+    "law_type": "規則",
+    "url": "https://laws.e-gov.go.jp/law/410M50400000013",
+    "updates": [
+      {
+        "law_data_id": 620510,
+        "sub_revision": "3",
+        "published_date": "1998-08-11",
+        "effective_date": "2027-10-01",
+        "effective_comment": "",
+        "amend_name": "指定自動車教習所等の教習の基準の細目に関する規則の一部を改正する規則",
+        "amend_no": "令和六年国家公安委員会規則第八号",
+        "amendment_id": "506M60400000008",
+        "amend_published_date": "2024-06-26",
+        "compare_url": "https://laws.e-gov.go.jp/law/410M50400000013/20271001_506M60400000008?occasion_date=20271001&tab=compare",
+        "pending": true
+      },
+      {
+        "law_data_id": 620509,
+        "sub_revision": "3",
+        "published_date": "1998-08-11",
+        "effective_date": "2027-04-01",
+        "effective_comment": "",
+        "amend_name": "指定自動車教習所等の教習の基準の細目に関する規則の一部を改正する規則",
+        "amend_no": "令和六年国家公安委員会規則第八号",
+        "amendment_id": "506M60400000008",
+        "amend_published_date": "2024-06-26",
+        "compare_url": "https://laws.e-gov.go.jp/law/410M50400000013/20270401_506M60400000008?occasion_date=20270401&tab=compare",
+        "pending": true
+      },
+      {
+        "law_data_id": 651836,
+        "sub_revision": "1",
+        "published_date": "1998-08-11",
         "effective_date": "2026-12-11",
         "effective_comment": "",
-        "amend_name": "銀行法施行規則等の一部を改正する内閣府令",
-        "amend_no": "令和八年内閣府令第六十号",
-        "amendment_id": "508M60000002060",
-        "amend_published_date": "2026-07-09",
-        "compare_url": "https://laws.e-gov.go.jp/law/357M50000040010/20261211_508M60000002060?occasion_date=20261211&tab=compare",
-        "pending": false
-      },
-      {
-        "law_data_id": 650383,
-        "sub_revision": "1",
-        "published_date": "1982-03-31",
-        "effective_date": "2026-09-30",
-        "effective_comment": "",
-        "amend_name": "銀行法施行規則等の一部を改正する内閣府令",
-        "amend_no": "令和八年内閣府令第八十六号",
-        "amendment_id": "508M60000002086",
-        "amend_published_date": "2026-09-30",
-        "compare_url": "https://laws.e-gov.go.jp/law/357M50000040010/20260930_508M60000002086?occasion_date=20260930&tab=compare",
-        "pending": false
-      },
-      {
-        "law_data_id": 638500,
-        "sub_revision": "1",
-        "published_date": "1982-03-31",
-        "effective_date": "2026-06-15",
-        "effective_comment": "",
-        "amend_name": "銀行法施行規則等の一部を改正する内閣府令",
-        "amend_no": "令和八年内閣府令第五十五号",
-        "amendment_id": "508M60000002055",
-        "amend_published_date": "2026-06-12",
-        "compare_url": "https://laws.e-gov.go.jp/law/357M50000040010/20260615_508M60000002055?occasion_date=20260615&tab=compare",
-        "pending": false
-      },
-      {
-        "law_data_id": 638334,
-        "sub_revision": "1",
-        "published_date": "1982-03-31",
-        "effective_date": "2026-06-01",
-        "effective_comment": "",
-        "amend_name": "資金移動業者に関する内閣府令等の一部を改正する内閣府令",
-        "amend_no": "令和八年内閣府令第五十一号",
-        "amendment_id": "508M60000002051",
-        "amend_published_date": "2026-05-22",
-        "compare_url": "https://laws.e-gov.go.jp/law/357M50000040010/20260601_508M60000002051?occasion_date=20260601&tab=compare",
-        "pending": false
-      },
-      {
-        "law_data_id": 629204,
-        "sub_revision": "1",
-        "published_date": "1982-03-31",
-        "effective_date": "2026-01-01",
-        "effective_comment": "",
-        "amend_name": "銀行法施行規則等の一部を改正する内閣府令",
-        "amend_no": "令和七年内閣府令第百一号",
-        "amendment_id": "507M60000002101",
-        "amend_published_date": "2025-12-15",
-        "compare_url": "https://laws.e-gov.go.jp/law/357M50000040010/20260101_507M60000002101?occasion_date=20260101&tab=compare",
-        "pending": false
-      },
-      {
-        "law_data_id": 628491,
-        "sub_revision": "1",
-        "published_date": "1982-03-31",
-        "effective_date": "2025-09-30",
-        "effective_comment": "",
-        "amend_name": "銀行法施行規則等の一部を改正する内閣府令",
-        "amend_no": "令和七年内閣府令第八十五号",
-        "amendment_id": "507M60000002085",
-        "amend_published_date": "2025-09-30",
-        "compare_url": "https://laws.e-gov.go.jp/law/357M50000040010/20250930_507M60000002085?occasion_date=20250930&tab=compare",
-        "pending": false
-      },
-      {
-        "law_data_id": 628043,
-        "sub_revision": "1",
-        "published_date": "1982-03-31",
-        "effective_date": "2025-08-29",
-        "effective_comment": "",
-        "amend_name": "銀行法施行規則等の一部を改正する内閣府令の一部を改正する内閣府令",
-        "amend_no": "令和七年内閣府令第七十九号",
-        "amendment_id": "507M60000002079",
-        "amend_published_date": "2025-08-29",
-        "compare_url": "https://laws.e-gov.go.jp/law/357M50000040010/20250829_507M60000002079?occasion_date=20250829&tab=compare",
-        "pending": false
-      },
-      {
-        "law_data_id": 626795,
-        "sub_revision": "1",
-        "published_date": "1982-03-31",
-        "effective_date": "2025-06-01",
-        "effective_comment": "",
-        "amend_name": "無尽業法施行細則等の一部を改正する内閣府令",
-        "amend_no": "令和七年内閣府令第四十九号",
-        "amendment_id": "507M60000002049",
-        "amend_published_date": "2025-05-23",
-        "compare_url": "https://laws.e-gov.go.jp/law/357M50000040010/20250601_507M60000002049?occasion_date=20250601&tab=compare",
-        "pending": false
-      },
-      {
-        "law_data_id": 625184,
-        "sub_revision": "1",
-        "published_date": "1982-03-31",
-        "effective_date": "2025-05-01",
-        "effective_comment": "",
-        "amend_name": "金融商品取引業等に関する内閣府令等の一部を改正する内閣府令",
-        "amend_no": "令和七年内閣府令第二十三号",
-        "amendment_id": "507M60000002023",
-        "amend_published_date": "2025-03-28",
-        "compare_url": "https://laws.e-gov.go.jp/law/357M50000040010/20250501_507M60000002023?occasion_date=20250501&tab=compare",
-        "pending": false
-      },
-      {
-        "law_data_id": 623108,
-        "sub_revision": "2",
-        "published_date": "1982-03-31",
-        "effective_date": "2025-04-01",
-        "effective_comment": "",
-        "amend_name": "金融商品取引業等に関する内閣府令等の一部を改正する内閣府令",
-        "amend_no": "令和七年内閣府令第八号",
-        "amendment_id": "507M60000002008",
-        "amend_published_date": "2025-02-07",
-        "compare_url": "https://laws.e-gov.go.jp/law/357M50000040010/20250401_507M60000002008?occasion_date=20250401&tab=compare",
-        "pending": false
-      },
-      {
-        "law_data_id": 625205,
-        "sub_revision": "1",
-        "published_date": "1982-03-31",
-        "effective_date": "2025-03-31",
-        "effective_comment": "",
-        "amend_name": "銀行法施行規則等の一部を改正する内閣府令",
-        "amend_no": "令和七年内閣府令第二十四号",
-        "amendment_id": "507M60000002024",
-        "amend_published_date": "2025-03-28",
-        "compare_url": "https://laws.e-gov.go.jp/law/357M50000040010/20250331_507M60000002024?occasion_date=20250331&tab=compare",
-        "pending": false
-      },
-      {
-        "law_data_id": 622159,
-        "sub_revision": "1",
-        "published_date": "1982-03-31",
-        "effective_date": "2024-11-30",
-        "effective_comment": "",
-        "amend_name": "銀行法施行規則等の一部を改正する内閣府令",
-        "amend_no": "令和六年内閣府令第百四号",
-        "amendment_id": "506M60000002104",
-        "amend_published_date": "2024-11-29",
-        "compare_url": "https://laws.e-gov.go.jp/law/357M50000040010/20241130_506M60000002104?occasion_date=20241130&tab=compare",
-        "pending": false
-      },
-      {
-        "law_data_id": 621778,
-        "sub_revision": "1",
-        "published_date": "1982-03-31",
-        "effective_date": "2024-11-01",
-        "effective_comment": "",
-        "amend_name": "金融商品取引業等に関する内閣府令等の一部を改正する内閣府令",
-        "amend_no": "令和六年内閣府令第八十九号",
-        "amendment_id": "506M60000002089",
-        "amend_published_date": "2024-10-30",
-        "compare_url": "https://laws.e-gov.go.jp/law/357M50000040010/20241101_506M60000002089?occasion_date=20241101&tab=compare",
-        "pending": false
-      },
-      {
-        "law_data_id": 620669,
-        "sub_revision": "1",
-        "published_date": "1982-03-31",
-        "effective_date": "2024-07-09",
-        "effective_comment": "",
-        "amend_name": "銀行法施行規則等の一部を改正する内閣府令",
-        "amend_no": "令和六年内閣府令第六十六号",
-        "amendment_id": "506M60000002066",
-        "amend_published_date": "2024-07-08",
-        "compare_url": "https://laws.e-gov.go.jp/law/357M50000040010/20240709_506M60000002066?occasion_date=20240709&tab=compare",
-        "pending": false
-      },
-      {
-        "law_data_id": 619939,
-        "sub_revision": "1",
-        "published_date": "1982-03-31",
-        "effective_date": "2024-05-18",
-        "effective_comment": "",
-        "amend_name": "銀行法施行規則等の一部を改正する内閣府令",
-        "amend_no": "令和六年内閣府令第五十七号",
-        "amendment_id": "506M60000002057",
-        "amend_published_date": "2024-05-17",
-        "compare_url": "https://laws.e-gov.go.jp/law/357M50000040010/20240518_506M60000002057?occasion_date=20240518&tab=compare",
-        "pending": false
-      },
-      {
-        "law_data_id": 618279,
-        "sub_revision": "1",
-        "published_date": "1982-03-31",
-        "effective_date": "2024-04-01",
-        "effective_comment": "",
-        "amend_name": "銀行法施行規則等の一部を改正する内閣府令",
-        "amend_no": "令和六年内閣府令第三十一号",
-        "amendment_id": "506M60000002031",
-        "amend_published_date": "2024-03-28",
-        "compare_url": "https://laws.e-gov.go.jp/law/357M50000040010/20240401_506M60000002031?occasion_date=20240401&tab=compare",
-        "pending": false
-      },
-      {
-        "law_data_id": 618111,
-        "sub_revision": "1",
-        "published_date": "1982-03-31",
-        "effective_date": "2024-04-01",
-        "effective_comment": "",
-        "amend_name": "企業内容等の開示に関する内閣府令等の一部を改正する内閣府令",
-        "amend_no": "令和六年内閣府令第二十九号",
-        "amendment_id": "506M60000002029",
-        "amend_published_date": "2024-03-27",
-        "compare_url": "https://laws.e-gov.go.jp/law/357M50000040010/20240401_506M60000002029?occasion_date=20240401&tab=compare",
+        "amend_name": "指定自動車教習所等の教習の基準の細目に関する規則及び指定自動車教習所等の教習の基準の細目に関する規則の一部を改正する規則の一部を改正する規則",
+        "amend_no": "令和八年国家公安委員会規則第二十二号",
+        "amendment_id": "508M60400000022",
+        "amend_published_date": "2026-12-11",
+        "compare_url": "https://laws.e-gov.go.jp/law/410M50400000013/20261211_508M60400000022?occasion_date=20261211&tab=compare",
         "pending": false
       }
     ]
